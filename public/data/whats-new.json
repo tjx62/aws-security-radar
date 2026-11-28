@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T17:54:11.995Z",
+  "lastUpdated": "2026-11-28T16:40:34.157Z",
   "itemCount": 500,
   "items": [
     {
@@ -399,7 +399,7 @@
         "aws certificate manager",
         "certificate manager"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -432,7 +432,7 @@
         "security identity and compliance",
         "cognito"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -4473,7 +4473,7 @@
         "identity",
         "& compliance"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 80,
       "securityLevel": "critical",
       "securityMatches": [
@@ -6187,7 +6187,7 @@
       "tags": [
         "aws network firewall"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 65,
       "securityLevel": "critical",
       "securityMatches": [
@@ -9024,7 +9024,7 @@
         "business productivity",
         "aiml"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -9056,7 +9056,7 @@
         "security identity and compliance",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -11322,7 +11322,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -12602,7 +12602,7 @@
         "aws developer tools",
         "aws govcloud us"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -13310,7 +13310,7 @@
         "business productivity",
         "artificial intelligence"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
@@ -13335,7 +13335,7 @@
       "tags": [
         "lambda"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
