@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:46:28.728Z",
+  "lastUpdated": "2026-11-30T20:53:55.425Z",
   "itemCount": 500,
   "items": [
     {
@@ -369,7 +369,7 @@
         "security blog",
         "cognito"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -3231,6 +3231,63 @@
       "source": "security-blog"
     },
     {
+      "id": "0bb5055763907958",
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "description": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation , in addition to AWS IAM Identity Center. AWS is also simplifying how you set up trusted identity propagation with IAM Identity Center . If your workforce signs in through an identity provider such as Okta, Microsoft Entra ID, or Ping Identity using IAM federation, you can now grant data access to individual users and audit every request against the actual pe",
+      "descriptionHtml": "&lt;p&gt;Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip_federation.html\"&gt;trusted identity propagation for IAM federation&lt;/a&gt;, in addition to AWS IAM Identity Center. AWS is also &lt;a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/simplified-tip-overview.html\"&gt;simplifying how you set up trusted identity propagation with IAM Identity Center&lt;/a&gt;. If your workforce signs in through an identity provider such as Okta, Microsoft Entra ID, or Ping Identity using IAM federation, you can now grant data access to individual users and audit every request against the actual person, even when many users share the same IAM role.&lt;/p&gt; \n&lt;p&gt;When users sign in through your identity provider, AWS attaches their identity to the IAM role session, along with attributes you choose, such as department. That identity can't be changed during the session, and it carries through role and service hops within your AWS account or organization. Glue, EMR, SageMaker, and MWAA Serverless deliver the user's identity downstream, so Lake Formation and S3 Access Grants authorize each request against that person's permissions. In Redshift, analysts sign in with their corporate identity, and administrators grant access, masking, and row filtering to each person or team, enforced across the warehouses in your account. Depending on the service, you can grant access to a user, a group, or an attribute, so new team members are covered without permission changes. AWS CloudTrail records the individual user behind each request, not just the role. Your existing IAM and IAM Identity Center permissions keep working unchanged.&lt;/p&gt; \n&lt;p&gt;Trusted identity propagation is available at no additional cost. Regional availability varies by service. To get started with trusted identity propagation in each service, see &lt;a href=\"https://docs.aws.amazon.com/sagemaker-unified-studio/latest/adminguide/trusted-identity-propagation.html\"&gt;SageMaker Unified Studio&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/lake-formation/latest/dg/identity-center-integration.html\"&gt;Lake Formation&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/glue/latest/dg/security-trusted-identity-propagation.html\"&gt;Glue&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-tip-simplified.html\"&gt;EMR on EC2&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/emr/latest/EMR-on-EKS-DevelopmentGuide/emr-eks-tip-simplified.html\"&gt;EMR on EKS&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/emr/latest/EMR-Serverless-UserGuide/emr-serverless-tip-simplified.html\"&gt;EMR Serverless&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/redshift/latest/mgmt/redshift-iam-identity-management.html\"&gt;Redshift&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/mwaa-serverless-userguide/security-iam-trusted-identity-propagation.html\"&gt;MWAA Serverless&lt;/a&gt;, and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-grants-directory-ids.html#access-grants-directory-ids-iam-federation\"&gt;Amazon S3 Access Grants&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+      "publishedAt": "2026-11-29T18:00:00.000Z",
+      "updatedAt": "2026-11-29T18:00:00.000Z",
+      "categories": [
+        "Amazon Sagemaker",
+        "Amazon Emr",
+        "Amazon Redshift",
+        "Storage",
+        "Analytics",
+        "AWS Lake Formation",
+        "Amazon Simple Storage Service",
+        "Amazon Mwaa",
+        "AWS Glue"
+      ],
+      "services": [
+        "Redshift",
+        "IAM",
+        "SageMaker",
+        "EMR",
+        "Glue",
+        "MWAA"
+      ],
+      "tags": [
+        "amazon sagemaker",
+        "amazon emr",
+        "amazon redshift",
+        "storage",
+        "analytics",
+        "aws lake formation",
+        "amazon simple storage service",
+        "amazon mwaa",
+        "aws glue",
+        "redshift",
+        "iam",
+        "sagemaker",
+        "emr",
+        "glue",
+        "mwaa"
+      ],
+      "isNew": true,
+      "securityScore": 90,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "IAM Identity Center",
+        "audit",
+        "access",
+        "identity",
+        "S3"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "901c5bf3df2b8a01",
       "title": "AWS Sign-In introduces configurable Sign-in duration of up to 90 days",
       "description": "AWS Sign-In now enables developers and AI agents to stay authenticated for up to 90 days without frequent sign-ins or consent prompts. With this launch, administrators can configure Sign-in duration , which controls how long an OAuth Sign-in session remains active, for individual IAM users and roles. This capability reduces authentication interruptions for long-running workflows and provides a more secure alternative to static access keys by using short-lived, renewable credentials. Existing session duration limits remain unchanged unless administrators explicitly configure longer durations. S",
@@ -3599,6 +3656,36 @@
         "VPC",
         "PrivateLink",
         "FIPS"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "43221054ee723511",
+      "title": "AWS Certificate Manager announces Essentials and Pro plans",
+      "description": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place. Previously, finding or acting on a certificate meant signing in to each account and Region, or building cross-account scripts. To get started, choose a plan from your organization's management account in the ACM console. With an ACM plan, you see public, private, an",
+      "descriptionHtml": "&lt;p&gt;Today,&amp;nbsp;&lt;a href=\"https://aws.amazon.com/certificate-manager/\"&gt;AWS Certificate Manager (ACM)&lt;/a&gt;&amp;nbsp;announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place.&amp;nbsp;Previously, finding or acting on a certificate meant signing in to each account and Region, or building cross-account scripts. To get started, choose a plan from your organization's management account in the ACM console.&lt;/p&gt; \n&lt;p&gt;With an ACM plan, you see public, private, and imported ACM certificates in one inventory, and you can act on ACM certificates in member accounts without signing in to each one. The inventory also shows where certificates are in use, from endpoint telemetry sent by &lt;a href=\"https://github.com/aws/aws-workload-credentials-provider/releases\"&gt;AWS Workload Credentials Provider&lt;/a&gt; version 4.0.1 and later. The Pro plan adds certificates issued directly by AWS Private Certificate Authority (AWS Private CA), and actions on AWS Private CA certificate authorities and the certificates they issue.&lt;/p&gt; \n&lt;p&gt;Public certificates you request through ACM now come at no additional charge, including the ones you export and run anywhere. ACM plans require AWS Organizations and have no minimum fees or upfront commitments. To learn more about plan features and pricing, see &lt;a href=\"https://aws.amazon.com/certificate-manager/pricing/\"&gt;ACM pricing&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;ACM plans are available in all commercial AWS Regions where ACM is available. Endpoint telemetry from AWS Workload Credentials Provider is available in the following AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Asia Pacific (Hong Kong), Asia Pacific (Malaysia), Asia Pacific (Mumbai), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Thailand), Asia Pacific (Tokyo), Europe (Frankfurt), Europe (Ireland), Europe (Spain), and Europe (Stockholm). You can log the provider's telemetry calls in AWS CloudTrail as data events.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/acm/latest/userguide/acm-plans.html\"&gt;ACM plans&lt;/a&gt;&amp;nbsp;in the &lt;i&gt;AWS Certificate&amp;nbsp;Manager User Guide&lt;/i&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+      "publishedAt": "2026-11-29T22:30:00.000Z",
+      "updatedAt": "2026-11-29T22:30:00.000Z",
+      "categories": [
+        "AWS Certificate Manager",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "Certificate Manager"
+      ],
+      "tags": [
+        "aws certificate manager",
+        "security identity and compliance",
+        "certificate manager"
+      ],
+      "isNew": true,
+      "securityScore": 85,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Certificate Manager",
+        "ACM",
+        "security"
       ],
       "source": "whats-new"
     },
@@ -4406,7 +4493,7 @@
         "security blog",
         "waf"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 80,
       "securityLevel": "critical",
       "securityMatches": [
@@ -5088,7 +5175,7 @@
         "security blog",
         "waf"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 75,
       "securityLevel": "high",
       "securityMatches": [
@@ -5117,7 +5204,7 @@
         "aws waf",
         "waf"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 75,
       "securityLevel": "critical",
       "securityMatches": [
@@ -6135,6 +6222,36 @@
       "source": "security-blog"
     },
     {
+      "id": "2e5edbd3705edd2f",
+      "title": "AWS announces the public preview of AWS IAM Credential Broker",
+      "description": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentials through the identity provider you already use, such as Okta, Microsoft Entra ID, or Auth0. It works alongside IAM, so your workloads use one identity to access resources both in AWS and in external systems. Credential Broker provides OAuth access tokens and API keys through one set of APIs and su",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentials through the identity provider you already use, such as Okta, Microsoft Entra ID, or Auth0. It works alongside IAM, so your workloads use one identity to access resources both in AWS and in external systems.&lt;/p&gt;\n&lt;p&gt;Credential Broker provides OAuth access tokens and API keys through one set of APIs and supports three OAuth flows: machine-to-machine access (client credentials), user-delegated access (authorization code), and on-behalf-of access (token exchange). You can start from provider templates that account for each vendor's OAuth requirements, or add any OAuth provider with a custom configuration. Credentials are securely stored in Credential Broker, and for OAuth your code receives only short-lived access tokens, so long-lived secrets stay out of code, configuration, and environment variables.&lt;/p&gt;\n&lt;p&gt;Access follows the policies you already set at your identity provider, with no extra trust setup in each external system. Users approve access once, and Credential Broker refreshes tokens in the background so agents can complete tasks without asking again. When an agent acts for a user, it uses only that user's access. External systems can then enforce and audit that user's permissions, just as IAM does for the same user's access to AWS resources.&lt;/p&gt;\n&lt;p&gt;AWS IAM Credential Broker is available in public preview in all commercial AWS Regions at no additional cost during the preview. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/credential-broker.html\" target=\"_blank\"&gt;AWS IAM Credential Broker documentation&lt;/a&gt; or get started in the &lt;a href=\"https://us-east-1.console.aws.amazon.com/credentialbroker/home?region=us-east-1\" target=\"_blank\"&gt;IAM console&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "updatedAt": "2026-11-29T08:00:00.000Z",
+      "categories": [
+        "AWS Iam"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws iam",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 65,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "access",
+        "identity",
+        "token",
+        "credential"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "3f6d6d1d42014e73",
       "title": "AWS achieves Spain’s national Limited Distribution (Difusión Limitada) and NATO Restricted accreditation in the AWS Europe (Spain) Region",
       "description": "Spanish version » Amazon Web Services (AWS) is pleased to announce that AWS has achieved Spain’s national Limited Distribution (“Difusión Limitada”) and NATO Restricted accreditation for the AWS Europe (Spain) Region. The Difusión Limitada and NATO Restricted accreditation was granted by the Spanish Delegated Authority for the Security of Classified Information, the Secretary of State […]",
@@ -6840,6 +6957,27 @@
       "source": "whats-new"
     },
     {
+      "id": "4dfb6689dbe28b6a",
+      "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+      "description": "Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST Description: We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. When an API key bound to an allowlisted host through HTTP_REQUEST_TOKEN_CONFIG is sent with the api_key auth type, the tool forwarded the key in the X-API-Key header when the allowlisted host redirected the request to a different host. An actor who can place content that an agent reads, and who knows of a redirect on an allowlisted host to a host they control, might obtain the key. The issue is limited to disclos",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-204-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/30/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. When an API key bound to an allowlisted host through HTTP_REQUEST_TOKEN_CONFIG is sent with the api_key auth type, the tool forwarded the key in the X-API-Key header when the allowlisted host redirected the request to a different host. An actor who can place content that an agent reads, and who knows of a redirect on an allowlisted host to a host they control, might obtain the key. The issue is limited to disclosure of the key.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 0.8.8&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-204-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
+      "publishedAt": "2026-11-30T20:10:27.000Z",
+      "updatedAt": "2026-11-30T20:10:27.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "Config",
+        "removal",
+        "token"
+      ],
+      "source": "security-bulletin"
+    },
+    {
       "id": "1267b389a5c8d966",
       "title": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",
       "description": "Bulletin ID: 2026-203-AWS Publication Date: 11/25/2026 11:30 AM PST Description: AWS Systems Manager Automation provides AWS-managed runbooks that customers can run directly or through integrations such as AWS Config remediation. Session Manager, a capability of AWS Systems Manager, stores each account's regional session preferences in the SSM-SessionManagerRunShell document. We identified CVE-2026-134070, where improper input validation in the AWS-managed AWS Systems Manager Automation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3 might allow an authenticated re",
@@ -6922,7 +7060,7 @@
         "waf",
         "bedrock"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "critical",
       "securityMatches": [
@@ -7977,6 +8115,38 @@
       "source": "security-blog"
     },
     {
+      "id": "1b78705a2d98ff2a",
+      "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+      "description": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. A live inventory table is a continuously updated, queryable list of every object in a bucket and its metadata, stored as an Apache Iceberg table. Applications and AI agents can query it with SQL to answer questions about what a bucket holds. For example, you can find training datasets or review storage classes and encryption settings across billi",
+      "descriptionHtml": "&lt;p&gt;Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed.&lt;/p&gt; \n&lt;p&gt;A live inventory table is a continuously updated, queryable list of every object in a bucket and its metadata, stored as an Apache Iceberg table. Applications and AI agents can query it with SQL to answer questions about what a bucket holds. For example, you can find training datasets or review storage classes and encryption settings across billions of objects.&lt;/p&gt; \n&lt;p&gt;The new pricing takes effect on December 1, 2026, in all AWS Regions where S3 Metadata is available, and applies automatically to existing live inventory tables. To learn more, see the &lt;a href=\"https://aws.amazon.com/s3/features/metadata/\"&gt;S3 Metadata overview page&lt;/a&gt;, the &lt;a href=\"https://aws.amazon.com/s3/pricing/\"&gt;Amazon S3 pricing page&lt;/a&gt;, and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/metadata-tables-overview.html\"&gt;Discovering your data with S3 Metadata tables&lt;/a&gt; in the Amazon S3 User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "updatedAt": "2026-11-29T17:00:00.000Z",
+      "categories": [
+        "Amazon S3",
+        "Storage"
+      ],
+      "services": [
+        "S3"
+      ],
+      "tags": [
+        "amazon s3",
+        "storage",
+        "s3"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "encryption",
+        "encrypt",
+        "removed",
+        "S3",
+        "Bucket"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "249411813f61e019",
       "title": "Make post-quantum cryptography updates routine with AWS-LC",
       "description": "As your organization plans upgrades to post-quantum cryptography (PQC), you should also think about cryptographic agility to more easily update algorithms used to protect your data. Changes to cryptography and related protocols aren’t new, but PQC is accelerating the pace at which organizations must add new algorithms and remove old ones to keep up with […]",
@@ -8068,7 +8238,7 @@
         "api gateway",
         "waf"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8994,7 +9164,7 @@
         "amazon cloudfront",
         "cloudfront"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -11218,6 +11388,70 @@
       "source": "security-blog"
     },
     {
+      "id": "dd3b6d03ad3d7c90",
+      "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+      "description": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM for VPC access. Now, your agents mount your file systems with no VPC configuration, making shared file storage for agents simpler than ever to set up, faster to",
+      "descriptionHtml": "&lt;p&gt;You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files.&lt;/p&gt; \n&lt;p&gt;Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM for VPC access. Now, your agents mount your file systems with no VPC configuration, making shared file storage for agents simpler than ever to set up, faster to start using, and easier to scale.&lt;/p&gt; \n&lt;p&gt;Access to your file systems from outside your VPC is off by default and limited to the IAM roles and users you grant permission to. Your agents must be in the same AWS Region as your file system. You can also mount Amazon EFS file systems from agents outside your VPC, and both&amp;nbsp;services support this capability at no additional charge in all AWS Regions where they are available. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-files.html\"&gt;S3 Files user guide&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/efs/latest/ug/getting-started.html\"&gt;Amazon EFS user guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+      "publishedAt": "2026-11-29T20:05:00.000Z",
+      "updatedAt": "2026-11-29T20:05:00.000Z",
+      "categories": [],
+      "services": [
+        "S3",
+        "VPC"
+      ],
+      "tags": [
+        "s3",
+        "vpc"
+      ],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "VPC",
+        "Config",
+        "access",
+        "S3"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "1a63a2664f874648",
+      "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
+      "description": "Today, AWS announces Amazon VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and security with services from your preferred Security Service Edge (SSE) provider. Transit Gateway and Cloud WAN already help you create a network fabric that connects your sites, offices, AWS environments, on-premises data centers, and other clouds. With access management built into that fabric, you no longer need to redesign your ne",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces Amazon VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and security with services from your preferred Security Service Edge (SSE) provider. Transit Gateway and Cloud WAN already help you create a network fabric that connects your sites, offices, AWS environments, on-premises data centers, and other clouds. With access management built into that fabric, you no longer need to redesign your network or manage additional infrastructure.&lt;/p&gt; \n&lt;p&gt;SSE services give your workforce secure access to private, public, and SaaS applications. They inspect traffic for threats to protect users, devices, and your network, and scan outgoing traffic to prevent sensitive data loss. Until now, connecting SSE services to your AWS environment required redesigning your network and managing additional components, which added to the complexity of your network operations. You had to send user traffic to the SSE provider’s cloud first, and then route authorized traffic from there back into your AWS environment. You also had to deploy additional appliances, commonly called connectors, to receive that traffic in your AWS environment, which becomes cumbersome across hundreds or thousands of VPCs. Now, with SSE connect, services from your preferred SSE provider are built into your AWS network instead of running as a separate cloud. You no longer send traffic to a separate cloud and route it back to AWS. With SSE built into your Transit Gateway or Cloud WAN network, you also no longer need to manage multiple connector appliances for each VPC.&lt;/p&gt; \n&lt;p&gt;With a network already unified by Transit Gateway or Cloud WAN, SSE connect gives you a single way to manage access wherever your applications run. AWS Site-to-Site VPN, AWS Direct Connect, AWS Interconnect – multicloud, and AWS Interconnect – last mile extend your Transit Gateway or Cloud WAN network fabric to on-premises data centers, other clouds, and branch offices. After your SSE provider authenticates a user, Transit Gateway or Cloud WAN routes authorized traffic to non-AWS destinations over that fabric. For traffic to public and SaaS applications, your SSE provider uses AWS direct peering with major SaaS and content providers.&lt;/p&gt; \n&lt;p&gt;With SSE connect, you can use a single corporate network built on AWS for your users and applications, secured by your preferred SSE provider. Launch partners include Cisco, Fortinet (Preview), Netskope, Palo Alto Networks (Preview), and Versa Networks. To simplify procurement, SSE connect lets you subscribe to services from SSE providers through AWS Marketplace.&lt;/p&gt; \n&lt;p&gt;SSE connect is a managed feature available in 29 AWS Regions. To learn more, visit the &lt;a href=\"https://aws.amazon.com/vpc/features/sse-connect/\" target=\"_blank\"&gt;Amazon VPC SSE connect product page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/network-manager/latest/sse-connect/what-is-sse-connect.html\" target=\"_blank\"&gt;User Guide&lt;/a&gt;. For pricing, see &lt;a href=\"https://aws.amazon.com/vpc/pricing/\" target=\"_blank\"&gt;Amazon VPC pricing&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "updatedAt": "2026-11-29T16:00:00.000Z",
+      "categories": [
+        "AWS Cloud Wan",
+        "Networking And Content Delivery",
+        "Amazon Virtual Private Cloud",
+        "AWS Transit Gateway"
+      ],
+      "services": [
+        "VPC",
+        "Connect"
+      ],
+      "tags": [
+        "aws cloud wan",
+        "networking and content delivery",
+        "amazon virtual private cloud",
+        "aws transit gateway",
+        "vpc",
+        "connect"
+      ],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "VPC",
+        "security",
+        "access"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "a6218a30eacafb78",
       "title": "CVE-2026-135614 - Sensitive data redaction bypass in the troubleshooting tool in Amazon ECS MCP Server",
       "description": "Bulletin ID: 2026-200-AWS Publication Date: 11/24/2026 11:00 AM PST Description: Amazon ECS MCP Server is an open-source Model Context Protocol server that lets AI agents and assistants manage and troubleshoot Amazon ECS workloads using the operator's AWS credentials. We identified CVE-2026-135614, an issue in the troubleshooting tool of the Amazon ECS MCP Server (awslabs.ecs-mcp-server) before 0.1.36. With the sensitive data setting at its default, the troubleshooting tool returned container environment variable values and secret references from ECS task definitions without the redaction the ",
@@ -11300,7 +11534,7 @@
         "artificial intelligence",
         "analytics"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -12586,6 +12820,62 @@
       "source": "whats-new"
     },
     {
+      "id": "1c2205cb25b0e66e",
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "description": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at large scale. Data protection controls that check whether a resource is still in use are enabled by de",
+      "descriptionHtml": "&lt;p&gt;AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at large scale.&lt;/p&gt; \n&lt;p&gt;Data protection controls that check whether a resource is still in use are enabled by default in Warn mode in every account. These controls read a resource's recent activity to tell whether your applications still use it. In Warn mode, a control reports a finding and the deployment continues. In Fail mode, the control stops the deployment before any resource changes. For example, if you remove an Amazon DynamoDB table that still receives traffic from your template, the change set that previews your deployment reports a finding that names the table and the issue. You see findings in the CloudFormation console, in the DescribeEvents API, and in cdk deploy output.&lt;/p&gt; \n&lt;p&gt;To review the controls, open the Hooks page in the CloudFormation console or use the AWS CLI. You can enable or disable any control, and set each control to Warn or Fail. To apply the same settings across accounts, Regions, or your entire organization, use AWS CloudFormation StackSets. The controls check stack operations that run through CloudFormation, including deployments with AWS CDK and AWS Serverless Application Model (AWS SAM). To learn more, see &amp;nbsp;&lt;a href=\"https://docs.aws.amazon.com/cloudformation-cli/latest/hooks-userguide/proactive-controls-hooks.html\"&gt;Proactive controls&amp;nbsp;&lt;/a&gt; in the AWS CloudFormation User Guide.&lt;/p&gt; \n&lt;p&gt;The new proactive controls are available at no additional charge in all AWS Regions where CloudFormation is supported, except the AWS China Regions. See the AWS Region table.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "publishedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z",
+      "categories": [],
+      "services": [
+        "CloudFormation",
+        "CDK"
+      ],
+      "tags": [
+        "cloudformation",
+        "cdk"
+      ],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "compliance",
+        "data protection"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "51e7f19adbcdfa85",
+      "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+      "description": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content. Customers purchase premium products on the Amazon ECR Public Gallery , in addition to AWS Marketplace, and can pull right away. Amazon ECR Public scans premium images with Amazon Inspector and shows vulnerability findings on the gallery, so customers can review an image's securi",
+      "descriptionHtml": "&lt;p&gt;Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content.&lt;/p&gt; \n&lt;p&gt;Customers purchase premium products on the &lt;a href=\"https://gallery.ecr.aws/\"&gt;Amazon ECR Public Gallery&lt;/a&gt;, in addition to AWS Marketplace, and can pull right away. Amazon ECR Public scans premium images with Amazon Inspector and shows vulnerability findings on the gallery, so customers can review an image's security posture and trends from scan results before and after they buy. Customers can use IAM policies to control which principals in their account can pull premium images, and they can use Amazon ECR pull through cache to keep premium images in sync in their private registry.&lt;/p&gt; \n&lt;p&gt;Publishers create a premium repository, push images to it, and associate it to one or more AWS Marketplace products. Amazon ECR Public verifies the customer's entitlement on every pull. Accounts can pull images only as long as they have an active subscription to a linked product. Publishers set pricing and offers, while AWS Marketplace handles the billing. Publishers can also link a premium repository to a free repository so that customers can compare the free and premium versions side by side on the Amazon ECR Public Gallery.&lt;/p&gt; \n&lt;p&gt;Launch partners include Chainguard, Docker, ScaleOps, RapidFort, and Echo, which offer premium container images on the Amazon ECR Public Gallery today.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonECR/latest/public/public-repository-types.html\"&gt;&lt;b&gt;Repository types&lt;/b&gt;&lt;/a&gt; in the Amazon ECR Public User Guide. For pricing, see &lt;a href=\"https://aws.amazon.com/ecr/pricing/\"&gt;&lt;b&gt;Amazon ECR pricing&lt;/b&gt;&lt;/a&gt;. To search and browse premium content, visit the &lt;a href=\"https://gallery.ecr.aws/\"&gt;&lt;b&gt;Amazon ECR Public Gallery&lt;/b&gt;&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+      "publishedAt": "2026-11-29T23:19:00.000Z",
+      "updatedAt": "2026-11-29T23:19:00.000Z",
+      "categories": [
+        "Containers",
+        "Amazon Ecr"
+      ],
+      "services": [
+        "ECR"
+      ],
+      "tags": [
+        "containers",
+        "amazon ecr",
+        "ecr"
+      ],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "Inspector",
+        "vulnerability"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "0d19e28e15c673d4",
       "title": "AWS DevOps Agent achieves FedRAMP Class D Certification in AWS GovCloud (US-West)",
       "description": "AWS DevOps Agent is now certified at the Federal Risk and Authorization Management (FedRAMP) Class D level in AWS GovCloud (US). AWS DevOps Agent is your always-available operations teammate that resolves and proactively prevents incidents, optimizes application reliability and performance, and handles on-demand SRE tasks across AWS, multicloud, and on-prem environments. Cloud Service Providers achieve and maintain FedRAMP Certification by meeting NIST 800-53 Rev 5 controls, undergoing annual independent assessment by a FedRAMP Recognized Independent Assessment Service, performing continuous m",
@@ -13212,6 +13502,39 @@
       "source": "whats-new"
     },
     {
+      "id": "c84468bd82512759",
+      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+      "description": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs by using S3 Intelligent-Tiering as compared to S3 Standard. You can set or update the default storage",
+      "descriptionHtml": "&lt;p&gt;Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs by using S3 Intelligent-Tiering as compared to S3 Standard.&lt;/p&gt; \n&lt;p&gt;You can set or update the default storage class for any bucket using the S3 console, AWS CLI, or AWS SDKs.&amp;nbsp;Any PUT request without a storage class header stores the object in S3 Intelligent-Tiering, while requests that explicitly set a storage class continue to work as before. This gives you centralized control over how data lands in your buckets without requiring changes to upload code, client applications, or third-party integrations.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions at no additional charge beyond standard S3 Intelligent-Tiering pricing. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/storage-classes/intelligent-tiering/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon S3 Intelligent-Tiering overview page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/intelligent-tiering.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "updatedAt": "2026-11-29T17:00:00.000Z",
+      "categories": [
+        "Amazon S3",
+        "Storage"
+      ],
+      "services": [
+        "S3",
+        "S3 Intelligent-Tiering"
+      ],
+      "tags": [
+        "amazon s3",
+        "storage",
+        "s3",
+        "s3 intelligent-tiering"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "Config",
+        "access",
+        "S3",
+        "Bucket"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "25382748573c1389",
       "title": "CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web",
       "description": "Bulletin ID: 2026-202-AWS Publication Date: 11/25/2026 09:00 AM PST Description: Kiro Web is a cloud-hosted, AI-powered integrated development environment where subscribers use AI agents to work on software development tasks in the browser. We are aware of CVE-2026-136267, an issue in Kiro Web where tool-call markup inside content an agent session read, such as a repository file or a web page, could be repeated by certain models and run as a command in the subscriber's hosted development environment without a consent prompt. The issue affected agent sessions using DeepSeek v3.2, GLM-5, MiniMax",
@@ -13256,7 +13579,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [],
@@ -13282,7 +13605,7 @@
         "amazon cloudfront",
         "cloudfront"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
@@ -14866,184 +15189,6 @@
       "tags": [
         "cdk"
       ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "37e0b7df31e58758",
-      "title": "CVE-2026-12043 - Heap double-free in AWS Common Runtime aws-c-http",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-043-aws/",
-      "publishedAt": "2026-10-19T18:13:26.000Z",
-      "updatedAt": "2026-10-19T18:13:26.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "4bba1e34ab9c6490",
-      "title": "CVE-2026-10740 - Excessive memory allocation in s2n-quic",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-041-aws/",
-      "publishedAt": "2026-10-19T18:13:26.000Z",
-      "updatedAt": "2026-10-19T18:13:26.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "25059116d7e41dff",
-      "title": "CVE-2026-11400 and CVE-2026-11401",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-039-aws/",
-      "publishedAt": "2026-10-19T18:13:10.000Z",
-      "updatedAt": "2026-10-19T18:13:10.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "e516f183c474fc79",
-      "title": "CVE-2026-10591 - Kiro IDE Insufficient File Write Restrictions to Execution-Sensitive Paths",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-037-aws/",
-      "publishedAt": "2026-10-19T18:13:10.000Z",
-      "updatedAt": "2026-10-19T18:13:10.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "1fd117d49dee23d2",
-      "title": "CVE-2026-8838 - Remote Code Execution in amazon-redshift-python-driver",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-033-aws/",
-      "publishedAt": "2026-10-19T18:13:10.000Z",
-      "updatedAt": "2026-10-19T18:13:10.000Z",
-      "categories": [],
-      "services": [
-        "Redshift"
-      ],
-      "tags": [
-        "redshift"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "24cb222a3393aa98",
-      "title": "CVE-2026-8686 - Heap out-of-bounds read in coreMQTT MQTT5 property parsing",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-032-aws/",
-      "publishedAt": "2026-10-19T18:13:10.000Z",
-      "updatedAt": "2026-10-19T18:13:10.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "bb961e079982e05a",
-      "title": "CVE-2026-31431",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-026-aws/",
-      "publishedAt": "2026-10-19T18:13:10.000Z",
-      "updatedAt": "2026-10-19T18:13:10.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "c553d66f2e9ecc33",
-      "title": "Dirty Frag and other issues in Amazon Linux kernels",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-027-aws/",
-      "publishedAt": "2026-10-19T18:13:10.000Z",
-      "updatedAt": "2026-10-19T18:13:10.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "982a164c7bd75fb7",
-      "title": "CVE-2026-8178 - Remote Code Execution via Unsafe Class Loading in Amazon Redshift JDBC Driver",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-028-aws/",
-      "publishedAt": "2026-10-19T18:13:10.000Z",
-      "updatedAt": "2026-10-19T18:13:10.000Z",
-      "categories": [],
-      "services": [
-        "Redshift"
-      ],
-      "tags": [
-        "redshift"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "c3b237b7f89dcd87",
-      "title": "Fragnesia Local Privilege Escalation report via ESP-in-TCP in the Linux Kernel",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-029-aws/",
-      "publishedAt": "2026-10-19T18:13:10.000Z",
-      "updatedAt": "2026-10-19T18:13:10.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
       "isNew": true,
       "securityScore": 30,
       "securityLevel": "high",
