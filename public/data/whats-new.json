@@ -1,7 +1,50 @@
 {
-  "lastUpdated": "2026-11-30T20:53:55.425Z",
+  "lastUpdated": "2026-12-02T05:29:01.317Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "403eb1f0e712c8a6",
+      "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+      "description": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail. With this, you can define identities in the context of your own business, using names you choose. Identities are Secure Production Identi",
+      "descriptionHtml": "&lt;p&gt;Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail.&lt;/p&gt;\n&lt;p&gt;With this, you can define identities in the context of your own business, using names you choose. Identities are &lt;a href=\"https://spiffe.io/docs/latest/spiffe-about/overview/\" target=\"_blank\"&gt;Secure Production Identity Framework for Everyone (SPIFFE)&lt;/a&gt; compliant. AWS issues each identity only after the service running the workload proves what it is. Short-lived credentials, including JSON Web Tokens and X.509 certificates, renew automatically and work with AWS, your APIs, and third-party services. Set up once per account or organization and scale to millions of agents and workloads.&lt;/p&gt;\n&lt;p&gt;IAM for agents is a set of capabilities that help you identify, authenticate, and authorize AI agents. Alongside agent and workload identity, it includes &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/\" target=\"_self\"&gt;AWS IAM Credential Broker (preview)&lt;/a&gt;, which gets agents credentials for external services, and &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/aws-sign-in-ema-idjag/\" target=\"_self\"&gt;Enterprise-Managed Authorization for AWS Sign-In&lt;/a&gt;, which simplifies agent access to the AWS MCP Server.&lt;/p&gt;\n&lt;p&gt;Agent and workload identities work with Amazon Elastic Kubernetes Service (Amazon EKS), Amazon Bedrock AgentCore Runtime, and Amazon Bedrock AgentCore Gateway in all commercial AWS Regions.&lt;/p&gt;\n&lt;p&gt;Visit the &lt;a href=\"https://aws.amazon.com/iam/agents/\" target=\"_self\"&gt;IAM for agents&lt;/a&gt; page and the &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/iam-for-agents.html\" target=\"_blank\"&gt;IAM User Guide&lt;/a&gt; to learn more.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "Amazon Eks",
+        "Amazon Bedrock",
+        "AWS Identity And Access Management",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "EKS",
+        "IAM",
+        "Bedrock"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "amazon eks",
+        "amazon bedrock",
+        "aws identity and access management",
+        "artificial intelligence",
+        "eks",
+        "iam",
+        "bedrock"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "CloudTrail",
+        "audit",
+        "role",
+        "access",
+        "identity"
+      ],
+      "source": "whats-new"
+    },
     {
       "id": "a9abef4a6b2bb26b",
       "title": "Secure agentic access to AWS with Enterprise-Managed Authorization",
@@ -194,7 +237,7 @@
         "technical how to",
         "new launch"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -238,7 +281,7 @@
         "technical how to",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -281,7 +324,7 @@
         "security blog",
         "cognito"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -332,7 +375,7 @@
         "security blog",
         "organizations"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -3231,6 +3274,79 @@
       "source": "security-blog"
     },
     {
+      "id": "b4d7fb75a01724ef",
+      "title": "Announcing the general availability of AWS Assurance",
+      "description": "Compliance teams are being asked to do more than ever. The number of regulatory frameworks they must satisfy keeps growing: SOC 2, PCI DSS, NIST 800-53, and increasingly AI-specific custom frameworks. Meanwhile, the infrastructure they must assess changes by the minute. Cloud environments are dynamic. Resources spin up and down, new services are adopted continuously, […]",
+      "descriptionHtml": "Compliance teams are being asked to do more than ever. The number of regulatory frameworks they must satisfy keeps growing: SOC 2, PCI DSS, NIST 800-53, and increasingly AI-specific custom frameworks. Meanwhile, the infrastructure they must assess changes by the minute. Cloud environments are dynamic. Resources spin up and down, new services are adopted continuously, […]",
+      "url": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
+      "publishedAt": "2026-12-01T18:33:39.000Z",
+      "updatedAt": "2026-12-01T18:33:39.000Z",
+      "categories": [
+        "Announcements",
+        "Foundational (100)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "announcements",
+        "foundational (100)",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 90,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "compliance",
+        "SOC 2",
+        "PCI"
+      ],
+      "source": "security-blog"
+    },
+    {
+      "id": "ac3028e97a674292",
+      "title": "Amazon EKS announces support for agent and workload identity (Preview)",
+      "description": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM) , in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its activity against a single identity, both inside and outside AWS. With agent and workload identity, you define identities in the context of your own business, usi",
+      "descriptionHtml": "&lt;p&gt;Today, &lt;a href=\"https://aws.amazon.com/eks/\"&gt;Amazon Elastic Kubernetes Service (Amazon EKS)&lt;/a&gt; announces support for agent and workload identity from &lt;a href=\"https://aws.amazon.com/iam/\"&gt;AWS Identity and Access Management (IAM)&lt;/a&gt;, in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its activity against a single identity, both inside and outside AWS.&lt;/p&gt;\n&lt;p&gt;With agent and workload identity, you define identities in the context of your own business, using names you choose. Identities are compliant with the Secure Production Identity Framework for Everyone (SPIFFE) standard. AWS issues each identity only after Amazon EKS verifies the pod that requests it. Workloads receive short-lived credentials, including JSON Web Tokens (JWTs) and X.509 certificates, that renew automatically. Workloads use them for identity-based access control in AWS, mutual authentication with other workloads, and authentication to your APIs and third-party services without stored secrets.&lt;/p&gt;\n&lt;p&gt;To get started, set up agent and workload identity in IAM, then enable it in Amazon EKS Pod Identity through the Amazon EKS console, AWS CLI, Amazon EKS API, or AWS CloudFormation.&lt;/p&gt;\n&lt;p&gt;Agent and workload identity on Amazon EKS is available at no additional charge in all commercial AWS Regions except Middle East (Bahrain) and Middle East (UAE). To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/eks/latest/userguide/pod-identity-workload-identity.html\" target=\"_blank\"&gt;Amazon EKS User Guide&lt;/a&gt; and the &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/iam-for-agents.html\" target=\"_blank\"&gt;IAM for agents&lt;/a&gt; documentation.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "categories": [
+        "Containers",
+        "AWS Iam",
+        "Security Identity And Compliance",
+        "Amazon Eks"
+      ],
+      "services": [
+        "EKS",
+        "IAM"
+      ],
+      "tags": [
+        "containers",
+        "aws iam",
+        "security identity and compliance",
+        "amazon eks",
+        "eks",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 90,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "audit",
+        "role",
+        "access",
+        "identity"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "0bb5055763907958",
       "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
       "description": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation , in addition to AWS IAM Identity Center. AWS is also simplifying how you set up trusted identity propagation with IAM Identity Center . If your workforce signs in through an identity provider such as Okta, Microsoft Entra ID, or Ping Identity using IAM federation, you can now grant data access to individual users and audit every request against the actual pe",
@@ -3720,7 +3836,7 @@
         "technical how to",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 85,
       "securityLevel": "critical",
       "securityMatches": [
@@ -4464,6 +4580,30 @@
       "source": "security-blog"
     },
     {
+      "id": "d5d0ef7aee388591",
+      "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+      "description": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, collects evidence, and maps it to 15+ regulatory frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You can also bring your own custom frameworks. It natively scans 600+ AWS resources including AI agents built on Amazon Bedrock AgentCore, helping your AI workloads ",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, collects evidence, and maps it to 15+ regulatory frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You can also bring your own custom frameworks. It natively scans 600+ AWS resources including AI agents built on Amazon Bedrock AgentCore, helping your AI workloads stay compliant as they scale. Every finding is priority-ranked and paired with prescriptive remediation recommendations, including the specific resource, account, and region affected.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;AWS Assurance evaluates both technical and non-technical controls, guides teams on required artifacts, and evaluates whether submitted evidence meets requirements. It automatically collects evidence for technical controls. For non-technical controls, you upload supporting documents once and AWS Assurance links them to every relevant control. AWS Assurance provides a Model Context Protocol (MCP) server that connects your AI assistants and agents to your Assurance environment. You can use it to query audit readiness, review assessment results and evidence, and bring Assurance findings into your existing GRC, security, or developer workflows. AWS Assurance natively integrates with AWS Organizations, so you can enable it across your accounts or specific organization units.&lt;/p&gt; \n&lt;p&gt;AWS Assurance is available today in US East (N. Virginia), US West (Oregon), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Europe (Ireland). To learn more, visit the &lt;a href=\"http://aws.amazon.com/assurance\"&gt;AWS Assurance product page&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/assurance/\"&gt;documentation&lt;/a&gt;, and &lt;a href=\"https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance\"&gt;blog&lt;/a&gt;. Start your 60-day free trial today.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+      "publishedAt": "2026-12-01T16:11:00.000Z",
+      "updatedAt": "2026-12-01T16:11:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 80,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "compliance",
+        "SOC 2",
+        "PCI",
+        "FedRAMP",
+        "audit",
+        "monitoring"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "186773123d8dc0e9",
       "title": "Introducing AWS WAF simplified pricing",
       "description": "November 25, 2026: We’ve updated this post to clarify the date customers will see changes. AWS WAF pricing is changing to make your bill easier to predict. Starting February 1, 2027, your bill will be based on three dimensions: the resources you protect, the traffic AWS WAF inspects, and the level of protection you apply […]",
@@ -5140,6 +5280,44 @@
         "audit"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "935f1677a27f9c81",
+      "title": "​Introducing AWS Continuum for threats (Gated Preview)",
+      "description": "​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond with confidence. ​Continuum for threats integrates with Amazon GuardDuty, AWS CloudTrail, AWS Config, and customer-provided enrichments to deliver threat detecti",
+      "descriptionHtml": "&lt;p&gt;​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond with confidence.&lt;/p&gt; \n&lt;p&gt;​Continuum for threats integrates with Amazon GuardDuty, AWS CloudTrail, AWS Config, and customer-provided enrichments to deliver threat detections tailored to your environment. It correlates these signals without needing to build data pipelines and enriches each finding with your cloud infrastructure and business context. It then runs investigations on the short-list of threats and delivers a report explaining what happened, along with a recommended response and the option to take select response actions autonomously. Your team stays in control of every response action. Each response type starts in learn mode, where your team approves each action, and you can move individual response types to enforce mode as your confidence grows. In gated preview, Continuum for threats can quarantine compromised IAM credentials and isolate compromised Amazon EC2 instances. &amp;nbsp;&lt;/p&gt; \n&lt;p&gt;​You can use Continuum for threats from the Continuum console or integrated with Claude Code and ChatGPT Codex. It is available in gated preview in the US East (N. Virginia), US West (Oregon), and Europe (Frankfurt) AWS Regions. To learn more, visit the &lt;a href=\"https://aws.amazon.com/continuum/\"&gt;AWS Continuum product page&lt;/a&gt;. To request access, visit the &lt;a href=\"https://pages.awscloud.com/continuum-Preview.html\"&gt;AWS Continuum preview page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "categories": [
+        "AWS Cloudtrail",
+        "Amazon Guardduty",
+        "AWS Config"
+      ],
+      "services": [
+        "GuardDuty",
+        "CloudTrail",
+        "Config"
+      ],
+      "tags": [
+        "aws cloudtrail",
+        "amazon guardduty",
+        "aws config",
+        "guardduty",
+        "cloudtrail",
+        "config"
+      ],
+      "isNew": true,
+      "securityScore": 75,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "GuardDuty",
+        "security",
+        "CloudTrail",
+        "Config",
+        "threat"
+      ],
+      "source": "whats-new"
     },
     {
       "id": "47d9616689820810",
@@ -6222,6 +6400,34 @@
       "source": "security-blog"
     },
     {
+      "id": "8260d09fd018cab5",
+      "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+      "description": "Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and which can wait. Continuum delivers security where code is written, inside Codex. Developers with AWS Co",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and which can wait.&lt;/p&gt;\n&lt;p&gt;Continuum delivers security where code is written, inside Codex. Developers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. Continuum uses evidence from your AWS environment, including network paths and access policies, to confirm real exposure and prioritize vulnerabilities by business impact. Teams stop chasing noise and focus on the issues that count. When Continuum proposes a patch, Codex can adapt it to the affected code, build the code, and run existing tests to confirm the patch closes the vulnerability and preserves expected behavior before merge.&lt;/p&gt;\n&lt;p&gt;For the AWS Regions where AWS Continuum is available, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\"&gt;AWS Region table&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://aws.amazon.com/continuum/\" target=\"_blank\"&gt;AWS Continuum product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "categories": [
+        "Developer Tools",
+        "Security Identity And Compliance"
+      ],
+      "services": [],
+      "tags": [
+        "developer tools",
+        "security identity and compliance"
+      ],
+      "isNew": true,
+      "securityScore": 65,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "security",
+        "vulnerability",
+        "permission",
+        "access"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "2e5edbd3705edd2f",
       "title": "AWS announces the public preview of AWS IAM Credential Broker",
       "description": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentials through the identity provider you already use, such as Okta, Microsoft Entra ID, or Auth0. It works alongside IAM, so your workloads use one identity to access resources both in AWS and in external systems. Credential Broker provides OAuth access tokens and API keys through one set of APIs and su",
@@ -6280,7 +6486,7 @@
         "security blog",
         "spain"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 65,
       "securityLevel": "high",
       "securityMatches": [
@@ -8115,6 +8321,70 @@
       "source": "security-blog"
     },
     {
+      "id": "82868a1554fbd3a5",
+      "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+      "description": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS service can request certificates from, and only for the resources that the CA is associated with. At launch, you can use a service-affiliated CA with AWS IAM for agents, now in preview, to issue short-lived X.509 credentials to your workloads from a CA that you own. Previously, to let an AWS service issue certificates from a CA you own, you granted the servic",
+      "descriptionHtml": "&lt;p&gt;AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS service can request certificates from, and only for the resources that the CA is associated with. At launch, you can use a service-affiliated CA with AWS IAM for agents, now in preview, to issue short-lived X.509 credentials to your workloads from a CA that you own.&lt;/p&gt; \n&lt;p&gt;Previously, to let an AWS service issue certificates from a CA you own, you granted the service broad permission to issue from that CA, often limited only by certificate template, and it was up to you to configure the CA correctly. Now, a service-affiliated CA is secure by construction rather than by configuration: AWS Private CA sets and enforces the right controls for the affiliated service, so the CA issues only the certificate types that service's use case requires. For example, a CA affiliated with AWS IAM for agents and workloads can't issue code-signing or document-signing certificates. AWS Private CA also validates the CA against the service's requirements when you create it, and prevents the CA from being deleted while it's associated with a resource, which helps avoid accidental outages.&lt;/p&gt; \n&lt;p&gt;You keep ownership of the CA and visibility into every certificate the service issues on your behalf, recorded in AWS CloudTrail. You can run the CA as a root CA or as a subordinate CA under your existing root of trust.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;You can use service-affiliated CAs with AWS IAM for agents in all commercial Regions where AWS Private CA is available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/privateca/latest/userguide/ca-usage-mode.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;the AWS Private CA User Guide&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/private-ca/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Private CA pricing&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "updatedAt": "2026-12-01T15:00:00.000Z",
+      "categories": [
+        "AWS Iam",
+        "Security Identity And Compliance",
+        "AWS Private Certificate Authority"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws iam",
+        "security identity and compliance",
+        "aws private certificate authority",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "credential"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "85aa9b144cc34285",
+      "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
+      "description": "AWS announces the preview of AWS Credential Daemon (credsd) , a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security credentials on demand without requiring application code changes. You can also integrate AWS Credential Daemon directly with your own local tools and AI agents,",
+      "descriptionHtml": "&lt;p&gt;AWS announces the preview of &lt;b&gt;AWS Credential Daemon (credsd)&lt;/b&gt;, a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security credentials on demand without requiring application code changes. You can also integrate AWS Credential Daemon directly with your own local tools and AI agents, or pair it with &lt;a href=\"https://strandsagents.com/box/\"&gt;Strands Box&lt;/a&gt; to retrieve credentials by name, including third-party secrets, so they are never placed in a sandboxed agent's environment.&lt;/p&gt; \n&lt;p&gt;AWS Credential Daemon helps improve security posture and operational efficiency by centralizing credential retrieval logic and reducing the risk of credential exposure. The tool removes plaintext credentials from disk, isolating credential access at the caller level, applying inline scope-down policies so agents and tools receive only short-lived, least-privilege credentials, and providing a local audit log of every credential issuance. The tool also eliminates the need for manual credential rotation processes, reducing operational complexity for customers running hybrid and multi-cloud environments.&lt;/p&gt; \n&lt;p&gt;AWS Credential Daemon is available in preview on macOS and Linux as signed release packages (installed directly through the AWS CLI or standalone) and as open-source code under the Apache 2.0 license. To learn more about AWS Credential Daemon and get started, visit the &lt;a href=\"https://github.com/aws/credential-daemon\"&gt;project repository on GitHub&lt;/a&gt;. For more information about AWS security best practices, see the &lt;a href=\"https://docs.aws.amazon.com/cli/latest/userguide/getting-started-credsd-install.html\"&gt;AWS CLI documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "categories": [
+        "AWS Command Line Interface",
+        "AWS Iam",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws command line interface",
+        "aws iam",
+        "security identity and compliance",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "security",
+        "credential",
+        "Secret",
+        "IAM"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "1b78705a2d98ff2a",
       "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
       "description": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. A live inventory table is a continuously updated, queryable list of every object in a bucket and its metadata, stored as an Apache Iceberg table. Applications and AI agents can query it with SQL to answer questions about what a bucket holds. For example, you can find training datasets or review storage classes and encryption settings across billi",
@@ -8206,7 +8476,7 @@
         "& compliance",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "medium",
       "securityMatches": [
@@ -9121,6 +9391,88 @@
       "source": "security-blog"
     },
     {
+      "id": "ffb43f2452588a65",
+      "title": "CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw",
+      "description": "Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST Description: postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. We identified CVE-2026-139820, an issue in the foreign table file name validation in postgresql-logfdw (log_fdw) before version 1.5. A non-superuser role that has been granted log_fdw privileges might be able to read files outside the configured log directory that are readable by the database server process by supplying a crafted foreign table fil",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-205-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/01/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-139820, an issue in the foreign table file name validation in postgresql-logfdw (log_fdw) before version 1.5. A non-superuser role that has been granted log_fdw privileges might be able to read files outside the configured log directory that are readable by the database server process by supplying a crafted foreign table file name.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 1.5&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-205-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/",
+      "publishedAt": "2026-12-01T19:45:30.000Z",
+      "updatedAt": "2026-12-01T19:45:30.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "Config",
+        "role"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "4b92bb4efab76047",
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol &amp; GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "description": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Blue provides GPT-6 Sol and GPT-6 Luna with safeguards tailored for authorized defensive security work, supporting vulnerability discovery, secure code review, malware analysis, and patch validation. Daybreak Red: GPT-6 Cyber is a specialized variant of GPT-6 Astra, purpos",
+      "descriptionHtml": "&lt;p&gt;Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Blue provides GPT-6 Sol and GPT-6 Luna with safeguards tailored for authorized defensive security work, supporting vulnerability discovery, secure code review, malware analysis, and patch validation. Daybreak Red: GPT-6 Cyber is a specialized variant of GPT-6 Astra, purpose built for advanced security tasks. It scores 48.5% on ExploitGym, which measures whether a model can exploit a specified vulnerability. That is a 51% relative improvement over GPT-5.6 Cyber’s 32.1% score. Daybreak Red: GPT-6 Cyber has an improved ability to proactively discover software vulnerabilities so defenders can remediate them faster, while staying within defined task boundaries.&lt;/p&gt; \n&lt;p&gt;Daybreak Blue is the starting point for most security teams across defensive workflows including vulnerability discovery, detection engineering, and incident response. Daybreak Red is designed for advanced, authorized tasks such as vulnerability research, exploit reproduction, exploit chain analysis, and mitigation development. With GPT-6 Cyber, security teams can validate whether findings are exploitable, trace vulnerabilities to their root cause, and develop and test mitigations faster. Fewer unnecessary refusals matched by stronger identity verification, monitoring, and access controls support authorized investigations. These models run on Bedrock's inference engine with zero-operator access (ZOA) enforced at the chip during inference. Daybreak Red: GPT-6 Cyber also supports Private Safety Processing (PSP), now in preview. With PSP, inputs and outputs that Amazon Bedrock retains for automated safety review stays in your own Amazon S3 bucket, encrypted with your own AWS KMS key, so you control who can access it. The review is automated: AWS and OpenAI personnel don't read your inputs and outputs or the model's responses.&lt;/p&gt; \n&lt;p&gt;Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol &amp;amp; GPT-6 Luna are now available to eligible customers on Amazon Bedrock in supported AWS Regions. For the list of AWS Regions, see &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\"&gt;Models support by AWS Region in Amazon Bedrock&lt;/a&gt;.&amp;nbsp;Access to the models requires enrollment in &lt;a href=\"https://openai.com/form/enterprise-trusted-access-for-cyber/\"&gt;Daybreak access&lt;/a&gt; from OpenAI. To apply, complete the OpenAI application form or contact your AWS account team. Once approved, work with your account team to request access on AWS. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html\"&gt;OpenAI models documentation&lt;/a&gt;.&amp;nbsp; For more information on Private Safety Processing (preview), refer to the &lt;a href=\"http://docs.aws.amazon.com/bedrock/latest/userguide/openai-private-safety-processing.html\"&gt;Private Safety Processing for OpenAI models&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "bedrock"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "security",
+        "vulnerability",
+        "patch",
+        "access"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "245bdc74fb0d8971",
+      "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+      "description": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs. With Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use AWS Identity and Access Management (IAM), and point your applications and coding tools at a gateway. The gateway routes each request to Amazon Bedrock models or",
+      "descriptionHtml": "&lt;p&gt;Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs.&lt;/p&gt; \n&lt;p&gt;With Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use AWS Identity and Access Management (IAM), and point your applications and coding tools at a gateway. The gateway routes each request to Amazon Bedrock models or to supported external providers using your own credentials. It ties each request to the person or application that sent it, controls which models each user and group can access, and enforces daily, weekly, or monthly dollar limits. Administrators can also define fallback models for when a model is unavailable. Each request is recorded in your Amazon S3 bucket with the caller, model, and cost. You can also use Amazon CloudWatch, OpenTelemetry, and AWS CloudTrail for observability. AWS manages the gateway's infrastructure, scaling, and availability. For Amazon Bedrock models, your prompts stay within AWS.&lt;/p&gt; \n&lt;p&gt;Always using the most capable model is simple but expensive. With smart routing, complex tasks go to frontier models, and simpler ones to lower-cost models. There are no routing rules to build or maintain. Early results show smart routing delivers comparable quality at 40 to 50% lower inference cost than always using the most capable model in the family. Create a router with the models you choose, then run it in shadow mode on live traffic to see its choices and projected savings before you switch.&lt;/p&gt; \n&lt;p&gt;Amazon Bedrock Gateway and smart routing are available in preview for select customers. For more details and to request enrollment for the preview, visit the &lt;a href=\"https://aws.amazon.com/bedrock/gateway/\"&gt;Bedrock Gateway&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/bedrock/smart-routing/\"&gt;smart routing&lt;/a&gt; product pages.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "bedrock"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "Organizations",
+        "access",
+        "identity"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "e7dee3474024e74d",
       "title": "CVE-2026-134069 - Use of a default cryptographic key in the instance registration of Amazon SSM Agent on AWS Windows Server AMIs",
       "description": "Bulletin ID: 2026-197-AWS Publication Date: 11/23/2026 13:30 PM PST Description: Amazon SSM Agent is the AWS Systems Manager agent that runs on EC2 instances so they can be managed through Systems Manager. We identified CVE-2026-134069, an issue in Amazon SSM Agent on AWS-provided Windows Server AMIs released before 2026-09-09, where instances launched from the same AMI shared one instance registration key. On instances managed through Default Host Management Configuration, a local user without administrative privileges might be able to obtain the instance's Default Host Management Configurati",
@@ -9135,7 +9487,7 @@
       "tags": [
         "ssm"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "medium",
       "securityMatches": [
@@ -11388,6 +11740,34 @@
       "source": "security-blog"
     },
     {
+      "id": "f2ef5213975f8c70",
+      "title": "Introducing AWS Continuum for agents (Gated Preview)",
+      "description": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their environment and what each one can access. Continuum for agents gives security teams an up-to-date inve",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their environment and what each one can access.&lt;/p&gt; \n&lt;p&gt;Continuum for agents gives security teams an up-to-date inventory of the agents their company runs, with no tagging, registration, or code changes required from developers. For each agent, it shows identity, permissions, models, and tools, with the evidence behind each one. On AWS, Continuum for agents publishes agents running on Amazon Elastic Kubernetes Service (Amazon EKS) to AWS Agent Registry, a capability of Amazon Bedrock AgentCore, so owners can claim their agents.&lt;/p&gt; \n&lt;p&gt;Continuum for agents is available in gated preview in the US East (N. Virginia), US West (Oregon), Europe (Frankfurt), and Europe (Ireland) AWS Regions. To learn more, visit the &lt;a href=\"https://aws.amazon.com/continuum/\"&gt;AWS Continuum product page.&lt;/a&gt; To sign up for the gated preview of Continuum for agents, visit the &lt;a href=\"https://pages.awscloud.com/continuum-Preview.html\"&gt;AWS Continuum preview page.&lt;/a&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+      "publishedAt": "2026-12-01T08:19:00.000Z",
+      "updatedAt": "2026-12-01T08:19:00.000Z",
+      "categories": [
+        "Security And Compliance",
+        "Artificial Intelligence",
+        "Security Identity And Compliance"
+      ],
+      "services": [],
+      "tags": [
+        "security and compliance",
+        "artificial intelligence",
+        "security identity and compliance"
+      ],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "access"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "dd3b6d03ad3d7c90",
       "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
       "description": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM for VPC access. Now, your agents mount your file systems with no VPC configuration, making shared file storage for agents simpler than ever to set up, faster to",
@@ -11466,7 +11846,7 @@
       "tags": [
         "ecs"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -11490,7 +11870,7 @@
       "tags": [
         "opensearch"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -11509,7 +11889,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -12820,6 +13200,64 @@
       "source": "whats-new"
     },
     {
+      "id": "3bd1d8ed3e58284d",
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "description": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike coming soon. Security and application teams can protect prompts, model responses, and tool interacti",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike coming soon. Security and application teams can protect prompts, model responses, and tool interactions without building a separate enforcement integration into every agent.&lt;/p&gt; \n&lt;p&gt;Customers bring their existing provider license and credentials, add the provider in AgentCore, and choose individual detectors or an existing provider profile. The provider returns a detection result, and AgentCore policy applies the customer's policy to make the final decision. Enforcement happens outside the agent's code, so teams don't rebuild controls for every application and agents can't bypass them. Customers can combine partner results with Amazon Bedrock Guardrails and other AgentCore policy controls. Evaluation results, provider latency, errors and final decisions are available through AgentCore observability and Amazon CloudWatch.&lt;/p&gt; \n&lt;p&gt;Third-party guardrails are available in all &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html\"&gt;AWS Regions&lt;/a&gt; where AgentCore policy is supported, except for AWS GovCloud. To learn more and get started, visit the AgentCore policy documentation.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Amazon Bedrock"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "amazon bedrock",
+        "bedrock"
+      ],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "Organizations",
+        "policy"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "185c2d40e5c3678f",
+      "title": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
+      "description": "AWS Continuum for penetration testing, formerly AWS Security Agent, now offers continuous penetration testing and threat modeling as generally available. Both capabilities were previously in preview. A new console experience for Continuum for penetration testing is now available in the AWS Continuum console alongside other capabilities like Continuum for code vulnerabilities. Teams can identify and address vulnerabilities earlier in the development lifecycle through automated security testing in CI/CD pipelines and proactive threat modeling from design documents or source code. The continuous ",
+      "descriptionHtml": "&lt;p&gt;AWS Continuum for penetration testing, formerly AWS Security Agent, now offers continuous penetration testing and threat modeling as generally available. Both capabilities were previously in preview. A new console experience for Continuum for penetration testing is now available in the AWS Continuum console alongside other capabilities like Continuum for code vulnerabilities. Teams can identify and address vulnerabilities earlier in the development lifecycle through automated security testing in CI/CD pipelines and proactive threat modeling from design documents or source code.&lt;/p&gt;\n&lt;p&gt;The continuous penetration testing capability runs automated tests at deploy time from your CI/CD pipeline and surfaces findings with remediation guidance directly in pipeline output, helping teams catch security issues before they reach production. The threat modeling capability analyzes design documents or application source code using the STRIDE framework to identify security risks early in development, enabling proactive security and shift-left practices.&lt;/p&gt;\n&lt;p&gt;Continuous penetration testing and threat modeling are available in 15 AWS Regions where Continuum for penetration testing is offered. The new Continuum for penetration testing console experience is available in US East (N. Virginia) and US West (Oregon). Continuous penetration testing and threat modeling follow the same pricing as Continuum for penetration testing. For details, see &lt;a href=\"https://aws.amazon.com/continuum/pricing/\"&gt;AWS Continuum pricing&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To learn more, visit the &lt;a href=\"https://aws.amazon.com/continuum/\"&gt;AWS Continuum product page&lt;/a&gt; and see the &lt;a href=\"https://docs.aws.amazon.com/securityagent/latest/userguide/cicd-pentest.html\" target=\"_blank\"&gt;penetration testing documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "categories": [
+        "Security And Compliance",
+        "Security Identity And Compliance",
+        "Developer Tools"
+      ],
+      "services": [],
+      "tags": [
+        "security and compliance",
+        "security identity and compliance",
+        "developer tools"
+      ],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "threat"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "1c2205cb25b0e66e",
       "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
       "description": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at large scale. Data protection controls that check whether a resource is still in use are enabled by de",
@@ -13502,6 +13940,76 @@
       "source": "whats-new"
     },
     {
+      "id": "08f99de31b6274fb",
+      "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+      "description": "Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-206-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/01/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links.&lt;/p&gt; \n&lt;p&gt;All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If an installation has no network access or uses a pinned or fallback runtime, it might not update on its own. No workarounds are available.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-206-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+      "publishedAt": "2026-12-01T21:12:05.000Z",
+      "updatedAt": "2026-12-01T21:12:05.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "5b9d2076e10515ab",
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "description": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within their budgets. Access to the weights gives customers the flexibility to customize the model and choose ",
+      "descriptionHtml": "&lt;p&gt;Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections.&lt;/p&gt; \n&lt;p&gt;Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within their budgets. Access to the weights gives customers the flexibility to customize the model and choose where and how they deploy it.&amp;nbsp;You can fine-tune Amazon Ergo with your data on SageMaker AI, using ready-to-use recipes or your own.&lt;/p&gt; \n&lt;p&gt;When customers run inference with Amazon Ergo on Amazon Bedrock, they benefit from the service’s built-in security and data privacy protections, including zero data retention and zero operator access, subject to automated abuse detection. Prompts and outputs are not used to train models, and AWS personnel cannot access customer data.&amp;nbsp;AWS offers intellectual property (IP) indemnity coverage for outputs of generally available Amazon models, including Ergo, on Amazon Bedrock.&lt;/p&gt; \n&lt;p&gt;Amazon Ergo is available through US and Global cross-Region inference. US cross-Region inference routes requests only among US East (N. Virginia), US West (Oregon), US West (N. California), and US East (Ohio), keeping data in the US. Global cross-Region inference can route requests to any Region where the model is enabled, including Regions in the EU and Asia Pacific. Amazon Ergo is not available in China. Learn more at the &lt;u&gt;&lt;a href=\"https://aws.amazon.com/ergo\"&gt;Amazon Ergo product page&lt;/a&gt;&lt;/u&gt;&amp;nbsp;and the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\"&gt;user guide&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z",
+      "categories": [
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "bedrock"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "access",
+        "privacy"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "8ad749092f044061",
+      "title": "Introducing AWS Continuum web app (Gated Preview)",
+      "description": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum web app, you can ask security questions in natural language, review findings in the context of your environment, and explore recommended fixes. It combines find",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools.&lt;/p&gt; \n&lt;p&gt;With the Continuum web app, you can ask security questions in natural language, review findings in the context of your environment, and explore recommended fixes. It combines findings from Continuum for code vulnerabilities, penetration testing, software supply chain, agents, and threats, along with findings from AWS Security Hub. Each finding comes with the evidence behind it, so your team understands why a risk matters and can act on it within the guardrails you define.&lt;/p&gt; \n&lt;p&gt;You can access the Continuum web app through a dedicated URL and sign in with your single sign-on credentials. It is available in gated preview in the US East (N. Virginia), US West (Oregon), Europe (Frankfurt), and Europe (Ireland) AWS Regions. To learn more, visit the &lt;a href=\"https://aws.amazon.com/continuum/\"&gt;AWS Continuum product page&lt;/a&gt;. To request access, visit the &lt;a href=\"https://pages.awscloud.com/continuum-Preview.html\"&gt;AWS Continuum preview page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "categories": [
+        "AWS Security Hub",
+        "Security Identity And Compliance"
+      ],
+      "services": [],
+      "tags": [
+        "aws security hub",
+        "security identity and compliance"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "c84468bd82512759",
       "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
       "description": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs by using S3 Intelligent-Tiering as compared to S3 Standard. You can set or update the default storage",
@@ -13562,7 +14070,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [],
@@ -14845,349 +15353,6 @@
       ],
       "tags": [
         "emr"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "a9e567736741c200",
-      "title": "CVE-2026-18733 - Prompt injection bypasses shell tool consent gate in Strands Agents Tools",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-072-aws/",
-      "publishedAt": "2026-10-21T19:53:56.000Z",
-      "updatedAt": "2026-10-21T19:53:56.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "d52a14a1f86c555b",
-      "title": "AWS Transform now builds new networks and modernizes security groups",
-      "description": "AWS Transform for migrations now gives you three ways to bring your network to AWS. In addition to migrating and modernizing your existing network, you can build a new network from scratch or convert your on-premises access rules into optimized security groups and deploy them into existing VPCs. Whichever path you choose, you arrive on AWS with a secure and scalable network foundation. On-premises networks accumulate years of definitions and access rules that you may not want to carry to AWS as-is. For a clean start, AWS Transform builds a new network aligned to AWS best practices. To bring yo",
-      "descriptionHtml": "&lt;p&gt;AWS Transform for migrations now gives you three ways to bring your network to AWS. In addition to migrating and modernizing your existing network, you can build a new network from scratch or convert your on-premises access rules into optimized security groups and deploy them into existing VPCs. Whichever path you choose, you arrive on AWS with a secure and scalable network foundation.&lt;/p&gt; \n&lt;p&gt;On-premises networks accumulate years of definitions and access rules that you may not want to carry to AWS as-is. For a clean start, AWS Transform builds a new network aligned to AWS best practices. To bring your access rules with you, AWS Transform converts them into security groups and modernizes them as it goes, detecting stale rules and recommending optimizations, then deploys the groups into your existing VPCs without redeploying your network stack.&lt;/p&gt; \n&lt;p&gt;These capabilities&amp;nbsp;allow you migrate to any &lt;a href=\"https://docs.aws.amazon.com/transform/latest/userguide/transform-vmware-connect-target-account.html#transform-vmware-cta-supported-regions\"&gt;AWS commercial or GovCloud Region&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To get started, see &lt;a href=\"https://docs.aws.amazon.com/transform/latest/userguide/transform-vmware-migrate-network.html\"&gt;Migrate networks&lt;/a&gt;. To learn more, visit &lt;a href=\"https://aws.amazon.com/transform/migrations/\"&gt;AWS Transform for migrations&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-transform-new-networks/",
-      "publishedAt": "2026-10-21T08:00:00.000Z",
-      "updatedAt": "2026-10-21T08:00:00.000Z",
-      "categories": [
-        "Amazon Vpc",
-        "Migration",
-        "Marketing:Migration To Aws",
-        "Networking"
-      ],
-      "services": [
-        "VPC"
-      ],
-      "tags": [
-        "amazon vpc",
-        "migration",
-        "marketing:migration to aws",
-        "networking",
-        "vpc"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "access",
-        "Security Group"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "400ebd7092e44615",
-      "title": "CVE-2026-112407 - Incorrect privilege assignment in AWS CICD-toolchain-for-serverless-applications",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-141-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-141-aws/",
-      "publishedAt": "2026-10-20T20:41:20.000Z",
-      "updatedAt": "2026-10-20T20:41:20.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "cb73a985eeb8fd07",
-      "title": "Amazon WorkSpaces simplifies secure AI agent access to enterprise cloud desktops with less infrastructure to operate and manage",
-      "description": "WorkSpaces for AI agents now handles authentication and desktop connections as part of the managed Model Context Protocol (MCP) service, so you can connect agents to governed cloud desktops, removing the need to write custom code. This makes it easy to use WorkSpaces with any client that supports MCP. Connecting an agent to a desktop previously required you to manage presession requirements; generate, invoke, and rotate streaming URLs manually, adding complexity every time a session expired. You can now create sessions with your existing AWS credentials through OAuth 2.0, and the service handl",
-      "descriptionHtml": "&lt;p&gt;WorkSpaces for AI agents now handles authentication and desktop connections as part of the managed Model Context Protocol (MCP) service, so you can connect agents to governed cloud desktops, removing the need to write custom code. This makes it easy to use WorkSpaces with any client that supports MCP.&lt;/p&gt; \n&lt;p&gt;Connecting an agent to a desktop previously required you to manage presession requirements; generate, invoke, and rotate streaming URLs manually, adding complexity every time a session expired. You can now create sessions with your existing AWS credentials through OAuth 2.0, and the service handles the connection lifecycle. You configure once which desktop stack to use, and your agents reach the right desktop without ever seeing or handling the underlying streaming connection. You can also query session state to see which desktop stack, fleet, and session an agent is connected to, and generate a link for real-time observability of your agent. This gives you visibility and auditability over active agent work to know what your agents are doing and where.&lt;/p&gt; \n&lt;p&gt;To help your agents work with multiple applications, they can now discover and launch applications through a catalog&amp;nbsp;MCP Tool rather than navigating menus. Using these new tools, agents can list the available applications, launch one or several at runtime, and switch between them, replacing the start-menu and taskbar navigation with a programmatic, deterministic path that improves accuracy and reduces token cost.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;WorkSpaces for AI agents runs agent sessions inside the same network isolation and compliance boundaries that govern your human workforce, inheriting the VPC controls, data-loss prevention policies, and session-level security posture that enterprises have already configured. The service is also now available in four additional AWS Regions: South America (São Paulo), Europe (Milan), Europe (Spain), and Asia Pacific (Malaysia).&lt;/p&gt; \n&lt;p&gt;To get started operating AI agents on WorkSpaces, visit: &lt;a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/agent-access.html\"&gt;https://docs.aws.amazon.com/appstream2/latest/developerguide/agent-access.html&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/workspaces-ai-agents-oauth-connection-management",
-      "publishedAt": "2026-10-20T17:00:00.000Z",
-      "updatedAt": "2026-10-20T17:00:00.000Z",
-      "categories": [
-        "Desktop And App Streaming",
-        "Amazon Workspaces"
-      ],
-      "services": [
-        "WorkSpaces"
-      ],
-      "tags": [
-        "desktop and app streaming",
-        "amazon workspaces",
-        "workspaces"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "authentication",
-        "access",
-        "credential"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "909912d5e468a3d4",
-      "title": "CVE-2026-18140 - Uncontrolled recursion in the aws-smithy-json unknown-key skip path allows unauthenticated remote denial of service in smithy-rs generated servers",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-067-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "437deb5729164c09",
-      "title": "CVE-2026-16756 - Allocation of resources without limits in the default aws-smithy-http-server serve() path allows unauthenticated Slowloris denial of service",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-064-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "bd2d052cdc5dd51f",
-      "title": "CVE-2026-16796 - Improper neutralization of argument delimiters in AWS Bedrock AgentCore Python SDK install_packages()",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-065-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "bedrock"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "9f0c144c2dd575e2",
-      "title": "Incomplete fix for CVE-2025-4318 code injection in Amazon &amp;commat;aws-amplify/codegen-ui-react",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-066-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [
-        "Amplify"
-      ],
-      "tags": [
-        "amplify"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "2145282344d50d00",
-      "title": "CVE-2026-15895: OS command injection in jsii-diff in AWS jsii",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-057-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "7cd2f8576053ef3e",
-      "title": "CVE-2026-12283 - Issue with Athena Federated Query Synapse Connector",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-059-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [
-        "Athena"
-      ],
-      "tags": [
-        "athena"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "9862c9a2f36c4840",
-      "title": "CVE-2026-15415 - Path traversal and arbitrary file write in the workflow linters of aws-healthomics-mcp-server",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-060-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "4872613c1c751f04",
-      "title": "CVE-2026-15737 - Sensitive content disclosure via OpenTelemetry spans in AgentCore Python SDK",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-058-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "e3fabffaaedf4224",
-      "title": "CVE-2026-15643 - AWS HealthLake MCP Server SSRF via Unvalidated Pagination URL",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-054-aws/",
-      "publishedAt": "2026-10-19T18:13:27.000Z",
-      "updatedAt": "2026-10-19T18:13:27.000Z",
-      "categories": [],
-      "services": [
-        "HealthLake"
-      ],
-      "tags": [
-        "healthlake"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "331468d003f9eadc",
-      "title": "CVE-2026-14265- Deserialization of Untrusted Data in AWS Advanced JDBC Wrapper RemoteQueryCachePlugin",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-051-aws/",
-      "publishedAt": "2026-10-19T18:13:26.000Z",
-      "updatedAt": "2026-10-19T18:13:26.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "75ab7f449a41c1c6",
-      "title": "CVE-2026-12957 and CVE-2026-12958 - Issues in Language Servers for AWS and Amazon Q Developer Plugins",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-047-aws/",
-      "publishedAt": "2026-10-19T18:13:26.000Z",
-      "updatedAt": "2026-10-19T18:13:26.000Z",
-      "categories": [],
-      "services": [
-        "Q"
-      ],
-      "tags": [
-        "q"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "f6b44a85a3a61242",
-      "title": "Issue with containerd CRI Plugin - CVE-2026-50195, CVE-2026-53488, CVE-2026-53492, CVE-2026-53489, CVE-2026-47262",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-046-aws/",
-      "publishedAt": "2026-10-19T18:13:26.000Z",
-      "updatedAt": "2026-10-19T18:13:26.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "8741d91c10502e44",
-      "title": "CVE-2026-13760 - OS Command Injection in NodejsFunction Docker Bundling in aws-cdk-lib",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-050-aws/",
-      "publishedAt": "2026-10-19T18:13:26.000Z",
-      "updatedAt": "2026-10-19T18:13:26.000Z",
-      "categories": [],
-      "services": [
-        "CDK"
-      ],
-      "tags": [
-        "cdk"
       ],
       "isNew": true,
       "securityScore": 30,
