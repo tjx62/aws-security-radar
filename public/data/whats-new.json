@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T05:29:01.317Z",
+  "lastUpdated": "2026-12-03T09:54:09.972Z",
   "itemCount": 500,
   "items": [
     {
@@ -81,7 +81,7 @@
         "security blog",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -123,7 +123,7 @@
         "kms",
         "cloudhsm"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -166,7 +166,7 @@
         "security blog",
         "cognito"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -3283,6 +3283,7 @@
       "updatedAt": "2026-12-01T18:33:39.000Z",
       "categories": [
         "Announcements",
+        "AWS Re:Invent",
         "Foundational (100)",
         "Security",
         "Identity",
@@ -3292,6 +3293,7 @@
       "services": [],
       "tags": [
         "announcements",
+        "aws re:invent",
         "foundational (100)",
         "security",
         "identity",
@@ -5837,7 +5839,7 @@
         "& compliance",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 70,
       "securityLevel": "high",
       "securityMatches": [
@@ -7163,6 +7165,39 @@
       "source": "whats-new"
     },
     {
+      "id": "18a7b607352b8d0c",
+      "title": "Accelerating the adoption of post-quantum cryptography",
+      "description": "AWS joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated by the National […]",
+      "descriptionHtml": "AWS joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated by the National […]",
+      "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
+      "publishedAt": "2026-12-03T03:45:45.000Z",
+      "updatedAt": "2026-12-03T03:45:45.000Z",
+      "categories": [
+        "Announcements",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Post Quantum Cryptography",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "announcements",
+        "security",
+        "identity",
+        "& compliance",
+        "post quantum cryptography",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security"
+      ],
+      "source": "security-blog"
+    },
+    {
       "id": "4dfb6689dbe28b6a",
       "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
       "description": "Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST Description: We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. When an API key bound to an allowlisted host through HTTP_REQUEST_TOKEN_CONFIG is sent with the api_key auth type, the tool forwarded the key in the X-API-Key header when the allowlisted host redirected the request to a different host. An actor who can place content that an agent reads, and who knows of a redirect on an allowlisted host to a host they control, might obtain the key. The issue is limited to disclos",
@@ -7198,7 +7233,7 @@
       "tags": [
         "config"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -8443,7 +8478,7 @@
         "post quantum cryptography",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "medium",
       "securityMatches": [
@@ -11740,6 +11775,44 @@
       "source": "security-blog"
     },
     {
+      "id": "b9d665a9d90b3123",
+      "title": "CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
+      "description": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox. Impacted versions: Refer to the a",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-207-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/02/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 0.2.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-207-1-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/",
+      "publishedAt": "2026-12-02T21:10:40.000Z",
+      "updatedAt": "2026-12-02T21:10:40.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "replacement"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "e4d89af65302a80f",
+      "title": "CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
+      "description": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox. Impacted versions: Refer to the a",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-207-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/02/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 0.2.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-207-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/",
+      "publishedAt": "2026-12-02T20:15:37.000Z",
+      "updatedAt": "2026-12-02T20:15:37.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "replacement"
+      ],
+      "source": "security-bulletin"
+    },
+    {
       "id": "f2ef5213975f8c70",
       "title": "Introducing AWS Continuum for agents (Gated Preview)",
       "description": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their environment and what each one can access. Continuum for agents gives security teams an up-to-date inve",
@@ -13200,6 +13273,69 @@
       "source": "whats-new"
     },
     {
+      "id": "21b66169580c08f8",
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "description": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers to networking questions, at the scale of your entire network, so they can resolve issues faster and prevent future ones. Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers to networking questions, at the scale of your entire network, so they can resolve issues faster and prevent future ones.&lt;/p&gt; \n&lt;p&gt;Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics, and logs. With the networking specialist, AWS Ops Agent improves the accuracy, efficiency, and confidence of its reasoning. It does so by applying AWS networking runbooks and best practices learned from real AWS networking incidents, builds a topology of your network ahead of time to answer faster across thousands of Amazon Virtual Private Clouds (Amazon VPCs) across accounts and Regions, and uses automated reasoning to verify paths rather than infer them.&lt;/p&gt; \n&lt;p&gt;You can ask questions such as:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Why did payments slow down after the routing change?\" The specialist uses networking runbooks to find that a firewall had expired idle connections, so requests retried, a cause a route check would miss.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Can any of my AWS WAF WebACLs be bypassed?\" The specialist analyzes your network to raise findings for firewall configurations that don't meet AWS best practices and prioritizes them based on Internet reachability.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Is my development VPC isolated from my production VPC?\" Automated reasoning checks every path between them and shows where isolation breaks or confirms that it holds, so the answer is verified.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;p&gt;AWS Ops Agent for networking is available in preview at no charge in select &lt;a href=\"https://docs.aws.amazon.com/network-manager/latest/ops-agent-networking/ops-agent-networking-supported-regions.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt;. To get started, add the Networking specialist to your Agent Space in the AWS Ops Agent&amp;nbsp;&lt;a href=\"https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fus-east-1.console.aws.amazon.com%2Faidevops%2Fhome%3Fca-oauth-flow-id%3D268c%26hashArgs%3D%2523%26isauthcode%3Dtrue%26oauthStart%3D1795985193125%26region%3Dus-east-1%26state%3DhashArgsFromTB_us-east-1_3bca8e074496e75e&amp;amp;client_id=arn%3Aaws%3Asignin%3A%3A%3Aconsole%2Fcloudsmith&amp;amp;forceMobileApp=0&amp;amp;oauth_region=us-east-1&amp;amp;code_challenge=3psxCYjhuJh9xbg6TUbnDrLV39m7Vs7uSMWnNtE-nJ0&amp;amp;code_challenge_method=SHA-256\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;console&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "categories": [
+        "Amazon Vpc",
+        "Networking"
+      ],
+      "services": [
+        "VPC"
+      ],
+      "tags": [
+        "amazon vpc",
+        "networking",
+        "vpc"
+      ],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "CloudTrail",
+        "Config"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "adca6fdcd49f449b",
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "description": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared clusters. Each tenant, represented as a data group, can now be encrypted with its own AWS KMS key, restored from a backup independently, and moved between clusters within seconds, with no application changes. Traditionally, developers building multi-tenant applications had to choose between a dedicated dat",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared clusters. Each tenant, represented as a data group, can now be encrypted with its own AWS KMS key, restored from a backup independently, and moved between clusters within seconds, with no application changes.&lt;/p&gt; \n&lt;p&gt;Traditionally, developers building multi-tenant applications had to choose between a dedicated database cluster per tenant for individual control, which raises cost and operational burden, or a shared cluster that lowers cost but gives up per-tenant flexibility. With data groups, you no longer have to choose up front. Each tenant is managed independently within a shared cluster, so you keep per-tenant control while sharing infrastructure. &amp;nbsp;As needs evolve, you can move a tenant to a different cluster in seconds regardless of data size, enabling you to give a fast-growing tenant its own dedicated cluster, consolidate underutilized clusters as workloads shrink, or rebalance tenants to resolve noisy-neighbor contention, without building custom tooling. You can also restore a single data group on its own, for instance to recover from human error, without restoring the entire cluster.&lt;/p&gt; \n&lt;p&gt;You can use data groups with Amazon Aurora PostgreSQL version 19 beta 4 in the Amazon RDS Database Preview environment in the US East (Ohio) Region through the Amazon RDS console, AWS CLI, and Amazon RDS API. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups.html\"&gt;user guide&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "categories": [
+        "Amazon Rds",
+        "Amazon Aurora",
+        "Databases"
+      ],
+      "services": [
+        "RDS",
+        "Aurora"
+      ],
+      "tags": [
+        "amazon rds",
+        "amazon aurora",
+        "databases",
+        "rds",
+        "aurora"
+      ],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "KMS",
+        "encrypt"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "3bd1d8ed3e58284d",
       "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
       "description": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike coming soon. Security and application teams can protect prompts, model responses, and tool interacti",
@@ -13940,6 +14076,23 @@
       "source": "whats-new"
     },
     {
+      "id": "75851314efc1f0e6",
+      "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
+      "description": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server. Impacted versions: >= 0.0.9 AND Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-208-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/02/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 0.0.9 AND &amp;lt; 0.1.10&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-208-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/",
+      "publishedAt": "2026-12-02T21:36:14.000Z",
+      "updatedAt": "2026-12-02T21:36:14.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [],
+      "source": "security-bulletin"
+    },
+    {
       "id": "08f99de31b6274fb",
       "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
       "description": "Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If",
@@ -14053,7 +14206,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [],
@@ -15244,116 +15397,6 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "cdcbfeab8293c2e1",
-      "title": "CVE-2026-19642 &amp; CVE-2026-19643 - Memory-safety issues in the Base64 decoder in the AWS SDK for C&amp;plus;&amp;plus;",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-080-aws/",
-      "publishedAt": "2026-10-21T19:53:57.000Z",
-      "updatedAt": "2026-10-21T19:53:57.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "f734b122e75aa45d",
-      "title": "CVE-2026-19111 - Insecure direct object reference in Strands Agents Tools memory tools",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-077-aws/",
-      "publishedAt": "2026-10-21T19:53:56.000Z",
-      "updatedAt": "2026-10-21T19:53:56.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "d735407de187bd28",
-      "title": "CVE-2026-18830 - Issue with Amazon Bedrock AgentCore harness – Insufficient Input Validation",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-073-aws/",
-      "publishedAt": "2026-10-21T19:53:56.000Z",
-      "updatedAt": "2026-10-21T19:53:56.000Z",
-      "categories": [],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "bedrock"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "06f7f0462e83cbde",
-      "title": "CVE-2026-18953 - Improper limitation of a pathname in AWS Transform MCP Server",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-075-aws/",
-      "publishedAt": "2026-10-21T19:53:56.000Z",
-      "updatedAt": "2026-10-21T19:53:56.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "54166e0964c1dfbc",
-      "title": "CVE-2026-18656 &amp; CVE-2026-18657 - Issue with Kiro IDE and CLI - Executable Resolution from Untrusted Project Directory on Windows",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-074-aws/",
-      "publishedAt": "2026-10-21T19:53:56.000Z",
-      "updatedAt": "2026-10-21T19:53:56.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "b24d11714026b96d",
-      "title": "CVE-2026-18654 - Disabled SSH host key verification in AWS CLI EMR helper commands",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-071-aws/",
-      "publishedAt": "2026-10-21T19:53:56.000Z",
-      "updatedAt": "2026-10-21T19:53:56.000Z",
-      "categories": [],
-      "services": [
-        "EMR"
-      ],
-      "tags": [
-        "emr"
-      ],
       "isNew": true,
       "securityScore": 30,
       "securityLevel": "high",
