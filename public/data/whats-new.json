@@ -1,7 +1,50 @@
 {
-  "lastUpdated": "2026-12-04T16:41:10.738Z",
+  "lastUpdated": "2026-12-05T16:51:48.604Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "94f881dd56c3b394",
+      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "description": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM) with IAM agent and workload identity. You manage these identities centrally across your organization, and AWS Security Token Service (AWS STS) checks facts about each workload before it issues short-lived credentials. […]",
+      "descriptionHtml": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM) with IAM agent and workload identity. You manage these identities centrally across your organization, and AWS Security Token Service (AWS STS) checks facts about each workload before it issues short-lived credentials. […]",
+      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "publishedAt": "2026-12-04T18:03:27.000Z",
+      "updatedAt": "2026-12-04T18:03:27.000Z",
+      "categories": [
+        "Announcements",
+        "AWS Identity And Access Management (IAM)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "AWS IAM",
+        "Security Blog"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "announcements",
+        "aws identity and access management (iam)",
+        "security",
+        "identity",
+        "& compliance",
+        "aws iam",
+        "security blog",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "security",
+        "access",
+        "identity",
+        "token",
+        "credential"
+      ],
+      "source": "security-blog"
+    },
     {
       "id": "403eb1f0e712c8a6",
       "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
@@ -7165,6 +7208,40 @@
       "source": "whats-new"
     },
     {
+      "id": "63cbb4bd1c6474f3",
+      "title": "Introducing AWS Credential Daemon",
+      "description": "Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer’s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts. Today, we’re […]",
+      "descriptionHtml": "Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer’s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts. Today, we’re […]",
+      "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+      "publishedAt": "2026-12-04T21:57:05.000Z",
+      "updatedAt": "2026-12-04T21:57:05.000Z",
+      "categories": [
+        "Announcements",
+        "Foundational (100)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "announcements",
+        "foundational (100)",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "access",
+        "credential"
+      ],
+      "source": "security-blog"
+    },
+    {
       "id": "18a7b607352b8d0c",
       "title": "Accelerating the adoption of post-quantum cryptography",
       "description": "Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated by the National […]",
@@ -13328,6 +13405,27 @@
       "source": "whats-new"
     },
     {
+      "id": "722aae527d74359d",
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "description": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It gives you accurate, verified answers to networking questions in minutes, at the scale of your entire network, so they can resolve issues faster and prevent future ones. Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metr",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It gives you accurate, verified answers to networking questions in minutes, at the scale of your entire network, so they can resolve issues faster and prevent future ones.&lt;/p&gt; \n&lt;p&gt;Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics, and logs. With the networking specialist, AWS Ops Agent improves the accuracy, efficiency, and confidence of its reasoning. It does so by applying AWS networking runbooks and best practices learned from real AWS networking incidents, builds a topology of your network ahead of time to answer faster across thousands of Amazon Virtual Private Clouds (Amazon VPCs) across accounts and Regions, and uses automated reasoning to verify paths rather than infer them.&lt;/p&gt; \n&lt;p&gt;You can ask questions such as:&lt;/p&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Why did payments slow down after the routing change?\" The specialist uses networking runbooks to find that a firewall had expired idle connections, so requests retried, a cause a route check would miss.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Can any of my AWS WAF WebACLs be bypassed?\" The specialist analyzes your network to raise findings for firewall configurations that don't meet AWS best practices and prioritizes them based on Internet reachability.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;ul&gt; \n &lt;li&gt;\"Is my development VPC isolated from my production VPC?\" Automated reasoning checks every path between them and shows where isolation breaks or confirms that it holds, so the answer is verified.&lt;/li&gt; \n&lt;/ul&gt; \n&lt;p&gt;AWS Ops Agent for networking is available in preview at no charge in select &lt;a href=\"https://docs.aws.amazon.com/network-manager/latest/ops-agent-networking/ops-agent-networking-supported-regions.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt;. To get started, add the Networking specialist to your Agent Space in the AWS Ops Agent &lt;a href=\"https://us-east-1.console.aws.amazon.com/aidevops/home?region=us-east-1\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;console&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "updatedAt": "2026-12-02T15:00:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "CloudTrail",
+        "Config"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "21b66169580c08f8",
       "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
       "description": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers to networking questions, at the scale of your entire network, so they can resolve issues faster and prevent future ones. Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics",
@@ -15363,61 +15461,6 @@
         "dynamodb",
         "cdk"
       ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "f127ef3abc5b1710",
-      "title": "CVE-2026-85786 - Incomplete fix for CVE-2026-75936 memory-amplification denial of service in Amazon ion-java",
-      "description": "Bulletin ID: 2026-100-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 09/04/2026 12:30 PM PDT Description: ion-java is a Java library that implements the Amazon Ion data format specification. We identified CVE-2026-85786, memory-amplification denial of service via highly compressed data expansion. ion-java 1.12.0 added a GZIP auto-decompression opt-out for CVE-2026-75936, but the implementation of the opt-out in 1.12.0 was insufficient to address the issue. Impacted versions: Please refer to the article below for the most up-to-date and complete information relate",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-100-AWS&lt;br&gt; &lt;b&gt;Scope:&lt;/b&gt; AWS&lt;br&gt; &lt;b&gt;Content Type:&lt;/b&gt; Important (requires attention)&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 09/04/2026 12:30 PM PDT&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;ion-java is a Java library that implements the Amazon Ion data format specification. We identified CVE-2026-85786, memory-amplification denial of service via highly compressed data expansion. ion-java 1.12.0 added a GZIP auto-decompression opt-out for CVE-2026-75936, but the implementation of the opt-out in 1.12.0 was insufficient to address the issue.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 1.12.1&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-100-aws/",
-      "publishedAt": "2026-10-21T21:41:06.000Z",
-      "updatedAt": "2026-10-21T21:41:06.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "6f970edb765cdbf6",
-      "title": "CVE-2026-85012 - OS command injection in the Amazon CodeCatalyst blueprints SDK",
-      "description": "Bulletin ID: 2026-095-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 09/03/2026 10:00 AM PDT Description: Amazon CodeCatalyst blueprints are reusable project templates that generate a software project. The @amazon-codecatalyst/blueprints.blueprint npm package is the open source framework that blueprint authors build on, published from github.com/aws/codecatalyst-blueprints. We identified CVE-2026-85012 in the blueprint resynthesis framework. During resynthesis, the framework reads the .ownership-file from the existing project to determine which files a blueprint ",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-095-AWS&lt;br&gt; &lt;b&gt;Scope:&lt;/b&gt; AWS&lt;br&gt; &lt;b&gt;Content Type:&lt;/b&gt; Important (requires attention)&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 09/03/2026 10:00 AM PDT&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Amazon CodeCatalyst blueprints are reusable project templates that generate a software project. The @amazon-codecatalyst/blueprints.blueprint npm package is the open source framework that blueprint authors build on, published from github.com/aws/codecatalyst-blueprints.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-85012 in the blueprint resynthesis framework. During resynthesis, the framework reads the .ownership-file from the existing project to determine which files a blueprint may modify. In versions before 0.3.156, the owner field of a [local] merge strategy entry in the .ownership-file was passed to an operating system command through a shell without validation. A user with permission to commit to a repository in the project could place shell metacharacters in that field and execute arbitrary commands in the environment performing resynthesis, with the privileges and credentials available to that environment.&lt;/p&gt; \n&lt;p&gt;No action is required for use of the Amazon CodeCatalyst service. Resynthesis runs in an isolated per-project environment with scoped credentials, and the service applies server-side validation there that rejects [local] merge strategy commands outside a restricted allowlisted form, including for blueprint versions published before 0.3.156.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt;= 0.3.155&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-095-aws/",
-      "publishedAt": "2026-10-21T21:37:41.000Z",
-      "updatedAt": "2026-10-21T21:37:41.000Z",
-      "categories": [],
-      "services": [
-        "CodeCatalyst"
-      ],
-      "tags": [
-        "codecatalyst"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "452b2893ed15a861",
-      "title": "CVE-2026-84851- Uncontrolled recursion in the Ion reader in Amazon Ion-C before 1.1.6",
-      "description": "Bulletin ID: 2026-094-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 09/02/2026 13:30 AM PDT Description: Amazon Ion-C (ion-c) is the C implementation of the Amazon Ion data serialization format. It is distributed as an open-source library (amazon-ion/ion-c) that applications embed to read and write Ion text and binary data. We identified CVE-2026-84851, an uncontrolled recursion issue in versions before 1.1.6 that might allow a remote unauthenticated actor to craft Ion data that exhausts the native call stack and crashes the application using the library, result",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-094-AWS&lt;br&gt; &lt;b&gt;Scope:&lt;/b&gt; AWS&lt;br&gt; &lt;b&gt;Content Type:&lt;/b&gt; Important (requires attention)&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 09/02/2026 13:30 AM PDT&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Amazon Ion-C (ion-c) is the C implementation of the Amazon Ion data serialization format. It is distributed as an open-source library (amazon-ion/ion-c) that applications embed to read and write Ion text and binary data. We identified CVE-2026-84851, an uncontrolled recursion issue in versions before 1.1.6 that might allow a remote unauthenticated actor to craft Ion data that exhausts the native call stack and crashes the application using the library, resulting in a denial of service.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 1.1.6&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-094-aws/",
-      "publishedAt": "2026-10-21T21:37:41.000Z",
-      "updatedAt": "2026-10-21T21:37:41.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
       "isNew": true,
       "securityScore": 30,
       "securityLevel": "high",
