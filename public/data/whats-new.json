@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:51:48.604Z",
+  "lastUpdated": "2026-12-06T16:51:44.477Z",
   "itemCount": 500,
   "items": [
     {
@@ -6490,7 +6490,7 @@
         "aws iam",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 65,
       "securityLevel": "critical",
       "securityMatches": [
@@ -11992,7 +11992,7 @@
         "vpc",
         "connect"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -14229,6 +14229,35 @@
       "source": "whats-new"
     },
     {
+      "id": "442b4bda3dbcae5a",
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "description": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security and compliance posture of AWS. GLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It runs 28 layers of the GLM-5 base model across two iterations, so it reasons more deeply at a 750B-parameter scale without adding parameters. Z.ai reports intelligence comparable to models with 2T ",
+      "descriptionHtml": "&lt;p&gt;Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security and compliance posture of AWS.&lt;/p&gt; \n&lt;p&gt;GLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It runs 28 layers of the GLM-5 base model across two iterations, so it reasons more deeply at a 750B-parameter scale without adding parameters. Z.ai reports intelligence comparable to models with 2T to 3T parameters. GLM 5.4 combines a 1-million-token context window with up to 128K output tokens, and its Low, High, and Highest reasoning settings let you balance latency and token consumption against task difficulty.&lt;/p&gt; \n&lt;p&gt;GLM 5.4 is available to eligible enterprise customers and is accessible through the US and Global cross-Region inference profiles. To get started, you can access the model in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles, and pricing, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-zai.html\"&gt;Amazon Bedrock documentation&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://aws.amazon.com/bedrock/\"&gt;Amazon Bedrock product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "publishedAt": "2026-12-04T21:43:00.000Z",
+      "updatedAt": "2026-12-04T21:43:00.000Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Amazon Bedrock"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "amazon bedrock",
+        "bedrock"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "compliance"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "75851314efc1f0e6",
       "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
       "description": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server. Impacted versions: >= 0.0.9 AND Refer to the article for the most up-to-date and complete information.",
@@ -15439,29 +15468,6 @@
       "services": [],
       "tags": [],
       "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "adc796320b63ee36",
-      "title": "CVE-2026-85654 - Code injection in the CDK generator in Amazon awslabs.dynamodb-mcp-server",
-      "description": "Bulletin ID: 2026-097-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 09/04/2026 10:00 AM PDT Description: Amazon awslabs.dynamodb-mcp-server is an open-source Model Context Protocol (MCP) server that enables AI coding assistants to interact with Amazon DynamoDB, including table design, data modeling, and CDK infrastructure generation. We identified CVE-2026-85654, an improper neutralization of special elements used in a template engine in the CDK generator component. Under certain circumstances, a context-dependent actor could execute arbitrary code on the host t",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-097-AWS&lt;br&gt; &lt;b&gt;Scope:&lt;/b&gt; AWS&lt;br&gt; &lt;b&gt;Content Type:&lt;/b&gt; Important (requires attention)&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 09/04/2026 10:00 AM PDT&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Amazon awslabs.dynamodb-mcp-server is an open-source Model Context Protocol (MCP) server that enables AI coding assistants to interact with Amazon DynamoDB, including table design, data modeling, and CDK infrastructure generation. We identified CVE-2026-85654, an improper neutralization of special elements used in a template engine in the CDK generator component. Under certain circumstances, a context-dependent actor could execute arbitrary code on the host that deploys the generated application via crafted table, index, or attribute names in a data model file.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 2.0.10 AND &amp;lt;= 2.1.5&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-097-aws/",
-      "publishedAt": "2026-10-21T21:41:06.000Z",
-      "updatedAt": "2026-10-21T21:41:06.000Z",
-      "categories": [],
-      "services": [
-        "DynamoDB",
-        "CDK"
-      ],
-      "tags": [
-        "dynamodb",
-        "cdk"
-      ],
-      "isNew": true,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [],
