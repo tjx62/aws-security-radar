@@ -1,7 +1,93 @@
 {
-  "lastUpdated": "2026-12-06T16:51:44.477Z",
+  "lastUpdated": "2026-12-07T21:29:02.082Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "490d4d035bd8fabf",
+      "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+      "description": "Many applications encrypt data keys and other secrets with an RSA key in AWS Key Management Service (AWS KMS). This post shows you how to help protect those secrets with a quantum-resistant alternative. AWS KMS is a managed service for creating and controlling the cryptographic keys that protect your data. It now supports Module-Lattice-Based Key-Encapsulation […]",
+      "descriptionHtml": "Many applications encrypt data keys and other secrets with an RSA key in AWS Key Management Service (AWS KMS). This post shows you how to help protect those secrets with a quantum-resistant alternative. AWS KMS is a managed service for creating and controlling the cryptographic keys that protect your data. It now supports Module-Lattice-Based Key-Encapsulation […]",
+      "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+      "publishedAt": "2026-12-07T20:04:04.000Z",
+      "updatedAt": "2026-12-07T20:04:04.000Z",
+      "categories": [
+        "Advanced (300)",
+        "AWS Key Management Service",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Technical How To",
+        "AWS KMS",
+        "Encryption",
+        "Post Quantum Cryptography",
+        "Security Blog"
+      ],
+      "services": [
+        "KMS"
+      ],
+      "tags": [
+        "advanced (300)",
+        "aws key management service",
+        "security",
+        "identity",
+        "& compliance",
+        "technical how to",
+        "aws kms",
+        "encryption",
+        "post quantum cryptography",
+        "security blog",
+        "kms"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "KMS",
+        "encryption",
+        "encrypt",
+        "Secret"
+      ],
+      "source": "security-blog"
+    },
+    {
+      "id": "f240737192bace44",
+      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+      "description": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads. The problem is what happens next. […]",
+      "descriptionHtml": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads. The problem is what happens next. […]",
+      "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+      "publishedAt": "2026-12-07T17:08:17.000Z",
+      "updatedAt": "2026-12-07T17:08:17.000Z",
+      "categories": [
+        "Announcements",
+        "Foundational (100)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "announcements",
+        "foundational (100)",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "GuardDuty",
+        "Security Hub",
+        "security",
+        "compliance",
+        "CloudTrail",
+        "incident",
+        "threat"
+      ],
+      "source": "security-blog"
+    },
     {
       "id": "94f881dd56c3b394",
       "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
@@ -3435,7 +3521,7 @@
         "glue",
         "mwaa"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 90,
       "securityLevel": "critical",
       "securityMatches": [
@@ -3840,7 +3926,7 @@
         "security identity and compliance",
         "certificate manager"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 85,
       "securityLevel": "critical",
       "securityMatches": [
@@ -7285,7 +7371,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -8537,7 +8623,7 @@
         "storage",
         "s3"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "critical",
       "securityMatches": [
@@ -11873,6 +11959,38 @@
       "source": "security-blog"
     },
     {
+      "id": "a2d2b6ee3612802a",
+      "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+      "description": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consis",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announced a new &lt;a href=\"https://aws.amazon.com/directconnect\"&gt;AWS Direct Connect&lt;/a&gt; location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio.&amp;nbsp;From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available.&lt;/p&gt; \n&lt;p&gt;Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consistent network experience than the public internet.&lt;/p&gt; \n&lt;p&gt;For more information on the over 150 Direct Connect locations worldwide, visit the &lt;a href=\"https://aws.amazon.com/directconnect/locations/\"&gt;locations&lt;/a&gt; section of the Direct Connect &lt;a href=\"https://aws.amazon.com/directconnect\"&gt;product detail pages&lt;/a&gt;. Or, visit our &lt;a href=\"https://aws.amazon.com/directconnect/getting-started/\"&gt;getting started&lt;/a&gt; page to learn more about how to purchase and deploy Direct Connect.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "updatedAt": "2026-12-07T20:00:00.000Z",
+      "categories": [
+        "AWS Direct Connect",
+        "Networking And Content Delivery"
+      ],
+      "services": [
+        "Direct Connect",
+        "Connect"
+      ],
+      "tags": [
+        "aws direct connect",
+        "networking and content delivery",
+        "direct connect",
+        "connect"
+      ],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "encryption",
+        "encrypt",
+        "access"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "b9d665a9d90b3123",
       "title": "CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
       "description": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox. Impacted versions: Refer to the a",
@@ -11955,7 +12073,7 @@
         "s3",
         "vpc"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -13563,7 +13681,7 @@
         "cloudformation",
         "cdk"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -13593,7 +13711,7 @@
         "amazon ecr",
         "ecr"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -14366,7 +14484,7 @@
         "s3",
         "s3 intelligent-tiering"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
@@ -15407,63 +15525,6 @@
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-147-aws/",
       "publishedAt": "2026-10-22T20:40:51.000Z",
       "updatedAt": "2026-10-22T20:40:51.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "39f1b4404e7fcfc4",
-      "title": "CVE-2026-115419 - Unintended disclosure of data element to wrong session in Strands Agents SDK A2A Server",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-146-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-146-aws/",
-      "publishedAt": "2026-10-22T20:07:12.000Z",
-      "updatedAt": "2026-10-22T20:07:12.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "6da231f7086f1060",
-      "title": "CVE-2026-115414 - OS Command Injection Issue in SAM CLI Terraform Hook",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-145-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-145-aws/",
-      "publishedAt": "2026-10-22T18:56:14.000Z",
-      "updatedAt": "2026-10-22T18:56:14.000Z",
-      "categories": [],
-      "services": [
-        "SAM",
-        "Terraform"
-      ],
-      "tags": [
-        "sam",
-        "terraform"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "0f720091ce52f20d",
-      "title": "PHP web runtimes (CVE-2026-109618 and CVE-2026-109619)",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-143-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-143-aws/",
-      "publishedAt": "2026-10-21T21:41:25.000Z",
-      "updatedAt": "2026-10-21T21:41:25.000Z",
       "categories": [],
       "services": [],
       "tags": [],
