@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:29:02.082Z",
+  "lastUpdated": "2026-12-08T20:04:58.770Z",
   "itemCount": 500,
   "items": [
     {
@@ -161,7 +161,7 @@
         "iam",
         "bedrock"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -3429,7 +3429,7 @@
         "& compliance",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 90,
       "securityLevel": "critical",
       "securityMatches": [
@@ -3465,7 +3465,7 @@
         "eks",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 90,
       "securityLevel": "critical",
       "securityMatches": [
@@ -4721,7 +4721,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 80,
       "securityLevel": "critical",
       "securityMatches": [
@@ -5438,7 +5438,7 @@
         "cloudtrail",
         "config"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 75,
       "securityLevel": "critical",
       "securityMatches": [
@@ -5946,6 +5946,44 @@
         "identity"
       ],
       "source": "whats-new"
+    },
+    {
+      "id": "4389f47cb45966c5",
+      "title": "2026 ISO and CSA STAR certificates now available with two additional services",
+      "description": "Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0. EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to […]",
+      "descriptionHtml": "Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0. EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to […]",
+      "url": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
+      "publishedAt": "2026-12-08T17:14:13.000Z",
+      "updatedAt": "2026-12-08T17:14:13.000Z",
+      "categories": [
+        "Announcements",
+        "Foundational (100)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "CSA STAR",
+        "ISO",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "announcements",
+        "foundational (100)",
+        "security",
+        "identity",
+        "& compliance",
+        "csa star",
+        "iso",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 70,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "audit"
+      ],
+      "source": "security-blog"
     },
     {
       "id": "ea2c52f4f810c345",
@@ -6547,7 +6585,7 @@
         "developer tools",
         "security identity and compliance"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 65,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8561,7 +8599,7 @@
         "aws private certificate authority",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8592,7 +8630,7 @@
         "security identity and compliance",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "critical",
       "securityMatches": [
@@ -9620,7 +9658,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "medium",
       "securityMatches": [
@@ -9649,7 +9687,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -9680,7 +9718,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -10472,6 +10510,36 @@
         "permission",
         "access",
         "identity"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "e5b1ea2a2cdb9072",
+      "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+      "description": "AWS IoT Core now enables you to use configurable endpoints , including custom domain names, when your devices request temporary credentials from the AWS IoT credential provider to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet. The AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from AWS Security Token Service (AWS STS). Devices then use ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/iot-core/\"&gt;AWS IoT Core&lt;/a&gt; now enables you to use &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable.html\" target=\"_blank\"&gt;configurable endpoints&lt;/a&gt;, including custom domain names, when your devices request temporary credentials from the &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/authorizing-direct-aws.html\" target=\"_blank\"&gt;AWS IoT credential provider&lt;/a&gt; to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet.&lt;/p&gt; \n&lt;p&gt;The AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from &lt;a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/Welcome.html\" target=\"_blank\"&gt;AWS Security Token Service&lt;/a&gt; (AWS STS). Devices then use these credentials to call AWS services such as &lt;a href=\"https://aws.amazon.com/kinesis/video-streams/\"&gt;Amazon Kinesis Video Streams&lt;/a&gt;&amp;nbsp;and &lt;a href=\"https://aws.amazon.com/s3/\"&gt;Amazon Simple Storage Service&lt;/a&gt;. With the new launch, devices can use your own custom domain names to get credentials, the same way they already do for IoT messaging. This keeps your branding consistent and reduces the number of endpoints you configure on each device.&lt;/p&gt; \n&lt;p&gt;Configurable endpoint support for AWS IoT credential provider endpoint is available in all AWS Regions where AWS IoT Core is available. AWS IoT credential provider endpoints are supported at no additional charge. For more information, refer to the &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-domain-configuration-what-is.html\" target=\"_blank\"&gt;AWS IoT Core developer guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "updatedAt": "2026-12-07T08:00:00.000Z",
+      "categories": [
+        "Internet Of Things"
+      ],
+      "services": [
+        "IoT Core"
+      ],
+      "tags": [
+        "internet of things",
+        "iot core"
+      ],
+      "isNew": true,
+      "securityScore": 45,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "Config",
+        "migrate",
+        "token",
+        "credential"
       ],
       "source": "whats-new"
     },
@@ -12047,7 +12115,7 @@
         "artificial intelligence",
         "security identity and compliance"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -13626,7 +13694,7 @@
         "amazon bedrock",
         "bedrock"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -13655,7 +13723,7 @@
         "security identity and compliance",
         "developer tools"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -14427,7 +14495,7 @@
         "artificial intelligence",
         "bedrock"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
@@ -14454,7 +14522,7 @@
         "aws security hub",
         "security identity and compliance"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
@@ -15491,40 +15559,6 @@
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-149-aws/",
       "publishedAt": "2026-10-23T19:09:22.000Z",
       "updatedAt": "2026-10-23T19:09:22.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "1a3e5d2a8ad41632",
-      "title": "CVE-2026-115812 and CVE-2026-115813: Issue in Amazon Web Services Multi Model Server",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-148-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-148-aws/",
-      "publishedAt": "2026-10-23T17:47:47.000Z",
-      "updatedAt": "2026-10-23T17:47:47.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "d2ed338d9d365103",
-      "title": "CVE-2026-115417 - Memory allocation with excessive size value in the MQTT 3.1.1 compatibility adapter in aws-c-mqtt",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-147-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-147-aws/",
-      "publishedAt": "2026-10-22T20:40:51.000Z",
-      "updatedAt": "2026-10-22T20:40:51.000Z",
       "categories": [],
       "services": [],
       "tags": [],
