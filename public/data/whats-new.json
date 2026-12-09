@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:04:58.770Z",
+  "lastUpdated": "2026-12-09T23:09:27.089Z",
   "itemCount": 500,
   "items": [
     {
@@ -4711,6 +4711,40 @@
       "source": "security-blog"
     },
     {
+      "id": "7d82b81f03b4b502",
+      "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+      "description": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption. The provider always tries your primary Region first and fails over only when it encounters errors that might succeed in another Region, such as service errors, timeouts, or throttling. For role-based acce",
+      "descriptionHtml": "&lt;p&gt;The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling.&amp;nbsp;If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption. &amp;nbsp;&lt;/p&gt; \n&lt;p&gt;The provider always tries your primary Region first and fails over only when it encounters errors that might succeed in another Region, such as service errors, timeouts, or throttling. For role-based access, the provider also fails over AWS STS credential requests.&lt;/p&gt; \n&lt;p&gt;To use this feature, configure a default failover Region or specify different failover Regions for individual secrets. Your secrets need to exist in both Regions with the same name and value. Secrets Manager &lt;a href=\"https://docs.aws.amazon.com/secretsmanager/latest/userguide/replicate-secrets.html\"&gt;multi-Region secrets &lt;/a&gt;handle this automatically. &amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Region failover is available in all AWS Regions where AWS Secrets Manager is available. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/secretsmanager/latest/userguide/workload-credentials-provider.html#workload-credentials-provider-failover\"&gt;documentation&lt;/a&gt; and the &lt;a href=\"https://github.com/aws/aws-workload-credentials-provider/tree/main#region-failover\"&gt;GitHub repository.&lt;/a&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "updatedAt": "2026-12-09T08:00:00.000Z",
+      "categories": [
+        "AWS Secrets Manager",
+        "Security Identity And Compliance",
+        "AWS Certificate Manager"
+      ],
+      "services": [
+        "Secrets Manager"
+      ],
+      "tags": [
+        "aws secrets manager",
+        "security identity and compliance",
+        "aws certificate manager",
+        "secrets manager"
+      ],
+      "isNew": true,
+      "securityScore": 80,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Secrets Manager",
+        "Config",
+        "role",
+        "credential",
+        "Secret"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "d5d0ef7aee388591",
       "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
       "description": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, collects evidence, and maps it to 15+ regulatory frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You can also bring your own custom frameworks. It natively scans 600+ AWS resources including AI agents built on Amazon Bedrock AgentCore, helping your AI workloads ",
@@ -5411,6 +5445,38 @@
         "audit"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "fc973ce93e842d19",
+      "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+      "description": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session. Your IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role sessio",
+      "descriptionHtml": "&lt;p&gt;AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.&lt;/p&gt; \n&lt;p&gt;Your IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.&lt;/p&gt; \n&lt;p&gt;This capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRoleWithWebIdentity.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AssumeRoleWithWebIdentity API Reference&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_iam-condition-keys.html#condition-keys-sts\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Available keys for AWS STS&lt;/a&gt; in the IAM User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "updatedAt": "2026-12-08T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Security Token Service"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "aws security token service",
+        "connect"
+      ],
+      "isNew": true,
+      "securityScore": 75,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "security",
+        "role",
+        "identity",
+        "token"
+      ],
+      "source": "whats-new"
     },
     {
       "id": "935f1677a27f9c81",
@@ -8557,10 +8623,52 @@
       "source": "security-blog"
     },
     {
+      "id": "dbb82536f88e942f",
+      "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
+      "description": "Amazon Web Services (AWS) now supports one-time passcode (OTP) verification for accepting invitations in AWS Organizations. This helps protect your accounts from unauthorized transfers between organizations. When an invitation requires an OTP, Organizations sends it to the invited account’s primary email address, and nobody can accept the invitation until the OTP is entered. For these […]",
+      "descriptionHtml": "Amazon Web Services (AWS) now supports one-time passcode (OTP) verification for accepting invitations in AWS Organizations. This helps protect your accounts from unauthorized transfers between organizations. When an invitation requires an OTP, Organizations sends it to the invited account’s primary email address, and nobody can accept the invitation until the OTP is entered. For these […]",
+      "url": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
+      "publishedAt": "2026-12-08T21:36:32.000Z",
+      "updatedAt": "2026-12-08T21:36:32.000Z",
+      "categories": [
+        "Announcements",
+        "AWS CLI",
+        "AWS Organizations",
+        "Intermediate (200)",
+        "Launch",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [
+        "Organizations"
+      ],
+      "tags": [
+        "announcements",
+        "aws cli",
+        "aws organizations",
+        "intermediate (200)",
+        "launch",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog",
+        "organizations"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "Organizations"
+      ],
+      "source": "security-blog"
+    },
+    {
       "id": "3903fa4f7fd09469",
       "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
       "description": "Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected. Impacted versions: Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-209-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/03/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; &amp;lt; 0.9.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-209-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-209-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/03/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 0.9.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-209-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
       "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
       "publishedAt": "2026-12-03T22:14:57.000Z",
       "updatedAt": "2026-12-03T22:14:57.000Z",
@@ -9646,6 +9754,35 @@
         "identity"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "099b8f4a9ecaa240",
+      "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+      "description": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations. Previously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account'",
+      "descriptionHtml": "&lt;p&gt;AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations.&lt;/p&gt; \n&lt;p&gt;Previously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account's primary (root user) email address, and the invitee must enter it in the AWS Management Console or via the AcceptHandshake API to complete the transfer. When an OTP is required, an IAM permission alone is not sufficient to accept the invitation; the account owner's email acts as an out-of-band second factor. This is especially valuable for customers securely managing large, multi-account estates and for account migrations between organizations.&lt;/p&gt; \n&lt;p&gt;This feature is available in the US East (N. Virginia) Region. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_accounts_accept-decline-invite.html\"&gt;Accepting or declining account invitations with AWS Organizations&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/\"&gt;AWS Organizations adds one-time passcode verification to organization invitations&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "updatedAt": "2026-12-08T08:00:00.000Z",
+      "categories": [
+        "AWS Organizations"
+      ],
+      "services": [
+        "Organizations"
+      ],
+      "tags": [
+        "aws organizations",
+        "organizations"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "Organizations",
+        "permission",
+        "access"
+      ],
+      "source": "whats-new"
     },
     {
       "id": "ffb43f2452588a65",
@@ -12027,6 +12164,83 @@
       "source": "security-blog"
     },
     {
+      "id": "f5e3118af9f64e19",
+      "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
+      "description": "Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link. Impacted versions: Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-211-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/09/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 2026.09&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-211-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
+      "publishedAt": "2026-12-09T19:50:02.000Z",
+      "updatedAt": "2026-12-09T19:50:02.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "access"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "0869c738282451ac",
+      "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+      "description": "Bulletin ID: 2026-210-AWS Publication Date: 12/08/2026 11:30 AM PST Description: We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's ac",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-210-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/08/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 13.3.0 AND &amp;lt; 13.7.4&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-210-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
+      "publishedAt": "2026-12-08T20:27:26.000Z",
+      "updatedAt": "2026-12-08T20:27:26.000Z",
+      "categories": [],
+      "services": [
+        "S3",
+        "CDK"
+      ],
+      "tags": [
+        "s3",
+        "cdk"
+      ],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "S3",
+        "Bucket"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "8cc53bc9f7e91772",
+      "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+      "description": "Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud Regions, and AWS Local Zones from this location. The Direct Connect service enables you to establish a private, physical network connection between AWS and your data center, office, or colocation environment. These private connections can provide a more consisten",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing &lt;a href=\"https://aws.amazon.com/directconnect\"&gt;AWS Direct Connect&lt;/a&gt; location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud Regions, and &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/localzones/\"&gt;AWS Local Zones&lt;/a&gt; from this location.&lt;br&gt; &lt;br&gt; The Direct Connect service enables you to establish a private, physical network connection between AWS and your data center, office, or colocation environment. These private connections can provide a more consistent network experience than those made over the public internet.&amp;nbsp;&lt;br&gt; &lt;br&gt; For more information on the over 150 Direct Connect locations worldwide, visit the &lt;a href=\"https://aws.amazon.com/directconnect/locations/\"&gt;locations&lt;/a&gt; section of the Direct Connect &lt;a href=\"https://aws.amazon.com/directconnect\"&gt;product detail pages&lt;/a&gt;. Or, visit our &lt;a href=\"https://aws.amazon.com/directconnect/getting-started/\"&gt;getting started&lt;/a&gt; page to learn more about how to purchase and deploy Direct Connect.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "updatedAt": "2026-12-08T17:00:00.000Z",
+      "categories": [
+        "AWS Direct Connect",
+        "Networking And Content Delivery"
+      ],
+      "services": [
+        "Direct Connect",
+        "Connect"
+      ],
+      "tags": [
+        "aws direct connect",
+        "networking and content delivery",
+        "direct connect",
+        "connect"
+      ],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "encryption",
+        "encrypt",
+        "access"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "a2d2b6ee3612802a",
       "title": "AWS Direct Connect announces new location near Columbus, Ohio",
       "description": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consis",
@@ -12088,7 +12302,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -13557,6 +13771,36 @@
       "source": "whats-new"
     },
     {
+      "id": "2725bfc46765d700",
+      "title": "Account Resolution Center is now available in AWS Support",
+      "description": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a single view of required actions and status. Account Resolution Center streamlines account verification and recovery in a unified experience with guided steps and clear progress tracking at no additional cost. For account verification, customers can provide requested identity or business information and documents. For accoun",
+      "descriptionHtml": "&lt;p&gt;AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously,&amp;nbsp;customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a single view of required actions and status.&amp;nbsp;Account Resolution Center streamlines account verification and recovery in a unified experience with guided steps and clear progress tracking at no additional cost.&lt;/p&gt; \n&lt;p&gt;For account verification, customers can provide requested identity or business information and documents. For account recovery, customers can secure account access, review the resources found in their account, confirm which ones they did not authorize, and submit their recovery request. After customers complete the required actions, AWS reviews their request and restores account access when the requirements are met. Customers can choose Get Help for additional assistance.&lt;/p&gt; \n&lt;p&gt;Account Resolution Center is available to AWS customers in the US East (N. Virginia) and supports all 13 AWS Management Console languages. To get started, sign in to AWS Support Center as the account root user and open &lt;a href=\"https://us-east-1.console.aws.amazon.com/support/account-resolution/home\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Account Resolution Center&lt;/a&gt;. To learn more about account verification and recovery, see the &lt;a href=\"https://docs.aws.amazon.com/awssupport/latest/user/account-resolution-center.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Support User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "updatedAt": "2026-12-08T23:00:00.000Z",
+      "categories": [
+        "AWS Support",
+        "Security Identity And Compliance",
+        "AWS Management Console",
+        "Management And Governance"
+      ],
+      "services": [],
+      "tags": [
+        "aws support",
+        "security identity and compliance",
+        "aws management console",
+        "management and governance"
+      ],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "access",
+        "identity"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "319e4e6e090b36a6",
       "title": "AWS Cloud WAN now supports Policy Dry Run",
       "description": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate changes safely, catch misconfigurations before they cause outages, and make changes to your network with confidence. Dry Run compares the routes your new policy version would produce with the routes in effect today, in every segment, network function group, and edge location. It marks each route as added, removed, modifie",
@@ -13580,7 +13824,7 @@
         "networking",
         "vpc"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -13601,7 +13845,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -13665,7 +13909,7 @@
         "rds",
         "aurora"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -14415,6 +14659,65 @@
       "source": "whats-new"
     },
     {
+      "id": "37779d73574dc181",
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "description": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds. To get started, register your Amazon Redshift Serverless namespaces or provisioned",
+      "descriptionHtml": "&lt;p&gt;Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds.&lt;/p&gt; \n&lt;p&gt;To get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client.&lt;/p&gt; \n&lt;p&gt;Amazon Redshift federated permissions is available at no additional cost in supported &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/redshift/latest/dg/federated-permissions.html\"&gt;Amazon Redshift&lt;/a&gt; documentation.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+      "publishedAt": "2026-12-09T18:06:00.000Z",
+      "updatedAt": "2026-12-09T18:06:00.000Z",
+      "categories": [
+        "Analytics",
+        "Amazon Redshift"
+      ],
+      "services": [
+        "Redshift"
+      ],
+      "tags": [
+        "analytics",
+        "amazon redshift",
+        "redshift"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "Config",
+        "permission",
+        "identity"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "566286b05adaf35d",
+      "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+      "description": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0). Custome",
+      "descriptionHtml": "&lt;p&gt;AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).&lt;/p&gt; \n&lt;p&gt;Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.&lt;/p&gt; \n&lt;p&gt;This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.&lt;/p&gt; \n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html\"&gt;Direct Connect maintenance documentation.&lt;/a&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "updatedAt": "2026-12-09T08:00:00.000Z",
+      "categories": [
+        "AWS Direct Connect"
+      ],
+      "services": [
+        "Direct Connect",
+        "Connect"
+      ],
+      "tags": [
+        "aws direct connect",
+        "direct connect",
+        "connect"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "withdrawn",
+        "withdraw"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "442b4bda3dbcae5a",
       "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
       "description": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security and compliance posture of AWS. GLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It runs 28 layers of the GLM-5 base model across two iterations, so it reasons more deeply at a 750B-parameter scale without adding parameters. Z.ai reports intelligence comparable to models with 2T ",
@@ -14454,7 +14757,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [],
@@ -14471,7 +14774,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [],
@@ -15393,180 +15696,6 @@
         "token"
       ],
       "source": "whats-new"
-    },
-    {
-      "id": "6a0d0961aea9da66",
-      "title": "CVE-2026-89090 - Denial of service in the event stream header decoder in AWS SDK for Go v2",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-110-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-110-aws/",
-      "publishedAt": "2026-10-25T03:13:38.000Z",
-      "updatedAt": "2026-10-25T03:13:38.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "caa70077f6f98466",
-      "title": "CVE-2026-18061 - XML External Entity (XXE) in AWS Advanced JDBC Wrapper RemoteQueryCachePlugin",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-109-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-109-aws/",
-      "publishedAt": "2026-10-25T03:13:38.000Z",
-      "updatedAt": "2026-10-25T03:13:38.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "620b291e0c95e62c",
-      "title": "CVE-2026-89065 and CVE-2026-89066: Issue with projen - Path traversal and OS command injection",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-108-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-108-aws/",
-      "publishedAt": "2026-10-25T03:13:38.000Z",
-      "updatedAt": "2026-10-25T03:13:38.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "748a42a70eca074e",
-      "title": "CVE-2026-85228 - Integer overflow in tensor buffer validation in Deep Java Library",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-106-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-106-aws/",
-      "publishedAt": "2026-10-25T03:13:38.000Z",
-      "updatedAt": "2026-10-25T03:13:38.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "93fd69a0e8808c94",
-      "title": "CVE-2026-111943: eMudhra intermediate CA key recovery in AWS trust bundles",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-150-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-150-aws/",
-      "publishedAt": "2026-10-25T03:11:55.000Z",
-      "updatedAt": "2026-10-25T03:11:55.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "9d89458f235b2e01",
-      "title": "CVE-2026-87911",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-104-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-104-aws/",
-      "publishedAt": "2026-10-25T03:11:39.000Z",
-      "updatedAt": "2026-10-25T03:11:39.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "435acd2eb45f910c",
-      "title": "CVE-2026-85788 - Issue with awslabs mysql-mcp-server",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-103-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-103-aws/",
-      "publishedAt": "2026-10-25T03:11:39.000Z",
-      "updatedAt": "2026-10-25T03:11:39.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "d968a7e60abef1c2",
-      "title": "CVE-2026-84942 - Stored Cross-Site Scripting via Vega Expression Function Bypass in OpenSearch Dashboards",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-102-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-102-aws/",
-      "publishedAt": "2026-10-25T03:11:39.000Z",
-      "updatedAt": "2026-10-25T03:11:39.000Z",
-      "categories": [],
-      "services": [
-        "OpenSearch"
-      ],
-      "tags": [
-        "opensearch"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "2906ccac07d3ef65",
-      "title": "CVE-2026-85787 - An incomplete list of disallowed inputs in the SQL validation component in Amazon awslabs postgres-mcp-server to modify data beyond the read-only scope",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-101-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-101-aws/",
-      "publishedAt": "2026-10-25T03:11:39.000Z",
-      "updatedAt": "2026-10-25T03:11:39.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "ebc89964e953de08",
-      "title": "CVE-2026-115845 - Incomplete validation in the run_script Python sandbox in AWS MCP Server",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-149-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-149-aws/",
-      "publishedAt": "2026-10-23T19:09:22.000Z",
-      "updatedAt": "2026-10-23T19:09:22.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
     }
   ]
 }
