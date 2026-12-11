@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T23:09:27.089Z",
+  "lastUpdated": "2026-12-11T01:12:35.833Z",
   "itemCount": 500,
   "items": [
     {
@@ -3907,6 +3907,44 @@
       "source": "whats-new"
     },
     {
+      "id": "b38a8fad6aedf507",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "description": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM). The AWS Advanced Rust Driver Wrapper builds on top of the com",
+      "descriptionHtml": "&lt;p&gt;The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM).&lt;/p&gt; \n&lt;p&gt;The &lt;a href=\"https://github.com/aws/aws-advanced-rust-driver-wrapper\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Advanced Rust Driver Wrapper&lt;/a&gt;&amp;nbsp;builds on top of the community &lt;a href=\"https://crates.io/crates/tokio-postgres\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;tokio-postgres&lt;/a&gt;&amp;nbsp;(PostgreSQL) and &lt;a href=\"https://crates.io/crates/sqlx\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;SQLx&lt;/a&gt; (PostgreSQL and MySQL) drivers to provide enhanced functionality beyond standard database connectivity. The wrapper is natively integrated with Aurora and RDS databases, enabling it to monitor database cluster status and quickly connect to newly promoted writers during unexpected failures that trigger database failovers. Furthermore, the wrapper preserves the API of the underlying community driver, so you can adopt it with minimal changes to your application code. It also includes optional connection pooling through &lt;a href=\"https://crates.io/crates/deadpool\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;deadpool&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;The driver is available as an open-source project under the Apache 2.0 license. Refer to the instructions on the &lt;a href=\"https://github.com/aws/aws-advanced-rust-driver-wrapper\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;GitHub&lt;/a&gt;&amp;nbsp;repository to get started.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "publishedAt": "2026-12-10T19:00:00.000Z",
+      "updatedAt": "2026-12-10T19:00:00.000Z",
+      "categories": [
+        "Amazon Rds",
+        "Amazon Aurora",
+        "Databases"
+      ],
+      "services": [
+        "RDS",
+        "Aurora"
+      ],
+      "tags": [
+        "amazon rds",
+        "amazon aurora",
+        "databases",
+        "rds",
+        "aurora"
+      ],
+      "isNew": true,
+      "securityScore": 85,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Secrets Manager",
+        "IAM",
+        "authentication",
+        "access",
+        "identity",
+        "token",
+        "Secret"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "43221054ee723511",
       "title": "AWS Certificate Manager announces Essentials and Pro plans",
       "description": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place. Previously, finding or acting on a certificate meant signing in to each account and Region, or building cross-account scripts. To get started, choose a plan from your organization's management account in the ACM console. With an ACM plan, you see public, private, an",
@@ -6014,6 +6052,47 @@
       "source": "whats-new"
     },
     {
+      "id": "c295e073a5b8b705",
+      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+      "description": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most security conscious customers around the world, we continually invest in capabilities that allow customers to achieve and maintain a high level of security when […]",
+      "descriptionHtml": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most security conscious customers around the world, we continually invest in capabilities that allow customers to achieve and maintain a high level of security when […]",
+      "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+      "publishedAt": "2026-12-10T18:30:33.000Z",
+      "updatedAt": "2026-12-10T18:30:33.000Z",
+      "categories": [
+        "Amazon Bedrock",
+        "Artificial Intelligence",
+        "Generative AI",
+        "Intermediate (200)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "amazon bedrock",
+        "artificial intelligence",
+        "generative ai",
+        "intermediate (200)",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog",
+        "bedrock"
+      ],
+      "isNew": true,
+      "securityScore": 70,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "migrate"
+      ],
+      "source": "security-blog"
+    },
+    {
       "id": "4389f47cb45966c5",
       "title": "2026 ISO and CSA STAR certificates now available with two additional services",
       "description": "Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0. EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to […]",
@@ -7398,6 +7477,40 @@
       "source": "whats-new"
     },
     {
+      "id": "45f5611a3e292c69",
+      "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+      "description": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets. Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, acces",
+      "descriptionHtml": "&lt;p&gt;Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets.&lt;/p&gt; \n&lt;p&gt;Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, access control lists, and other controls that you had to maintain over time. Now you can place NLBs with TLS listeners in private subnets and make CloudFront the only entry point to your application. This reduces your attack surface and simplifies security management.&lt;/p&gt; \n&lt;p&gt;To get started, add your NLB with a TLS listener as a VPC origin, the same way you add any NLB as a VPC origin. NLBs with TLS listeners as VPC origins are available in all AWS Commercial Regions where VPC origins is supported. There is no additional cost for using NLBs with TLS listeners as VPC origin. To learn more, visit &lt;a href=\"https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-vpc-origins.html\"&gt;CloudFront VPC origins&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+      "publishedAt": "2026-12-10T05:30:00.000Z",
+      "updatedAt": "2026-12-10T05:30:00.000Z",
+      "categories": [
+        "Amazon Cloudfront",
+        "Networking And Content Delivery"
+      ],
+      "services": [
+        "VPC",
+        "CloudFront"
+      ],
+      "tags": [
+        "amazon cloudfront",
+        "networking and content delivery",
+        "vpc",
+        "cloudfront"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "TLS",
+        "VPC",
+        "security",
+        "access",
+        "Security Group"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "63cbb4bd1c6474f3",
       "title": "Introducing AWS Credential Daemon",
       "description": "Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer’s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts. Today, we’re […]",
@@ -7456,7 +7569,7 @@
         "post quantum cryptography",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -8675,7 +8788,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "medium",
       "securityMatches": [
@@ -12283,7 +12396,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -15616,86 +15729,6 @@
       "securityLevel": "high",
       "securityMatches": [],
       "source": "security-bulletin"
-    },
-    {
-      "id": "7d865b8818844dcd",
-      "title": "CVE-2026-115418 - SQL injection in the database-query custom resource handlers in Amazon Web Services (AWS)",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-151-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-151-aws/",
-      "publishedAt": "2026-10-26T16:50:46.000Z",
-      "updatedAt": "2026-10-26T16:50:46.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "0dc7a5542f714b71",
-      "title": "AWS Elemental MediaConnect Router now supports endpoint connection management",
-      "description": "AWS Elemental MediaConnect Router now supports managing connections through a new endpoint registry, which allows you to register devices or software external to MediaConnect and connect those endpoints to your router inputs and outputs. You can share registered endpoints directly with other AWS accounts, eliminating the need to manually chain router inputs and outputs or coordinate IP addresses and encryption settings out of band. Cross-account endpoint sharing lowers costs by reducing required compute instances and decreases latency through fewer network hops. Sharing is managed through AWS ",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/mediaconnect/features/router/\"&gt;AWS Elemental MediaConnect Router&lt;/a&gt;&amp;nbsp;now supports managing connections through a new endpoint registry, which allows you to register devices or software external to MediaConnect and connect those endpoints to your router inputs and outputs. You can share registered endpoints directly with other AWS accounts, eliminating the need to manually chain router inputs and outputs or coordinate IP addresses and encryption settings out of band.&lt;/p&gt; \n&lt;p&gt;Cross-account endpoint sharing lowers costs by reducing required compute instances and decreases latency through fewer network hops. Sharing is managed through AWS Resource Access Manager (AWS RAM), with Connection Manager providing visibility and control over each shared connection. Common use cases include content distributors sharing live feeds with downstream partners, broadcasters collaborating across organizational boundaries, and media workflows that require secure cross-account video transport.&lt;/p&gt; \n&lt;p&gt;MediaConnect endpoint registry is available in all AWS Regions where AWS Elemental MediaConnect Router is available, at no additional cost. For more information, see the AWS Elemental MediaConnect &lt;a href=\"https://docs.aws.amazon.com/mediaconnect/latest/ug/working-with-endpoints.html\"&gt;User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/mediaconnect-cross-account-endpoints/",
-      "publishedAt": "2026-10-26T08:00:00.000Z",
-      "updatedAt": "2026-10-26T08:00:00.000Z",
-      "categories": [
-        "Lower Cost",
-        "AWS Resource Access Manager",
-        "AWS Elemental Mediaconnect",
-        "Media Services"
-      ],
-      "services": [
-        "Elemental"
-      ],
-      "tags": [
-        "lower cost",
-        "aws resource access manager",
-        "aws elemental mediaconnect",
-        "media services",
-        "elemental"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "encryption",
-        "encrypt"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "9241e10e6b2d1095",
-      "title": "AWS Glue Data Catalog now supports OAuth for Apache Iceberg REST Catalog APIs",
-      "description": "AWS Glue Data Catalog now supports OAuth 2.0 bearer token authentication for Apache Iceberg REST Catalog (IRC) APIs using AWS Sign-In. The Apache Iceberg REST Catalog specification defines OAuth 2.0 as its standard authentication mechanism, and query engines such as Apache Spark, Trino, and Apache Flink implement it natively. These engines and external integration partners can now authenticate to the Glue Data Catalog Iceberg endpoint using standard OAuth 2.0 bearer tokens, in addition to AWS Signature Version 4 (SigV4). You can now grant partners federated access to your Iceberg tables withou",
-      "descriptionHtml": "&lt;p&gt;AWS Glue Data Catalog now supports OAuth 2.0 bearer token authentication for Apache Iceberg REST Catalog (IRC) APIs using AWS Sign-In. The Apache Iceberg REST Catalog specification defines OAuth 2.0 as its standard authentication mechanism, and query engines such as Apache Spark, Trino, and Apache Flink implement it natively. These engines and external integration partners can now authenticate to the Glue Data Catalog Iceberg endpoint using standard OAuth 2.0 bearer tokens, in addition to AWS Signature Version 4 (SigV4).&lt;/p&gt; \n&lt;p&gt;You can now grant partners federated access to your Iceberg tables without distributing AWS credentials. Using OAuth 2.0 Token Exchange (RFC 8693), you exchange an OpenID Connect (OIDC) identity token for a short-lived, Glue-scoped bearer token and include it in IRC requests following the same standards-based pattern used across the Iceberg ecosystem. Access remains governed by AWS IAM and AWS Lake Formation permissions. Common use cases include enabling third-party analytics and data cloud platforms to query tables in the Glue Data Catalog through a single, consistent authentication path.&lt;/p&gt; \n&lt;p&gt;This capability is available in all AWS Regions where AWS Glue and Lake Formation are available. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/glue/latest/dg/connect-glu-iceberg-rest.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Glue User Guide&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/signin/latest/userguide/configure-oauth-glue-iceberg-rest.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Sign-In User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/glue-catalog-oauth-iceberg-rest/",
-      "publishedAt": "2026-10-26T04:00:00.000Z",
-      "updatedAt": "2026-10-26T04:00:00.000Z",
-      "categories": [
-        "AWS Glue",
-        "Analytics"
-      ],
-      "services": [
-        "Glue"
-      ],
-      "tags": [
-        "aws glue",
-        "analytics",
-        "glue"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "authentication",
-        "access",
-        "token"
-      ],
-      "source": "whats-new"
     }
   ]
 }
