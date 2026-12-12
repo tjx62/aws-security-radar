@@ -1,7 +1,42 @@
 {
-  "lastUpdated": "2026-12-11T01:12:35.833Z",
+  "lastUpdated": "2026-12-12T01:14:17.867Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "6bd71504f51cfe55",
+      "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+      "description": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege. If your account already has a no-cost analyzer, its no-cost period extends from 90 days",
+      "descriptionHtml": "&lt;p&gt;Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager_least-privilege.html#id_roles_create_role-manager_least-privilege_no-cost\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;no-cost unused access analyzer&lt;/a&gt; in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege.&lt;/p&gt; \n&lt;p&gt;If your account already has a no-cost analyzer, its no-cost period extends from 90 days to 120 days, counted from the date AWS created the analyzer. If your account disabled role manager before this launch and has not received a no-cost analyzer, AWS provides one the next time you disable role manager.&lt;/p&gt; \n&lt;p&gt;After the no-cost period ends, AWS removes the no-cost analyzer and its findings. The removal does not change your roles, permissions, or charges. If your account has no other unused access analyzer and you want to keep getting findings, you can create one at standard &lt;a href=\"https://aws.amazon.com/iam/access-analyzer/pricing/\"&gt;IAM Access Analyzer pricing&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;This capability is available in all commercial AWS Regions. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;IAM User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-11T08:00:00.000Z",
+      "categories": [
+        "AWS Iam",
+        "Security Identity And Compliance",
+        "Management Tools"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws iam",
+        "security identity and compliance",
+        "management tools",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "Access Analyzer",
+        "permission",
+        "role",
+        "access",
+        "identity"
+      ],
+      "source": "whats-new"
+    },
     {
       "id": "490d4d035bd8fabf",
       "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
@@ -118,7 +153,7 @@
         "security blog",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -7477,6 +7512,55 @@
       "source": "whats-new"
     },
     {
+      "id": "9994d91d46335800",
+      "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
+      "description": "Bulletin ID: 2026-213-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted. s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of their resent packets is lost. By default, s2n-quic servers do not send retry packets but can be confi",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-213-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/11/2026 13:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted.&lt;/p&gt; \n&lt;p&gt;s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of their resent packets is lost. By default, s2n-quic servers do not send retry packets but can be configured to do so.&lt;/p&gt; \n&lt;p&gt;Builds without the FIPS TLS provider feature are not affected.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-213-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
+      "publishedAt": "2026-12-11T21:56:26.000Z",
+      "updatedAt": "2026-12-11T21:56:26.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "TLS",
+        "FIPS"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "4067968b891924be",
+      "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "description": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure. When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing ",
+      "descriptionHtml": "&lt;p&gt;AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure.&lt;/p&gt; \n&lt;p&gt;When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing information it needs to maintain session stickiness. Observers on the network see only opaque CID values.&lt;/p&gt; \n&lt;p&gt;Keys rotate automatically every 7 days by default, and you can adjust the schedule in Secrets Manager or rotate on demand. Up to six keys can be active at once, and the oldest key is retired automatically at each rotation. Targets can retrieve keys through Secrets Manager APIs, the Secrets Manager Agent, the Amazon EKS Secrets Store CSI Driver, or Secrets Manager caching libraries.You enable CID Encryption when you create a target group.&lt;/p&gt; \n&lt;p&gt;QUIC CID Encryption is available at no additional charge in all AWS commercial, AWS GovCloud (US) and China Regions where NLB supports QUIC. &lt;a href=\"https://aws.amazon.com/secrets-manager/pricing/\"&gt;Standard Secrets Manager pricing&lt;/a&gt; applies. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/elasticloadbalancing/latest/network/quic-cid-encryption.html\"&gt;NLB User Guide.&lt;/a&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-11T08:00:00.000Z",
+      "categories": [
+        "Networking And Content Delivery",
+        "Amazon Elastic Load Balancing"
+      ],
+      "services": [],
+      "tags": [
+        "networking and content delivery",
+        "amazon elastic load balancing"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Secrets Manager",
+        "encryption",
+        "encrypt",
+        "privacy",
+        "Secret"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "45f5611a3e292c69",
       "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
       "description": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets. Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, acces",
@@ -7535,7 +7619,7 @@
         "& compliance",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -8734,6 +8818,69 @@
         "security"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "7b22c9709350255a",
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "description": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captur",
+      "descriptionHtml": "&lt;p&gt;Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files.&lt;/p&gt; \n&lt;p&gt;When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. Records for query requests also show whether the request included a query vector, query text, a metadata filter, or a pagination token. This lets you reuse your existing log analysis workflows to query S3 Vectors logs with any query engine of your choice such as Amazon Athena or DuckDB.&lt;/p&gt; \n&lt;p&gt;Server access logging for S3 Vectors is available in all AWS Regions except for AWS GovCloud (US) Regions. You can enable it using the AWS Management Console, AWS CLI, or the S3 Vectors API. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/features/vectors/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 Vectors overview page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;S3 Vectors server access logging&lt;/a&gt; in the Amazon S3 User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "updatedAt": "2026-12-11T14:00:00.000Z",
+      "categories": [
+        "Storage",
+        "Amazon S3"
+      ],
+      "services": [
+        "S3"
+      ],
+      "tags": [
+        "storage",
+        "amazon s3",
+        "s3"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "security",
+        "audit",
+        "logging",
+        "access",
+        "S3",
+        "Bucket"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "6677bb09b543052b",
+      "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+      "description": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endpoints. AWS Sign-In interface VPC endpoints are already available in all commercial AWS Regions and a",
+      "descriptionHtml": "&lt;p&gt;AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet.&lt;/p&gt; \n&lt;p&gt;You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endpoints.&lt;/p&gt; \n&lt;p&gt;AWS Sign-In interface VPC endpoints are already available in all commercial AWS Regions and are now available in both AWS GovCloud (US) Regions. There is no additional charge beyond standard &lt;a href=\"https://aws.amazon.com/privatelink/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS PrivateLink pricing&lt;/a&gt;. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/signin/latest/userguide/what-is-sign-in.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Sign-In User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-11T08:00:00.000Z",
+      "categories": [
+        "AWS Identity And Access Management",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "VPC"
+      ],
+      "tags": [
+        "aws identity and access management",
+        "security identity and compliance",
+        "vpc"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "authorization",
+        "VPC",
+        "access"
+      ],
+      "source": "whats-new"
     },
     {
       "id": "dbb82536f88e942f",
@@ -14772,6 +14919,40 @@
       "source": "whats-new"
     },
     {
+      "id": "fd6dacbf89e5b470",
+      "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+      "description": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint. Impacted versions: Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-214-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/11/2026 13:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; v1.93.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-214-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+      "publishedAt": "2026-12-11T21:56:36.000Z",
+      "updatedAt": "2026-12-11T21:56:36.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "e46cc7134adeda60",
+      "title": "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519",
+      "description": "Bulletin ID: 2026-212-AWS Publication Date: 12/11/2026 09:00 AM PST Description: Microsoft .NET Framework is a software development platform included in Windows Server that provides runtime services for web applications, including Internet Information Services (IIS) and ASP.NET. Microsoft identified (i) CVE-2026-142748, a remote code execution issue in Microsoft .NET Framework affecting IIS/ASP.NET hosts on Windows Server, (ii) CVE-2026-145705 an information disclosure issue in Windows HTTP.sys affecting IIS hosts on Windows Server and Windows client versions, and (iii) CVE-2026-105519 a remot",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-212-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/11/2026 09:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Microsoft .NET Framework is a software development platform included in Windows Server that provides runtime services for web applications, including Internet Information Services (IIS) and ASP.NET. Microsoft identified (i) CVE-2026-142748, a remote code execution issue in Microsoft .NET Framework affecting IIS/ASP.NET hosts on Windows Server, (ii) CVE-2026-145705 an information disclosure issue in Windows HTTP.sys affecting IIS hosts on Windows Server and Windows client versions, and (iii) CVE-2026-105519 a remote code execution issue in Microsoft IIS affecting IIS/ASP.NET hosts on Windows Server.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-212-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/",
+      "publishedAt": "2026-12-11T17:53:38.000Z",
+      "updatedAt": "2026-12-11T17:53:38.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [],
+      "source": "security-bulletin"
+    },
+    {
       "id": "37779d73574dc181",
       "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
       "description": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds. To get started, register your Amazon Redshift Serverless namespaces or provisioned",
@@ -14850,7 +15031,7 @@
         "amazon bedrock",
         "bedrock"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
@@ -15602,133 +15783,6 @@
         "TLS"
       ],
       "source": "whats-new"
-    },
-    {
-      "id": "c003691193e2b97d",
-      "title": "CVE-2026-119301 - Improper neutralization of quoting syntax in Apache Iceberg SQL identifier generation in AWS SDK for pandas",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-161-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-161-aws/",
-      "publishedAt": "2026-11-02T16:40:57.000Z",
-      "updatedAt": "2026-11-02T16:40:57.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "794651888b4eeda3",
-      "title": "CVE-2026-98432 - Linux kernel IPv4 TCP use-after-free Issue",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-160-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-160-aws/",
-      "publishedAt": "2026-10-31T05:21:49.000Z",
-      "updatedAt": "2026-10-31T05:21:49.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "d6b5331f86a7af0f",
-      "title": "CVE-2026-119117 - Insertion of sensitive information into a log file and process argument list in the Amazon Kinesis Producer Library for Java",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-159-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-159-aws/",
-      "publishedAt": "2026-10-30T18:18:40.000Z",
-      "updatedAt": "2026-10-30T18:18:40.000Z",
-      "categories": [],
-      "services": [
-        "Kinesis"
-      ],
-      "tags": [
-        "kinesis"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "1c4343a3a5b60529",
-      "title": "CVE-2026-119086 - Missing type validation in xQueueSelectFromSet in FreeRTOS-Kernel",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-158-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-158-aws/",
-      "publishedAt": "2026-10-30T17:39:33.000Z",
-      "updatedAt": "2026-10-30T17:39:33.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "5a40b33f50c33656",
-      "title": "CVE-2026-119116 and CVE-2026-119148 - Issues in AWS Nitro Enclaves SDK for C",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-157-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-157-aws/",
-      "publishedAt": "2026-10-30T16:34:46.000Z",
-      "updatedAt": "2026-10-30T16:34:46.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "5f9d0643962de830",
-      "title": "CVE-2026-111497: Native Brotli Decoder Remote Code Execution and Memory Disclosure",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-155-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-155-aws/",
-      "publishedAt": "2026-10-28T21:58:13.000Z",
-      "updatedAt": "2026-10-28T21:58:13.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "226a4732404897fa",
-      "title": "CVE-2026-118029 - Unverified ownership of the default Athena query result location in AWS SDK for pandas",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-153-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-153-aws/",
-      "publishedAt": "2026-10-28T15:40:38.000Z",
-      "updatedAt": "2026-10-28T15:40:38.000Z",
-      "categories": [],
-      "services": [
-        "Athena"
-      ],
-      "tags": [
-        "athena"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
     }
   ]
 }
