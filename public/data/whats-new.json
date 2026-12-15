@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T23:32:03.108Z",
+  "lastUpdated": "2026-12-15T04:36:04.481Z",
   "itemCount": 500,
   "items": [
     {
@@ -73,7 +73,7 @@
         "security blog",
         "kms"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -109,7 +109,7 @@
         "& compliance",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -5520,6 +5520,68 @@
       "source": "security-blog"
     },
     {
+      "id": "cccdb3e6db320f58",
+      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+      "description": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API operation and manage tokens yourself, or AWS Amplify, which requires the Amplify framework. Version 10 ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/cognito/\"&gt;Amazon Cognito&lt;/a&gt; now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API operation and manage tokens yourself, or AWS Amplify, which requires the Amplify framework.&lt;/p&gt; \n&lt;p&gt;Version 10 supports passkeys, choice-based authentication, email one-time passwords, multi-factor authentication with authenticator apps, and failover between multi-Region replicas. It also runs on servers with app clients that use a client secret, so a server-rendered web app can sign users in and keep their sessions in secure cookies.&lt;/p&gt; \n&lt;p&gt;When you upgrade from version 6, your users stay signed in because the new SDK reads the sessions that version 6 stored. The new SDK has no dependency on the AWS SDK or Amplify, and its method names follow Amplify JavaScript v6, which makes it easier to move code written for Amplify. You can install the SDK from npm and use it with user pools in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Amazon Cognito is available. To learn more, see &lt;a href=\"https://github.com/aws/amazon-cognito-identity-js\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Cognito Identity SDK for JavaScript&lt;/a&gt; on GitHub.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "updatedAt": "2026-12-14T19:00:00.000Z",
+      "categories": [
+        "Amazon Cognito",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "Cognito"
+      ],
+      "tags": [
+        "amazon cognito",
+        "security identity and compliance",
+        "cognito"
+      ],
+      "isNew": true,
+      "securityScore": 75,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Cognito",
+        "access",
+        "identity",
+        "token"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "6c0f68de6d43aff1",
+      "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+      "description": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change. For users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ask \"How do I enable versioning on an Amazon S3 bucket?\" and get an answer with links to the relevan",
+      "descriptionHtml": "&lt;p&gt;Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change.&lt;/p&gt; \n&lt;p&gt;For users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ask \"How do I enable versioning on an Amazon S3 bucket?\" and get an answer with links to the relevant documentation and console page. However, if a user asks about their own resources, such as \"List my S3 buckets\", the assistant explains that it can't access account resources and gives steps so the user can find the answer themselves. To get full functionality, users can follow the \"Add permission\" link in the AWS assistant settings to set up permissions, or choose \"Copy request to admin\" to send a request to their administrator.&lt;/p&gt; \n&lt;p&gt;This capability is available to Management Console users in &lt;a href=\"https://docs.aws.amazon.com/assistant/latest/userguide/regions.html\"&gt;all regions where the AWS assistant is available&lt;/a&gt;. Prompts from users without IAM permissions are &lt;a href=\"https://docs.aws.amazon.com/assistant/latest/userguide/cross-region-processing.html\"&gt;processed in the US East (N. Virginia) Region&lt;/a&gt;. To learn more about AWS assistant permissions, see &lt;a href=\"https://docs.aws.amazon.com/assistant/latest/userguide/permissions-reference.html\"&gt;Permissions reference for the AWS assistant&lt;/a&gt;. To get started, see &lt;a href=\"https://docs.aws.amazon.com/assistant/latest/userguide/getting-started.html\"&gt;Getting Started with the AWS assistant&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-14T08:00:00.000Z",
+      "categories": [
+        "AWS Management Console"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws management console",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 75,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "permission",
+        "access",
+        "identity",
+        "S3",
+        "Bucket"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "fc973ce93e842d19",
       "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
       "description": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session. Your IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role sessio",
@@ -7512,6 +7574,78 @@
       "source": "whats-new"
     },
     {
+      "id": "96d8d96931fe6a99",
+      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+      "description": "You can now stay signed in to the AWS Command Line Interface (AWS CLI) with aws login, or to OAuth-enabled applications such as the AWS Model Context Protocol (MCP) server, for up to 90 days before re-authenticating. Alongside this new capability, you can also manage how long your users stay signed in and control the […]",
+      "descriptionHtml": "You can now stay signed in to the AWS Command Line Interface (AWS CLI) with aws login, or to OAuth-enabled applications such as the AWS Model Context Protocol (MCP) server, for up to 90 days before re-authenticating. Alongside this new capability, you can also manage how long your users stay signed in and control the […]",
+      "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+      "publishedAt": "2026-12-14T20:05:50.000Z",
+      "updatedAt": "2026-12-14T20:05:50.000Z",
+      "categories": [
+        "AWS Command Line Interface",
+        "AWS Identity And Access Management (IAM)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Technical How To",
+        "AWS CLI",
+        "AWS IAM",
+        "Security Blog"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws command line interface",
+        "aws identity and access management (iam)",
+        "security",
+        "identity",
+        "& compliance",
+        "technical how to",
+        "aws cli",
+        "aws iam",
+        "security blog",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "IAM"
+      ],
+      "source": "security-blog"
+    },
+    {
+      "id": "18d18ae73233f2ae",
+      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+      "description": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defense managed rule groups provides automated, intelligence-driven protection against dynamic, ongoing threat activities observed across AWS infrastructure. AWS adds these IoCs to the Active threat defense managed rule group for you, so you don't need to update any rules. Threat actors are using AOFs t",
+      "descriptionHtml": "&lt;p&gt;AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defense managed rule groups provides automated, intelligence-driven protection against dynamic, ongoing threat activities observed across AWS infrastructure. AWS adds these IoCs to the Active threat defense managed rule group for you, so you don't need to update any rules.&lt;/p&gt; \n&lt;p&gt;Threat actors are using AOFs to automate reconnaissance, find vulnerabilities, and run attacks faster and at larger scale. If you already use active threat defense managed rule groups, your firewalls now block traffic to and from infrastructure tied to these frameworks, with no action needed. Your security team can respond to these agentic threats right away without researching, writing, or maintaining its own rules.&lt;/p&gt; \n&lt;p&gt;Active threat defense managed rule groups are turned on by default in Network Firewall policies, and it's included in the recommended policy for automated internet firewall mode.&lt;/p&gt; \n&lt;p&gt;To get started with AWS Network Firewall with active threat defense managed rule groups, visit the AWS Network Firewall console or refer to our &lt;a href=\"https://docs.aws.amazon.com/network-firewall/latest/developerguide/aws-managed-rule-groups-atd.html\" target=\"_blank\"&gt;&lt;u&gt;documentation&lt;/u&gt;&lt;/a&gt;. This feature is supported in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\"&gt;&lt;u&gt;AWS Regions&lt;/u&gt;&lt;/a&gt; where AWS Network Firewall is available today, including the AWS GovCloud (US) Regions and China Regions. For more information about AWS Network Firewall and its features, please visit the AWS Network Firewall &lt;a href=\"https://aws.amazon.com/network-firewall/\" target=\"_blank\"&gt;product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "updatedAt": "2026-12-14T18:00:00.000Z",
+      "categories": [
+        "AWS Network Firewall",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "AWS Network Firewall"
+      ],
+      "tags": [
+        "aws network firewall",
+        "security identity and compliance"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Network Firewall",
+        "threat",
+        "firewall",
+        "AWS Network Firewall"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "9994d91d46335800",
       "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
       "description": "Bulletin ID: 2026-213-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted. s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of their resent packets is lost. By default, s2n-quic servers do not send retry packets but can be confi",
@@ -8820,6 +8954,51 @@
       "source": "security-blog"
     },
     {
+      "id": "aeddd9e80ddffd7e",
+      "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+      "description": "Bulletin ID: 2026-216-AWS Publication Date: 12/14/2026 12:00 PM PST Description: We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. Authorization bypass through a user-controlled bucket name might allow an authenticated remote user to read and write objects in Amazon S3 buckets outside their use case, via a crafted S3 location. We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32. Reliance on an untrusted request value m",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-216-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/14/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt; We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. Authorization bypass through a user-controlled bucket name might allow an authenticated remote user to read and write objects in Amazon S3 buckets outside their use case, via a crafted S3 location.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32. Reliance on an untrusted request value might allow an authenticated remote user who is not a member of a use case to start model compilation and training jobs in that use case's AWS account.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-150291, an issue in the Edge CV Portal in AWS Defect Detection Application on deployments where portal role registry enforcement is not enabled, which is the default. Reliance on a user-modifiable identity attribute in a security decision might allow an authenticated remote user to obtain the portal administrator role across all use cases.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-216-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
+      "publishedAt": "2026-12-14T22:00:47.000Z",
+      "updatedAt": "2026-12-14T22:00:47.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "authorization",
+        "S3",
+        "Bucket"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "9486f9d220fd7e37",
+      "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+      "description": "Bulletin ID: 2026-215-AWS Publication Date: 12/14/2026 09:30 AM PST Description: We are aware of CVE-2026-150272, an issue in the AWS-ApplyChefRecipes document in AWS Systems Manager when it runs with Chef Client 11 or 12. During an active document run, Chef local mode starts a local server without authentication, which might allow a local user on the managed instance to run code as root. Linux and Windows instances are affected. Impacted versions: Chef Client 12 prior to 2026-11-03; Chef Client 11 (all versions) Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-215-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/14/2026 09:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-150272, an issue in the AWS-ApplyChefRecipes document in AWS Systems Manager when it runs with Chef Client 11 or 12. During an active document run, Chef local mode starts a local server without authentication, which might allow a local user on the managed instance to run code as root. Linux and Windows instances are affected.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; Chef Client 12 prior to 2026-11-03; Chef Client 11 (all versions)&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-215-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+      "publishedAt": "2026-12-14T17:54:16.000Z",
+      "updatedAt": "2026-12-14T17:54:16.000Z",
+      "categories": [],
+      "services": [
+        "Systems Manager"
+      ],
+      "tags": [
+        "systems manager"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "authentication",
+        "Systems Manager"
+      ],
+      "source": "security-bulletin"
+    },
+    {
       "id": "7b22c9709350255a",
       "title": "Amazon S3 Vectors now supports server access logging",
       "description": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captur",
@@ -10016,6 +10195,42 @@
       "source": "security-blog"
     },
     {
+      "id": "42d5e581aec042ba",
+      "title": "AWS Network Firewall adds logical operators for container attribute filters",
+      "description": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination. With OR and NOT, you can put several conditions in one container association. Logical operators let you write rules the way you think about your workloads. For example, `app=payments OR app=checkout` applies one policy to two related applications, an",
+      "descriptionHtml": "&lt;p&gt;AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination. With OR and NOT, you can put several conditions in one container association.&lt;/p&gt; \n&lt;p&gt;Logical operators let you write rules the way you think about your workloads. For example, `app=payments OR app=checkout` applies one policy to two related applications, and `!sys:cluster` excludes system workloads from a rule. This means you need far fewer container associations, firewall policies are simpler to manage, and coverage stays consistent as your container environments grow. You can also use logical operators with wildcard patterns, such as `app=payments-*`, to cover even more workloads with a single filter.&lt;/p&gt; \n&lt;p&gt;Logical operators for container attribute filters are available in all AWS Regions where AWS Network Firewall supports container attribute-based inspection. For a full list of supported Regions, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region Table&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/network-firewall/latest/developerguide/container-associations.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Network Firewall Developer Guide&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/network-firewall/\" target=\"_blank\"&gt;AWS Network Firewall product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-14T08:00:00.000Z",
+      "categories": [
+        "Amazon Ecs",
+        "AWS Network Firewall",
+        "Amazon Eks"
+      ],
+      "services": [
+        "ECS",
+        "EKS",
+        "AWS Network Firewall"
+      ],
+      "tags": [
+        "amazon ecs",
+        "aws network firewall",
+        "amazon eks",
+        "ecs",
+        "eks"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Network Firewall",
+        "policy",
+        "firewall",
+        "AWS Network Firewall"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "099b8f4a9ecaa240",
       "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
       "description": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations. Previously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account'",
@@ -10928,7 +11143,7 @@
         "internet of things",
         "iot core"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 45,
       "securityLevel": "high",
       "securityMatches": [
@@ -12522,7 +12737,7 @@
         "direct connect",
         "connect"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -15630,159 +15845,6 @@
       "securityLevel": "high",
       "securityMatches": [],
       "source": "security-bulletin"
-    },
-    {
-      "id": "a554797993c9e9bd",
-      "title": "CVE-2026-119922 - Babelfish for PostgreSQL Privilege Escalation",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-165-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-165-aws/",
-      "publishedAt": "2026-11-03T18:26:54.000Z",
-      "updatedAt": "2026-11-03T18:26:54.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "980ca816123c76ea",
-      "title": "Amazon EKS Capabilities now supports Argo CD Notifications",
-      "description": "The Amazon Elastic Kubernetes Service (Amazon EKS) Capability for Argo CD now supports Argo CD Notifications, providing notifications when your applications sync, fail, or change health. You define triggers and message templates in your cluster and subscribe individual Applications with an annotation, the same way you do in upstream Argo CD. With this launch, you can deliver notifications to 16 notification services, including Slack, PagerDuty, Opsgenie, Amazon SQS, and Amazon EventBridge. The Amazon SQS and Amazon EventBridge services authenticate with your IAM Capability Role, so you can rou",
-      "descriptionHtml": "&lt;p&gt;The Amazon Elastic Kubernetes Service (Amazon EKS) Capability for Argo CD now supports Argo CD Notifications, providing notifications when your applications sync, fail, or change health. You define triggers and message templates in your cluster and subscribe individual Applications with an annotation, the same way you do in upstream Argo CD.&lt;/p&gt; \n&lt;p&gt;With this launch, you can deliver notifications to 16 notification services, including Slack, PagerDuty, Opsgenie, Amazon SQS, and Amazon EventBridge. The Amazon SQS and Amazon EventBridge services authenticate with your IAM Capability Role, so you can route deployment events into your own event-driven workflows without storing credentials in your cluster. For a service that requires third-party credentials such as a Slack token, you can specify an AWS Secrets Manager ARN in place of the secret and EKS will automatically use it on your behalf.&lt;/p&gt; \n&lt;p&gt;Notifications are available in all AWS Regions where the EKS Capability for Argo CD is available, at no additional charge. Standard charges apply for resources related to the services your notifications use, for example Amazon SQS or Amazon EventBridge. To learn more, visit &lt;a href=\"https://aws.amazon.com/eks/features/\"&gt;Amazon EKS&lt;/a&gt;&amp;nbsp;and refer to the &lt;a href=\"https://docs.aws.amazon.com/eks/latest/userguide/argocd-notifications.html\"&gt;Amazon EKS User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-argo-cd-notifications",
-      "publishedAt": "2026-11-03T06:00:00.000Z",
-      "updatedAt": "2026-11-03T06:00:00.000Z",
-      "categories": [
-        "Amazon Eks",
-        "Containers"
-      ],
-      "services": [
-        "EKS"
-      ],
-      "tags": [
-        "amazon eks",
-        "containers",
-        "eks"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "IAM",
-        "role"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "616cd41be7263aa0",
-      "title": "CVE-2026-116635 - Improper limitation of a pathname to a restricted directory in the deployment status component of the AWS Serverless MCP Server",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-164-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-164-aws/",
-      "publishedAt": "2026-11-02T21:46:43.000Z",
-      "updatedAt": "2026-11-02T21:46:43.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "bc02b194a92fd393",
-      "title": "CVE-2026-120497 - Stored cross-site scripting in the HTML report generator of aidlc-traceability in AWS AI-DLC Workflows",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-163-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-163-aws/",
-      "publishedAt": "2026-11-02T19:21:06.000Z",
-      "updatedAt": "2026-11-02T19:21:06.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "e8096676fcdf2b30",
-      "title": "Amazon Quick on desktop now uses your organization's existing Amazon Quick sign-in",
-      "description": "For organizations that use Amazon Quick, the desktop application now signs users in with the same sign-in method the organization already uses for Quick on the web. Administrators no longer need to register an OIDC application in their identity provider or set up separate desktop sign-in before users can get started. If a user can sign in to Quick on the web, that user can sign in to the desktop application. To turn on desktop access, an administrator adds the desktop connector once in the Amazon Quick console. Users then enter their Quick account name, choose Sign In, and finish signing in th",
-      "descriptionHtml": "&lt;p&gt;For organizations that use Amazon Quick, the desktop application now signs users in with the same sign-in method the organization already uses for Quick on the web. Administrators no longer need to register an OIDC application in their identity provider or set up separate desktop sign-in before users can get started. If a user can sign in to Quick on the web, that user can sign in to the desktop application.&lt;/p&gt; \n&lt;p&gt;To turn on desktop access, an administrator adds the desktop connector once in the Amazon Quick console. Users then enter their Quick account name, choose Sign In, and finish signing in through their browser. This works for accounts that use IAM Identity Center, IAM federation, or native Amazon Quick users. If your organization wants to manage desktop sign-in separately, you can still set up a dedicated identity provider configuration with providers such as Microsoft Entra ID, Google Workspace, Okta, or Ping Identity.&lt;/p&gt; \n&lt;p&gt;Amazon Quick on desktop is available in &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html#regions-qs\" target=\"_blank\"&gt;AWS Regions that support the full Amazon Quick feature set&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To get started, see &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/amazon-quick-desktop.html\"&gt;Amazon Quick on desktop&lt;/a&gt; in the Amazon Quick User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-quick-desktop-organization-sign-in/",
-      "publishedAt": "2026-11-02T18:36:00.000Z",
-      "updatedAt": "2026-11-02T18:36:00.000Z",
-      "categories": [
-        "Business Productivity",
-        "Artificial Intelligence"
-      ],
-      "services": [],
-      "tags": [
-        "business productivity",
-        "artificial intelligence"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Organizations",
-        "access",
-        "identity"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "d0fd7f3c542a04c5",
-      "title": "CVE-2026-119085 - Template injection in the publishing component of Virtual Engineering Workbench",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-162-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-162-aws/",
-      "publishedAt": "2026-11-02T17:41:34.000Z",
-      "updatedAt": "2026-11-02T17:41:34.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "ffd68c265483a73e",
-      "title": "Amazon Aurora MySQL 3.14 (compatible with MySQL 8.0.46) is generally available",
-      "description": "Starting today, Amazon Aurora MySQL-Compatible Edition 3 (compatible with MySQL 8.0) supports MySQL 8.0.46, which includes community MySQL fixes and Aurora-specific improvements. In addition to operational improvements, Aurora MySQL 3.14 introduces support for post-quantum TLS (PQ-TLS) key exchange, providing you with post-quantum cryptography options for encrypting your data in-transit. For detailed information on this release, refer to Aurora MySQL 3 and MySQL 8.0.46 release notes. You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To ",
-      "descriptionHtml": "&lt;p&gt;Starting today, Amazon Aurora MySQL-Compatible Edition 3 (compatible with MySQL 8.0) supports MySQL 8.0.46, which includes community MySQL fixes and Aurora-specific improvements. In addition to operational improvements, Aurora MySQL 3.14 introduces support for post-quantum TLS (PQ-TLS) key exchange, providing you with post-quantum cryptography options for encrypting your data in-transit. For detailed information on this release, refer to &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraMySQLReleaseNotes/AuroraMySQL.Updates.30Updates.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Aurora MySQL 3&lt;/a&gt; and &lt;a href=\"https://dev.mysql.com/doc/relnotes/mysql/8.0/en/news-8-0-46.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;MySQL 8.0.46&lt;/a&gt; release notes.&lt;/p&gt; \n&lt;p&gt;You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Updates.AMVU.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;automatic minor version upgrades&lt;/a&gt; and use the AWS Organizations &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.Maintenance.AMVU.UpgradeRollout.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Upgrade Rollout Policy&lt;/a&gt; to orchestrate upgrades across your clusters in phases. You can perform minor version upgrades in-place or via snapshot restore. This release is supported in all &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Concepts.RegionsAndAvailabilityZones.html#Aurora.Overview.Availability.MySQL\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; where Aurora MySQL is available.&lt;/p&gt; \n&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/aurora/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon Aurora&lt;/a&gt; is designed for high performance and availability at global scale with full MySQL compatibility. It provides scale-to-zero serverless compute, Aurora Global Database for multi-Region resilience, Aurora I/O-Optimized for improved price performance on I/O-intensive workloads, and built-in security and continuous backups. To get started, take a look at Aurora’s &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;getting started page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-mysql-314-available/",
-      "publishedAt": "2026-11-02T17:00:00.000Z",
-      "updatedAt": "2026-11-02T17:00:00.000Z",
-      "categories": [
-        "Amazon Aurora",
-        "Databases"
-      ],
-      "services": [
-        "Aurora"
-      ],
-      "tags": [
-        "amazon aurora",
-        "databases",
-        "aurora"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "encrypt",
-        "TLS"
-      ],
-      "source": "whats-new"
     }
   ]
 }
