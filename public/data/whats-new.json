@@ -1,7 +1,49 @@
 {
-  "lastUpdated": "2026-12-16T03:30:39.061Z",
+  "lastUpdated": "2026-12-16T18:41:25.759Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "733d7594aaf08c1d",
+      "title": "AWS Security Hub now includes core capabilities at no additional charge",
+      "description": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essentials plan when you need it. With the core capabilities, Security Hub collects findings from any enabled AWS Security Services such as Amazon GuardDuty, Amazon Inspector, AWS Security Hub CSPM and Amazon Macie in Open Cybersecurity Schema Framework (OCSF) format, and aggregates them across your accounts and Regions. You",
+      "descriptionHtml": "&lt;p&gt;AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essentials plan when you need it.&lt;/p&gt; \n&lt;p&gt;&lt;br&gt; With the core capabilities, Security Hub collects findings from any enabled AWS Security Services such as Amazon GuardDuty, Amazon Inspector, AWS Security Hub CSPM and Amazon Macie in Open Cybersecurity Schema Framework (OCSF) format, and aggregates them across your accounts and Regions. You can track your security posture on the summary dashboard, update findings automatically with automation rules, and create tickets in Jira Cloud and ServiceNow. You can use these capabilities through the Security Hub console or APIs. You continue to pay for the AWS security services that generate the findings.&lt;/p&gt; \n&lt;p&gt;&lt;br&gt; The Essentials plan helps you prioritize and fix risk at scale. It correlates findings into exposure findings that show potential attack paths. It also adds remediation plans, resource inventory, AI inventory, a software bill of materials (SBOM), network scanning, unused access findings, and integrations with Microsoft Azure and Google Cloud. If you already use Essentials, your plan stays in place and nothing changes. Otherwise, you can turn on Essentials for any account and Region with a 30-day free trial.&lt;/p&gt; \n&lt;p&gt;&lt;br&gt; These capabilities are available in all AWS commercial Regions where Security Hub is available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub-v2.html\"&gt;Introduction to AWS Security Hub&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-v2-enable.html\"&gt;Enabling Security Hub&lt;/a&gt; in the AWS Security Hub User Guide, and the &lt;a href=\"https://aws.amazon.com/security-hub/pricing/\"&gt;AWS Security Hub pricing page&lt;/a&gt;. For Region availability, see the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regional Services List&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "updatedAt": "2026-12-16T14:00:00.000Z",
+      "categories": [
+        "Amazon Inspector",
+        "Amazon Macie",
+        "AWS Security Hub",
+        "Amazon Guardduty"
+      ],
+      "services": [
+        "GuardDuty",
+        "Inspector",
+        "Macie",
+        "Security Hub"
+      ],
+      "tags": [
+        "amazon inspector",
+        "amazon macie",
+        "aws security hub",
+        "amazon guardduty",
+        "guardduty",
+        "inspector",
+        "macie",
+        "security hub"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "GuardDuty",
+        "Security Hub",
+        "Inspector",
+        "Macie",
+        "security"
+      ],
+      "source": "whats-new"
+    },
     {
       "id": "9816de53122ab2cf",
       "title": "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
@@ -4019,6 +4061,39 @@
       "source": "whats-new"
     },
     {
+      "id": "b065c51ad66beba2",
+      "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+      "description": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made it. For data governed by AWS Lake Formation, permissions defined in Lake Formation, including table- and column-level access, are enforced for that user rather than relying only on a shared execution role. Customers can extend their existing data governance to analytics and AI exper",
+      "descriptionHtml": "&lt;p&gt;AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made it. For data governed by AWS Lake Formation, permissions defined in Lake Formation, including table- and column-level access, are enforced for that user rather than relying only on a shared execution role. Customers can extend their existing data governance to analytics and AI experiences while retaining their IAM federation setup. This expands the existing support in Quick through IAM Identity Center to IAM-federated accounts.&lt;/p&gt; \n&lt;p&gt;To get started, administrators configure trusted identity propagation on their IAM SAML provider, then turn it on in Quick for each data source or knowledge base that needs per-user access.&amp;nbsp;For Athena and Redshift, administrators also grant Quick access to those services and assign users the required permissions in Lake Formation. For Athena, they configure a customer-managed engine version 3 workgroup for trusted identity propagation. For provisioned Redshift, they configure a Lake Formation external schema or catalog mount to use the user's session identity, and grant the required SQL permissions separately. This configuration covers same-account data access.&lt;br&gt; &lt;br&gt; Trusted identity propagation for IAM-federated users is available for customers with AWS Quick Essential, Professional, and Enterprise plans using IAM and IdC, in all &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\"&gt;AWS Regions where AWS Quick is available&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;For steps to get started, see &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/trusted-identity-propagation.html\"&gt;Trusted identity propagation in AWS Quick&lt;/a&gt;. To learn more about knowledge bases, see &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/quick-byo-bedrock-kb.html\"&gt;Bring your own Amazon Bedrock managed knowledge base&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+      "publishedAt": "2026-12-15T18:52:00.000Z",
+      "updatedAt": "2026-12-15T18:52:00.000Z",
+      "categories": [
+        "Business Productivity",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "business productivity",
+        "artificial intelligence",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 85,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "CloudTrail",
+        "permission",
+        "role",
+        "access",
+        "identity"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "b38a8fad6aedf507",
       "title": "AWS Advanced Rust Driver Wrapper is generally available",
       "description": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM). The AWS Advanced Rust Driver Wrapper builds on top of the com",
@@ -4882,7 +4957,7 @@
         "aws certificate manager",
         "secrets manager"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 80,
       "securityLevel": "critical",
       "securityMatches": [
@@ -15318,6 +15393,34 @@
       "source": "whats-new"
     },
     {
+      "id": "0a58fab623ed167a",
+      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+      "description": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration. This feature is available in the follow",
+      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration.&lt;/p&gt; \n&lt;p&gt;This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Asia Pacific (Tokyo), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Europe (Frankfurt), and Europe (London). To learn more, refer to &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd-data-requests.html\"&gt;Data requests&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd-data-requests-oauth.html\"&gt;OAuth implementation&lt;/a&gt; in the Connect Customer documentation. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer &lt;a href=\"https://aws.amazon.com/products/connect/customer/\"&gt;website&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+      "publishedAt": "2026-12-16T17:13:00.000Z",
+      "updatedAt": "2026-12-16T17:13:00.000Z",
+      "categories": [
+        "Contact Center"
+      ],
+      "services": [
+        "Connect"
+      ],
+      "tags": [
+        "contact center",
+        "connect"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "authentication",
+        "Config",
+        "token"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "ad09d5022d01b10d",
       "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
       "description": "Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program. As a result, a crafted file placed in the directory from which the update command is run might execute with the privileges of the user running it, which may include Administrator privileges on system-wide installations. Impacted versions: >= 2.36.0 AND Refer to the article for the most up-to-date ",
@@ -15457,7 +15560,7 @@
         "amazon redshift",
         "redshift"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
@@ -15487,7 +15590,7 @@
         "direct connect",
         "connect"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [
@@ -15845,76 +15948,6 @@
         "Organizations",
         "Resource Access Manager",
         "access"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "134ae67fc9e4e62e",
-      "title": "Amazon WorkSpaces Applications adds support for smart card redirection",
-      "description": "Amazon WorkSpaces Applications now supports smart card redirection on single-session and multi-session fleets, so users can access the smart card connected to their local device from applications inside their streaming session. It also extends smart card sign-in, previously limited to single-session fleets, to multi-session fleets. This launch helps public sector, healthcare, and other regulated organizations that use Common Access Card (CAC) or Personal Identity Verification (PIV) cards run those workflows on multi-session fleets. Administrators can turn smart card sign-in for Active Director",
-      "descriptionHtml": "&lt;p&gt;Amazon WorkSpaces Applications now supports smart card redirection on single-session and multi-session fleets, so users can access the smart card connected to their local device from applications inside their streaming session. It also extends smart card sign-in, previously limited to single-session fleets, to multi-session fleets. This launch helps public sector, healthcare, and other regulated organizations that use Common Access Card (CAC) or Personal Identity Verification (PIV) cards run those workflows on multi-session fleets.&lt;/p&gt; \n&lt;p&gt;Administrators can turn smart card sign-in for Active Directory and smart card redirection on or off independently for each stack. Smart card sign-in lets users sign in to domain-joined streaming instances with their smart card instead of a password, while redirected smart cards support in-session authentication, digital signing, and email encryption. For example, a government agency can move CAC users from single-session to multi-session fleets and keep CAC sign-in.&lt;/p&gt; \n&lt;p&gt;These capabilities are available today in all AWS commercial and AWS GovCloud (US) regions that offer WorkSpaces Applications.&lt;/p&gt; \n&lt;p&gt;To get started, turn on either setting under User settings for your stack, use a Windows image with the latest WorkSpaces Applications agent, and connect with the WorkSpaces Applications client for Windows. New stacks have both settings turned off by default, and existing stacks that use smart card redirection keep it turned on. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/set-up-stacks-fleets-install.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Create a stack&lt;/a&gt; in the Amazon WorkSpaces Applications Administration Guide, or visit the &lt;a href=\"https://aws.amazon.com/workspaces/applications/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon WorkSpaces Applications&lt;/a&gt; product page.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-applications-smart-card-redirection/",
-      "publishedAt": "2026-11-17T23:46:00.000Z",
-      "updatedAt": "2026-11-17T23:46:00.000Z",
-      "categories": [],
-      "services": [
-        "WorkSpaces"
-      ],
-      "tags": [
-        "workspaces"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Organizations",
-        "access",
-        "identity"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "af298544b31ef883",
-      "title": "CVE-2026-126816 - Path traversal and arbitrary file write in the cost report generator of aws-pricing-mcp-server",
-      "description": "Bulletin ID: 2026-184-AWS Publication Date: 11/16/2026 12:00 PM PST Description: Improper limitation of a pathname to a restricted directory in the cost report generation tool in AWS Pricing MCP Server (aws-pricing-mcp-server) before 1.0.31 might allow an actor who can influence the MCP agent to write actor controlled content to arbitrary locations outside the intended output directory via absolute paths or directory traversal sequences in the report output path. Impacted versions: - awslabs.aws-pricing-mcp-server - awslabs.cost-analysis-mcp-server Refer to the article for the most up-to-date ",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-184-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/16/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Improper limitation of a pathname to a restricted directory in the cost report generation tool in AWS Pricing MCP Server (aws-pricing-mcp-server) before 1.0.31 might allow an actor who can influence the MCP agent to write actor controlled content to arbitrary locations outside the intended output directory via absolute paths or directory traversal sequences in the report output path.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt;&lt;br&gt; - awslabs.aws-pricing-mcp-server &amp;lt; 1.0.31&lt;br&gt; - awslabs.cost-analysis-mcp-server &amp;lt;= 1.0.5&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-184-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-184-aws/",
-      "publishedAt": "2026-11-16T20:12:51.000Z",
-      "updatedAt": "2026-11-16T20:12:51.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "6846f8359699b5ce",
-      "title": "Amazon SageMaker Unified Studio now supports layout customization for designations",
-      "description": "Amazon SageMaker Unified Studio now supports layout customization, a new capability that gives domain administrators control over which tools and left navigation items project members see based on their designation. Organizations with data engineering, analytics, and machine learning teams on a single platform can configure a layout within each designation definition, and that layout applies across every project in the domain without per-project configuration. Previously, all project members saw the same interface regardless of their role, creating confusion and potential governance issues. Wi",
-      "descriptionHtml": "&lt;p&gt;Amazon SageMaker Unified Studio now supports layout customization, a new capability that gives domain administrators control over which tools and left navigation items project members see based on their designation. Organizations with data engineering, analytics, and machine learning teams on a single platform can configure a layout within each designation definition, and that layout applies across every project in the domain without per-project configuration.&lt;/p&gt; \n&lt;p&gt;Previously, all project members saw the same interface regardless of their role, creating confusion and potential governance issues. With layout customization, administrators define a layout as part of a designation that specifies which left navigation items are visible for project members assigned to that designation. When a project member opens a project, SageMaker Unified Studio resolves the member's designation and renders only the tools included in their designation's layout. For example, a SQL analyst designation can be configured to show only the Query Editor, while an ML engineer designation shows notebooks, training jobs, and model endpoints. Navigation items are configurable across categories including Data Analytics, artificial intelligence and machine learning (AI/ML), Generative AI, and IDEs. If a project member navigates directly to a hidden page, they see an access-denied page. For members with multiple designations, visible tools are the union of all their designations' layouts. New navigation items added to SageMaker Unified Studio remain hidden for designations with a configured layout until an administrator adds them.&lt;/p&gt; \n&lt;p&gt;This feature is available in all &lt;a href=\"https://docs.aws.amazon.com/sagemaker-unified-studio/latest/adminguide/supported-regions.html\"&gt;AWS Regions&lt;/a&gt; where Amazon SageMaker Unified Studio is available. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/sagemaker-unified-studio/latest/adminguide/designations.html\"&gt;Designations&lt;/a&gt; documentation.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-studio-layout-customization/",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T08:00:00.000Z",
-      "categories": [
-        "Amazon Sagemaker"
-      ],
-      "services": [
-        "SageMaker"
-      ],
-      "tags": [
-        "amazon sagemaker",
-        "sagemaker"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Config",
-        "Organizations",
-        "role"
       ],
       "source": "whats-new"
     }
