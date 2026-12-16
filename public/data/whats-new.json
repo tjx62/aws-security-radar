@@ -1,7 +1,84 @@
 {
-  "lastUpdated": "2026-12-15T04:36:04.481Z",
+  "lastUpdated": "2026-12-16T03:30:39.061Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "9816de53122ab2cf",
+      "title": "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
+      "description": "Bulletin ID: 2026-217-AWS Publication Date: 12/15/2026 11:00 AM PST Description: We identified CVE-2026-151562, an issue in the Cognito user pool configuration of Media Resource Manager versions before 1.0.4. An authenticated user could update attributes on their own user profile that the deployment used to determine administrator status, and obtain administrator access to the deployment. We identified CVE-2026-152803, an issue in the API authorizer of Media Resource Manager versions before 1.0.4. The authorizer did not verify the signature of Cognito identity tokens, which might allow a remot",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-217-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/15/2026 11:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-151562, an issue in the Cognito user pool configuration of Media Resource Manager versions before 1.0.4. An authenticated user could update attributes on their own user profile that the deployment used to determine administrator status, and obtain administrator access to the deployment.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-152803, an issue in the API authorizer of Media Resource Manager versions before 1.0.4. The authorizer did not verify the signature of Cognito identity tokens, which might allow a remote unauthenticated actor to obtain administrator access to the deployment and its managed workstations by sending a forged token to the deployment's API.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-152804, an issue in the API request handlers of Media Resource Manager versions before 1.0.4. Several handlers did not check the caller's administrator status or identity, which might allow an authenticated user to perform administrator operations, reset the password of any account in the deployment's directory, and act on other users' workstations.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-217-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
+      "publishedAt": "2026-12-15T21:24:53.000Z",
+      "updatedAt": "2026-12-15T21:24:53.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Cognito",
+        "authentication",
+        "authorization",
+        "Config",
+        "access",
+        "identity",
+        "token"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "6856bb479b3fb05b",
+      "title": "Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook",
+      "description": "November 20, 2025: Original publication date of this post. This post has been updated to reference the most recent version of the LZA Compliance Workbook (v1.4.0) published to AWS Artifact and to introduce the Controls Acceptance Testing Suite (CATS). We’re pleased to announce the availability of the latest sample security baseline from Landing Zone Accelerator on […]",
+      "descriptionHtml": "November 20, 2025:&amp;nbsp;Original publication date of this post. This post has been updated to reference the most recent version of the LZA Compliance Workbook (v1.4.0) published to AWS Artifact and to introduce the Controls Acceptance Testing Suite (CATS). We’re pleased to announce the availability of the latest sample security baseline from Landing Zone Accelerator on […]",
+      "url": "https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
+      "publishedAt": "2026-12-15T18:21:22.000Z",
+      "updatedAt": "2026-12-15T18:21:22.000Z",
+      "categories": [
+        "Announcements",
+        "Compliance",
+        "Intermediate (200)",
+        "Public Sector",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "AWS Shared Responsibility Model",
+        "C5",
+        "HIPAA",
+        "ISO",
+        "NIST",
+        "Risk",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "announcements",
+        "compliance",
+        "intermediate (200)",
+        "public sector",
+        "security",
+        "identity",
+        "& compliance",
+        "aws shared responsibility model",
+        "c5",
+        "hipaa",
+        "iso",
+        "nist",
+        "risk",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Artifact",
+        "security",
+        "compliance",
+        "Config"
+      ],
+      "source": "security-blog"
+    },
     {
       "id": "6bd71504f51cfe55",
       "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
@@ -5601,7 +5678,7 @@
         "aws security token service",
         "connect"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 75,
       "securityLevel": "critical",
       "securityMatches": [
@@ -6218,7 +6295,7 @@
         "iso",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 70,
       "securityLevel": "high",
       "securityMatches": [
@@ -7572,6 +7649,26 @@
         "Secret"
       ],
       "source": "whats-new"
+    },
+    {
+      "id": "42bdf0dee8987222",
+      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
+      "description": "Bulletin ID: 2026-218-AWS Publication Date: 12/15/2026 11:30 AM PST Description: We are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-218-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/15/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recommend you upgrade to the latest version.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-218-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
+      "publishedAt": "2026-12-15T21:25:13.000Z",
+      "updatedAt": "2026-12-15T21:25:13.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "authentication",
+        "authorization"
+      ],
+      "source": "security-bulletin"
     },
     {
       "id": "96d8d96931fe6a99",
@@ -9095,7 +9192,7 @@
         "security blog",
         "organizations"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "medium",
       "securityMatches": [
@@ -10195,6 +10292,30 @@
       "source": "security-blog"
     },
     {
+      "id": "e593a6968f1b3caf",
+      "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
+      "description": "Bulletin ID: 2026-219-AWS Publication Date: 12/15/2026 12:00 PM PST Description: We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0. The generator did not keep the per-user scoping of Gen1 private and protected storage paths, so in a migrated application any authenticated user might perform the storage actions the application granted authenticated users in Gen1 on other users' private and protected files, including files uploaded before the migration. Impacted versions: >= 14.4.0 AND Refer ",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-219-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/15/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0. The generator did not keep the per-user scoping of Gen1 private and protected storage paths, so in a migrated application any authenticated user might perform the storage actions the application granted authenticated users in Gen1 on other users' private and protected files, including files uploaded before the migration.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 14.4.0 AND &amp;lt; 14.6.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-219-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
+      "publishedAt": "2026-12-15T21:25:30.000Z",
+      "updatedAt": "2026-12-15T21:25:30.000Z",
+      "categories": [],
+      "services": [
+        "Amplify"
+      ],
+      "tags": [
+        "amplify"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "permission",
+        "migrate"
+      ],
+      "source": "security-bulletin"
+    },
+    {
       "id": "42d5e581aec042ba",
       "title": "AWS Network Firewall adds logical operators for container attribute filters",
       "description": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination. With OR and NOT, you can put several conditions in one container association. Logical operators let you write rules the way you think about your workloads. For example, `app=payments OR app=checkout` applies one policy to two related applications, an",
@@ -10248,7 +10369,7 @@
         "aws organizations",
         "organizations"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -12639,6 +12760,38 @@
       "source": "security-blog"
     },
     {
+      "id": "c165c957327503a7",
+      "title": "AWS Direct Connect announces new location near Santiago, Chile",
+      "description": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can ",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announced a new &lt;a href=\"https://aws.amazon.com/directconnect\"&gt;AWS Direct Connect&lt;/a&gt; location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available.&lt;/p&gt; \n&lt;p&gt;Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consistent network experience than the public internet.&lt;/p&gt; \n&lt;p&gt;To learn more about the over 150 Direct Connect locations worldwide, visit the &lt;a href=\"https://aws.amazon.com/directconnect/locations/\"&gt;locations&lt;/a&gt; section of the Direct Connect &lt;a href=\"https://aws.amazon.com/directconnect\"&gt;product detail page&lt;/a&gt;. To get started, visit the Direct Connect&amp;nbsp;&lt;a href=\"https://aws.amazon.com/directconnect/getting-started/\"&gt;getting started&lt;/a&gt; page.&lt;br&gt; &lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "updatedAt": "2026-12-15T17:00:00.000Z",
+      "categories": [
+        "Networking And Content Delivery",
+        "AWS Direct Connect"
+      ],
+      "services": [
+        "Direct Connect",
+        "Connect"
+      ],
+      "tags": [
+        "networking and content delivery",
+        "aws direct connect",
+        "direct connect",
+        "connect"
+      ],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "encryption",
+        "encrypt",
+        "access"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "f5e3118af9f64e19",
       "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
       "description": "Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link. Impacted versions: Refer to the article for the most up-to-date and complete information.",
@@ -12674,7 +12827,7 @@
         "s3",
         "cdk"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -12705,7 +12858,7 @@
         "direct connect",
         "connect"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -14246,6 +14399,37 @@
       "source": "whats-new"
     },
     {
+      "id": "5c98ca0221c1bb3d",
+      "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+      "description": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows. Data providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, where the account that reads the data pays the request and data transfer charges. With this launch, Hea",
+      "descriptionHtml": "&lt;p&gt;AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. &lt;a href=\"https://aws.amazon.com/healthomics/\"&gt;AWS HealthOmics&lt;/a&gt; is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.&lt;/p&gt; \n&lt;p&gt;Data providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, where the account that reads the data pays the request and data transfer charges. With this launch, HealthOmics now reads inputs directly from Requester Pays buckets, and you can now optionally enable Requester Pays when you start a run. Requester Pays is turned off by default and is set for each run, so you decide which runs can incur these charges. When data is read from a Requestor Pays bucket, standard S3 request and data transfer charges apply. There are no additional AWS HealthOmics charges to access a Requester Pays S3 bucket.&lt;/p&gt; \n&lt;p&gt;S3 Requester Pays support for runs is now available in all AWS HealthOmics Regions: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Asia Pacific (Singapore, Seoul, Tokyo), and Israel (Tel Aviv). To learn more, visit the HealthOmics &lt;a href=\"https://docs.aws.amazon.com/omics/latest/dev/workflows-run-inputs.html#s3-run-input-requester-pays\"&gt;S3 Requester Pays&lt;/a&gt; documentation.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+      "publishedAt": "2026-12-15T22:56:00.000Z",
+      "updatedAt": "2026-12-15T22:56:00.000Z",
+      "categories": [
+        "Amazon Omics",
+        "Artificial Intelligence"
+      ],
+      "services": [
+        "S3"
+      ],
+      "tags": [
+        "amazon omics",
+        "artificial intelligence",
+        "s3"
+      ],
+      "isNew": true,
+      "securityScore": 35,
+      "securityLevel": "high",
+      "securityMatches": [
+        "HIPAA",
+        "Config",
+        "S3",
+        "Bucket"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "2725bfc46765d700",
       "title": "Account Resolution Center is now available in AWS Support",
       "description": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a single view of required actions and status. Account Resolution Center streamlines account verification and recovery in a unified experience with guided steps and clear progress tracking at no additional cost. For account verification, customers can provide requested identity or business information and documents. For accoun",
@@ -14266,7 +14450,7 @@
         "aws management console",
         "management and governance"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -15134,6 +15318,92 @@
       "source": "whats-new"
     },
     {
+      "id": "ad09d5022d01b10d",
+      "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
+      "description": "Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program. As a result, a crafted file placed in the directory from which the update command is run might execute with the privileges of the user running it, which may include Administrator privileges on system-wide installations. Impacted versions: >= 2.36.0 AND Refer to the article for the most up-to-date ",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-220-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/15/2026 12:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program. As a result, a crafted file placed in the directory from which the update command is run might execute with the privileges of the user running it, which may include Administrator privileges on system-wide installations.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 2.36.0 AND &amp;lt; 2.39.1&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-220-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
+      "publishedAt": "2026-12-15T21:25:43.000Z",
+      "updatedAt": "2026-12-15T21:25:43.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "edb872bbab223934",
+      "title": "AWS Service Availability Updates",
+      "description": "We're announcing availability changes to the following AWS services and features. Services and features entering Sunset The following services and features are entering sunset, and we are announcing the date upon which we will end operations and support of these services and features. Customers using these services and features should click on the links below to understand the sunset timeline and begin planning migration to alternatives as recommended in the updated service web pages and documentation. · Snowflake as a destination on Amazon Data Firehose (new customer access no longer availabl",
+      "descriptionHtml": "&lt;p&gt;We're announcing availability changes to the following AWS services and features.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Services and features entering Sunset&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The following services and features are entering sunset, and we are announcing the date upon which we will end operations and support of these services and features. Customers using these services and features should click on the links below to understand the sunset timeline and begin planning migration to alternatives as recommended in the updated service web pages and documentation.&lt;/p&gt;\n&lt;p&gt;· &lt;a href=\"https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html\" target=\"_blank\"&gt;Snowflake as a destination on Amazon Data Firehose&lt;/a&gt; (new customer access no longer available January 14, 2027; all customer access will be closed December 15, 2027). Amazon Data Firehose remains available.&lt;br&gt;· &lt;a href=\"https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html\" target=\"_blank\"&gt;AWS Data Exchange&lt;/a&gt; (all customer access will be closed February 28, 2028)&lt;br&gt;· &lt;a href=\"https://docs.aws.amazon.com/chime-sdk/latest/ag/optimize-outbound-calling.html\" target=\"_blank\"&gt;Calling Name (CNAM) on Amazon Chime SDK Voice Connector&lt;/a&gt; (new customer access no longer available January 14, 2027; all customer access will be closed January 15, 2028)&lt;br&gt;· &lt;a href=\"https://docs.aws.amazon.com/mgn/latest/ug/mgn-agentless-replication-end-of-support.html\" target=\"_blank\"&gt;Agentless Replication on AWS Transform MGN&lt;/a&gt; (all customer access will be closed December 15, 2027). AWS Transform MGN remains available.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Services and features reaching End of Support&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The following services and features have reached end of support and are no longer available as of December 15, 2026.&lt;/p&gt;\n&lt;p&gt;· Amazon Chime SDK Voice Analytics&lt;/p&gt;\n&lt;p&gt;For customers affected by these changes, we've prepared comprehensive migration guides, and our support teams are ready to assist with your transition. Visit the AWS Product Lifecycle Page to learn more, and subscribe to the RSS feed for future updates.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "updatedAt": "2026-12-15T08:00:00.000Z",
+      "categories": [
+        "AWS Data Exchange",
+        "Amazon Chime Sdk",
+        "AWS Application Migration Service",
+        "Amazon Kinesis Firehose"
+      ],
+      "services": [
+        "Kinesis",
+        "Chime"
+      ],
+      "tags": [
+        "aws data exchange",
+        "amazon chime sdk",
+        "aws application migration service",
+        "amazon kinesis firehose",
+        "kinesis",
+        "chime"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "access",
+        "sunset"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "6bf9c9c03acc852c",
+      "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
+      "description": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing , and context sharing with firewalls , VPC Flow Logs adds four new fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster. Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connect",
+      "descriptionHtml": "&lt;p&gt;Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/10/aws-transit-gateway-cloud-wan-1-1-nat/\"&gt;1:1 NAT&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/07/aws-transit-gateway-policy-based-routing/\"&gt;policy-based routing&lt;/a&gt;, and &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/transit-gateway-firewall-context-sharing/\"&gt;context sharing with firewalls&lt;/a&gt;, VPC Flow Logs adds four new fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster.&lt;/p&gt; \n&lt;p&gt;Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connection through Transit Gateway and your firewall meant stitching together NAT rules, policy tables, and firewall logs, which could take hours and put business continuity at risk. With 1:1 NAT, you can now see the NAT addresses for each flow, next to the original addresses, so you can trace translated traffic back to its source. With policy-based routing, you can see how many packets were dropped because no policy rule matched, so you can find traffic your policies don't cover. With context sharing, you can see the encoded source context, such as subnet and security groups, so your firewall vendor or AWS Support can verify what the firewall received. This makes it faster to troubleshoot overlapping networks, routing policies, and firewall decisions.&lt;/p&gt; \n&lt;p&gt;To get started, &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/tgw/tgw-flow-logs.html\"&gt;create a flow log for your transit gateway&lt;/a&gt; or attachment and add the new fields to the log format. Logs go to the same destinations as before: Amazon CloudWatch Logs, Amazon S3, or Amazon Data Firehose. The new fields are available at no additional charge in all AWS Commercial, AWS GovCloud (US), and China Regions. Standard VPC Flow Logs charges for delivery and storage still apply. For more information, visit &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html\"&gt;Amazon VPC Flow Logs&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "updatedAt": "2026-12-15T08:00:00.000Z",
+      "categories": [
+        "Networking And Content Delivery",
+        "AWS Transit Gateway",
+        "Amazon Vpc"
+      ],
+      "services": [
+        "VPC",
+        "Transit Gateway"
+      ],
+      "tags": [
+        "networking and content delivery",
+        "aws transit gateway",
+        "amazon vpc",
+        "vpc",
+        "transit gateway"
+      ],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [
+        "VPC",
+        "policy",
+        "firewall"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "fd6dacbf89e5b470",
       "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
       "description": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint. Impacted versions: Refer to the article for the most up-to-date and complete information.",
@@ -15647,204 +15917,6 @@
         "role"
       ],
       "source": "whats-new"
-    },
-    {
-      "id": "8dbbab512d1530fc",
-      "title": "AWS Quick enhances granular governance with the ability to restrict structured data sources",
-      "description": "Today, AWS Quick is announcing the general availability of structured data connector restrictions through custom permissions. This capability gives administrators granular control over which types of data sources users can create, update, or share, helping organizations enforce data governance requirements while enabling self-service analytics. With this feature, administrators can configure custom permissions profiles in Enterprise edition through the Quick UI, APIs, or AWS Command Line Interface. For example, an organization can allow users to create Amazon Redshift data sources while restri",
-      "descriptionHtml": "&lt;p&gt;Today, AWS Quick is announcing the general availability of structured data connector restrictions through custom permissions. This capability gives administrators granular control over which types of data sources users can create, update, or share, helping organizations enforce data governance requirements while enabling self-service analytics.&lt;br&gt; &lt;br&gt; With this feature, administrators can configure &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/custom-permissions.html\"&gt;custom permissions profiles&lt;/a&gt; in Enterprise edition through the Quick UI, APIs, or AWS Command Line Interface. For example, an organization can allow users to create Amazon Redshift data sources while restricting the creation of file-upload data sources. Administrators can also prevent users from sharing data sources for a particular connector. Create, update, and share restrictions can be configured independently, providing more precise controls than restrictions that apply to all data source types.&lt;br&gt; &lt;br&gt; This feature is now available in all supported AWS Quick Regions listed &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\"&gt;here&lt;/a&gt;. To learn more, check our documentation &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/custom-permissions.html\"&gt;here&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-structured-data-source-restrictions/",
-      "publishedAt": "2026-11-12T09:00:00.000Z",
-      "updatedAt": "2026-11-12T09:00:00.000Z",
-      "categories": [
-        "Artificial Intelligence"
-      ],
-      "services": [],
-      "tags": [
-        "artificial intelligence"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Config",
-        "Organizations",
-        "permission"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "d64fa341a1fd75be",
-      "title": "CVE-2026-125926 - Server-side request forgery in the server registration and update API in mcp-gateway-registry",
-      "description": "Bulletin ID: 2026-180-AWS Publication Date: 11/11/2026 13:00 PM PST Description: MServer-side request forgery (SSRF) in the server registration and update API in Amazon mcp-gateway-registry before 1.35.0 might allow an authenticated remote user to send requests from the gateway to internal network services and cloud instance metadata endpoints and read the responses via a crafted request Impacted versions: >= v1.0.3 AND Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-180-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/11/2026 13:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;MServer-side request forgery (SSRF) in the server registration and update API in Amazon mcp-gateway-registry before 1.35.0 might allow an authenticated remote user to send requests from the gateway to internal network services and cloud instance metadata endpoints and read the responses via a crafted request&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= v1.0.3 AND &amp;lt;= 1.34.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-180-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-180-aws/",
-      "publishedAt": "2026-11-11T21:04:56.000Z",
-      "updatedAt": "2026-11-11T21:04:56.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "39756a2fe092aadf",
-      "title": "CVE-2026-124034, CVE-2026-124035: Issues with Amazon Braket SDK",
-      "description": "Bulletin ID: 2026-175-AWS Publication Date: 11/09/2026 14:15 PM PST Description: Amazon Braket SDK is an open source Python library that customers use to run quantum tasks and hybrid jobs on Amazon Braket. We identified CVE-2026-124034, an issue in the local hybrid job input data download in the Amazon Braket SDK. And we identified CVE-2026-124035, an issue in the error mitigation schema validation in Amazon Braket Schemas, the library the Amazon Braket SDK uses to parse quantum task results. Impacted versions: - amazon-braket-sdk >= 1.10.0 AND - amazon-braket-schemas >= 1.17.0 AND Refer to th",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-175-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/09/2026 14:15 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Amazon Braket SDK is an open source Python library that customers use to run quantum tasks and hybrid jobs on Amazon Braket.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-124034, an issue in the local hybrid job input data download in the Amazon Braket SDK. And we identified CVE-2026-124035, an issue in the error mitigation schema validation in Amazon Braket Schemas, the library the Amazon Braket SDK uses to parse quantum task results.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt;&lt;br&gt; - amazon-braket-sdk &amp;gt;= 1.10.0 AND &amp;lt; 1.127.7&lt;br&gt; - amazon-braket-schemas &amp;gt;= 1.17.0 AND &amp;lt; 1.32.2&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Refer to the article for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-175-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-175-aws/",
-      "publishedAt": "2026-11-09T22:42:12.000Z",
-      "updatedAt": "2026-11-09T22:42:12.000Z",
-      "categories": [],
-      "services": [
-        "Braket"
-      ],
-      "tags": [
-        "braket"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "4f8ed1a84f156a7b",
-      "title": "AWS DMS Schema Conversion expands offline source conversion to Oracle",
-      "description": "AWS Database Migration Service (DMS) Schema Conversion now supports offline source conversion for Oracle Database. You can convert Oracle schemas and code without direct connectivity to your source databases. You can extract metadata using standard database commands in your own environment, then upload it to DMS Schema Conversion for processing. This removes the need for security reviews, firewall changes, and VPN setup that delay migration projects, and delivers the same conversion results as the connected approach. Offline Source suits organizations whose security policies restrict external ",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/dms/\"&gt;AWS Database Migration Service (DMS) Schema Conversion&lt;/a&gt; now supports offline source conversion for Oracle Database. You can convert Oracle schemas and code without direct connectivity to your source databases. You can extract metadata using standard database commands in your own environment, then upload it to DMS Schema Conversion for processing. This removes the need for security reviews, firewall changes, and VPN setup that delay migration projects, and delivers the same conversion results as the connected approach.&lt;/p&gt; \n&lt;p&gt;Offline Source suits organizations whose security policies restrict external tool access to production Oracle databases. Database administrators can generate human-readable metadata files within their existing environment. Security teams can review the commands and output before upload, simplifying approval. By removing the connectivity requirement, Offline Source turns weeks of security reviews into a simple command-and-upload workflow.&lt;/p&gt; \n&lt;p&gt;Offline Source supports all DMS Schema Conversion targets at no additional conversion charge. For regional availability, see the &lt;a href=\"https://docs.aws.amazon.com/dms/latest/userguide/CHAP_SchemaConversion.html#schema-conversion-supported-regions\"&gt;Supported AWS Regions&lt;/a&gt; page. To get started, see &lt;a href=\"https://docs.aws.amazon.com/dms/latest/userguide/virtual-data-provider.html\"&gt;Using Offline Source&lt;/a&gt; in the DMS Schema Conversion documentation.&amp;nbsp;To learn how to run offline assessment and conversion with AI agents, read the launch &lt;a href=\"https://aws.amazon.com/blogs/database/offline-assessment-and-conversion-with-ai-agents-in-aws-dms/\"&gt;blog post&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-dms-schema-conversion-expands-offline-source-conversion-to-oracle/",
-      "publishedAt": "2026-11-06T23:53:00.000Z",
-      "updatedAt": "2026-11-06T23:53:00.000Z",
-      "categories": [],
-      "services": [
-        "DMS"
-      ],
-      "tags": [
-        "dms"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "Organizations",
-        "firewall"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "7f2b199c1b1ed511",
-      "title": "CVE-2026-119923 and CVE-2026-119924: Issues with Babelfish for Aurora PostgreSQL",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-166-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-166-aws/",
-      "publishedAt": "2026-11-06T19:03:08.000Z",
-      "updatedAt": "2026-11-06T19:03:08.000Z",
-      "categories": [],
-      "services": [
-        "Aurora"
-      ],
-      "tags": [
-        "aurora"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "5641486f1d7c0aa6",
-      "title": "CVE-2026-119083 - GluonTS arbitrary file write during archive extraction",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-171-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-171-aws/",
-      "publishedAt": "2026-11-05T16:43:41.000Z",
-      "updatedAt": "2026-11-05T16:43:41.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "2efcc1bd9fac2e7d",
-      "title": "Amazon RDS for Oracle now supports Kerberos authentication with self-managed Active Directory",
-      "description": "Amazon Relational Database Service (Amazon RDS) for Oracle ( Amazon Relational Database Service (Amazon RDS) for Oracle ) now allows customers to join their RDS for Oracle DB instances directly to their self-managed Microsoft Active Directory (AD) domain. Your self-managed AD can run on premises, on Amazon EC2, or with another cloud provider. Users in your AD domain can authenticate to RDS for Oracle DB instances using Kerberos. Previously, in order to use Kerberos authentication with self-managed AD for their RDS for Oracle instances, customers were required to deploy AWS Managed Microsoft AD",
-      "descriptionHtml": "&lt;p&gt;Amazon Relational Database Service (Amazon RDS) for Oracle (&lt;a href=\"https://aws.amazon.com/rds/oracle/\"&gt;Amazon Relational Database Service (Amazon RDS) for Oracle&lt;/a&gt;) now allows customers to join their RDS for Oracle DB instances directly to their self-managed Microsoft Active Directory (AD) domain. Your self-managed AD can run on premises, on Amazon EC2, or with another cloud provider. Users in your AD domain can authenticate to RDS for Oracle DB instances using Kerberos.&lt;/p&gt; \n&lt;p&gt;Previously, in order to use Kerberos authentication with self-managed AD for their RDS for Oracle instances, customers were required to deploy AWS Managed Microsoft AD and establish trust between AWS managed domain and self-managed domain. Now, customers can join their existing self-managed AD directly to authenticate and authorize users without setting up an additional directory or trust relationship. You can set this up using the AWS Management Console, AWS CLI, or AWS SDK. You can use self-managed AD without any additional charge.&lt;/p&gt; \n&lt;p&gt;Kerberos authentication with self-managed Active Directory in Amazon RDS for Oracle is available in &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;all commercial AWS Regions&lt;/a&gt; where Amazon RDS for Oracle is available. To learn more about Kerberos authentication with self-managed Active Directory, visit &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/oracle-smad.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Working with self-managed Active Directory with an Amazon RDS for Oracle DB instance&lt;/a&gt; in the Amazon RDS User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-kerberos-self-managed-ad/",
-      "publishedAt": "2026-11-05T10:30:00.000Z",
-      "updatedAt": "2026-11-05T10:30:00.000Z",
-      "categories": [
-        "Amazon Rds For Oracle",
-        "Databases",
-        "Security Identity And Compliance"
-      ],
-      "services": [
-        "RDS"
-      ],
-      "tags": [
-        "amazon rds for oracle",
-        "databases",
-        "security identity and compliance",
-        "rds"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "authentication"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "5e0a7c0709098eb2",
-      "title": "CVE-2026-119084 - Remote Code Execution via Unsafe Class Loading in Amazon Redshift JDBC Driver Connection Parameters",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-168-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-168-aws/",
-      "publishedAt": "2026-11-03T21:35:57.000Z",
-      "updatedAt": "2026-11-03T21:35:57.000Z",
-      "categories": [],
-      "services": [
-        "Redshift"
-      ],
-      "tags": [
-        "redshift"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "8f2d8911a630fb72",
-      "title": "CVE-2026-121652 - Stored cross-site scripting (XSS) in AWS Amplify maplibre-gl-js-amplify popup rendering",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-167-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-167-aws/",
-      "publishedAt": "2026-11-03T19:22:49.000Z",
-      "updatedAt": "2026-11-03T19:22:49.000Z",
-      "categories": [],
-      "services": [
-        "Amplify"
-      ],
-      "tags": [
-        "amplify"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
     }
   ]
 }
