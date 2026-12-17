@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T18:41:25.759Z",
+  "lastUpdated": "2026-12-17T14:55:10.154Z",
   "itemCount": 500,
   "items": [
     {
@@ -41,6 +41,39 @@
         "Inspector",
         "Macie",
         "security"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "53063e295bc67573",
+      "title": "AWS IAM Identity Center now supports multiple external identity providers",
+      "description": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users sign in with their existing credentials to access their assigned AWS accounts and applications. Previously, IAM Identity Center supported one external IdP per instance. Organizations with users in more than one IdP had to consolidate them into a single IdP, use a third-party IdP broker, or create a separate IAM Identity ",
+      "descriptionHtml": "&lt;p&gt;AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users sign in with their existing credentials to access their assigned AWS accounts and applications.&lt;/p&gt; \n&lt;p&gt;Previously, IAM Identity Center supported one external IdP per instance. Organizations with users in more than one IdP had to consolidate them into a single IdP, use a third-party IdP broker, or create a separate IAM Identity Center instance for each IdP. Each of these options added cost and management overhead.&lt;/p&gt; \n&lt;p&gt;Now, you can connect the IdPs of your subsidiaries, business units, or acquired companies to one IAM Identity Center instance. You can manage access to AWS accounts and applications for users from all connected IdPs in one IAM Identity Center instance. You can also give external partners access to your AWS accounts and applications through their own IdP. You control sign-in for each connected IdP, and adding an IdP doesn't affect how users from your existing IdP sign in.&lt;/p&gt; \n&lt;p&gt;This feature is available at no additional cost for IAM Identity Center instances that use an external IdP with SCIM provisioning as their identity source, in the &lt;a href=\"https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-regions.html#manage-acct-regions-regional-availability?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&amp;amp;sc_channel=el\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;17 enabled-by-default commercial AWS Regions&lt;/a&gt;. For Regional availability, visit the &lt;a href=\"https://builder.aws.amazon.com/build/capabilities/explore?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&amp;amp;sc_channel=el\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Capabilities by Region&lt;/a&gt;. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/connect-multiple-idps.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Connect multiple external identity providers&lt;/a&gt; in the &lt;a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;IAM Identity Center User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "updatedAt": "2026-12-16T08:00:00.000Z",
+      "categories": [
+        "AWS Iam Identity Center"
+      ],
+      "services": [
+        "IAM",
+        "IAM Identity Center"
+      ],
+      "tags": [
+        "aws iam identity center",
+        "iam",
+        "iam identity center"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "IAM Identity Center",
+        "Organizations",
+        "access",
+        "identity",
+        "credential"
       ],
       "source": "whats-new"
     },
@@ -4936,6 +4969,31 @@
       "source": "security-blog"
     },
     {
+      "id": "f092093d3294fb54",
+      "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+      "description": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long. CODA enables the day-to-day work after setup, like monitoring, security, patching and incident response, across every account a provider manages. A service provider requests access to an accou",
+      "descriptionHtml": "&lt;p&gt;AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long.&lt;/p&gt; \n&lt;p&gt;CODA enables the day-to-day work after setup, like monitoring, security, patching and incident response, across every account a provider manages. A service provider requests access to an account, an organizational unit, or a whole organization, and the customer reviews every permission and the end date on one page. CODA then deploys the IAM roles. Each engineer and agent receives short-lived credentials tied to its own identity, through the CODA console or API.&lt;/p&gt; \n&lt;p&gt;The service provider and the customer can each see who accessed what and when, and the customer's AWS CloudTrail records the provider, the delegation, and the person or agent for each session. Customers can revoke access from their own console at any time.&lt;/p&gt; \n&lt;p&gt;CODA is an opt-in service and is available at no additional charge with Business Support+, Enterprise Support, Unified Operations, or Partner-Led Support. To use CODA, contact AWS Support. CODA is available in all commercial AWS Regions except opt-in Regions.&lt;/p&gt; \n&lt;p&gt;Learn more about Cross Organization Delegation Access in the &lt;a href=\"https://docs.aws.amazon.com/coda/latest/userguide/what-is-coda.html\"&gt;user guide&lt;/a&gt;.&amp;nbsp;Get started &lt;a href=\"https://us-east-1.console.aws.amazon.com/coda\"&gt;here&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "updatedAt": "2026-12-16T23:00:00.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 80,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "security",
+        "patch",
+        "monitoring",
+        "access",
+        "identity",
+        "incident"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "7d82b81f03b4b502",
       "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
       "description": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption. The provider always tries your primary Region first and fails over only when it encounters errors that might succeed in another Region, such as service errors, timeouts, or throttling. For role-based acce",
@@ -6299,6 +6357,40 @@
         "identity"
       ],
       "source": "whats-new"
+    },
+    {
+      "id": "bca22ce1b5f61b2c",
+      "title": "Accelerating PQC migration on AWS",
+      "description": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government’s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should transition to higher security levels of standardized mechanisms where feasible, while accelerating their adoption of PQC. Amazon […]",
+      "descriptionHtml": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government’s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should transition to higher security levels of standardized mechanisms where feasible, while accelerating their adoption of PQC. Amazon […]",
+      "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+      "publishedAt": "2026-12-17T01:58:49.000Z",
+      "updatedAt": "2026-12-17T01:58:49.000Z",
+      "categories": [
+        "Foundational (100)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Technical How To",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "foundational (100)",
+        "security",
+        "identity",
+        "& compliance",
+        "technical how to",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 70,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "Organizations"
+      ],
+      "source": "security-blog"
     },
     {
       "id": "c295e073a5b8b705",
@@ -7726,6 +7818,37 @@
       "source": "whats-new"
     },
     {
+      "id": "b4f55b745f5fc509",
+      "title": "What to do when you suspect a security event in your AWS account",
+      "description": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover, and which preventive guardrails […]",
+      "descriptionHtml": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover, and which preventive guardrails […]",
+      "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
+      "publishedAt": "2026-12-17T02:31:25.000Z",
+      "updatedAt": "2026-12-17T02:31:25.000Z",
+      "categories": [
+        "Best Practices",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "best practices",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security"
+      ],
+      "source": "security-blog"
+    },
+    {
       "id": "42bdf0dee8987222",
       "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
       "description": "Bulletin ID: 2026-218-AWS Publication Date: 12/15/2026 11:30 AM PST Description: We are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information.",
@@ -7888,7 +8011,7 @@
         "vpc",
         "cloudfront"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "critical",
       "securityMatches": [
@@ -9124,6 +9247,30 @@
         "security"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "d41e1b9c3d513cdd",
+      "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
+      "description": "Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. An authenticated user with read access to multiple indices might be able to bypass Field-Level Security restrictions and read protected fields of an index, when another index in the same search request has a Document-Level Security rule with a terms_lookup that references the protected index. Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-222-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/16/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. An authenticated user with read access to multiple indices might be able to bypass Field-Level Security restrictions and read protected fields of an index, when another index in the same search request has a Document-Level Security rule with a terms_lookup that references the protected index.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-222-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
+      "publishedAt": "2026-12-16T23:36:10.000Z",
+      "updatedAt": "2026-12-16T23:36:10.000Z",
+      "categories": [],
+      "services": [
+        "OpenSearch"
+      ],
+      "tags": [
+        "opensearch"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "security",
+        "access"
+      ],
+      "source": "security-bulletin"
     },
     {
       "id": "aeddd9e80ddffd7e",
@@ -10365,6 +10512,36 @@
         "identity"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "13d6031c04798851",
+      "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+      "description": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB snapshot that another AWS account shared with you. Previously, you could turn on storage encryption only when you created a DB instance, so changing it meant taking a snapshot, copying the snapshot with a new key, and restoring the copy. Now you pass KmsKeyId to RestoreDBInstanceFromDBSnapshot, RestoreDBInstanceToPointI",
+      "descriptionHtml": "&lt;p&gt;Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB snapshot that another AWS account shared with you.&lt;/p&gt; \n&lt;p&gt;Previously, you could turn on storage encryption only when you created a DB instance, so changing it meant taking a snapshot, copying the snapshot with a new key, and restoring the copy. Now you pass KmsKeyId to RestoreDBInstanceFromDBSnapshot, RestoreDBInstanceToPointInTime, or CreateDBInstanceReadReplica to encrypt an unencrypted source or move an encrypted instance to a different KMS key. For minimal downtime, set TargetKmsKeyId in a blue/green deployment to build the green environment with the new key, then switch over.&lt;/p&gt; \n&lt;p&gt;For cross-account DB snapshot restores, you previously had to copy the shared encrypted snapshot into the target account and then restore the copy. You can now restore it directly in the target account, which removes the copy step, its storage cost, and the leftover snapshot, and shortens total restore time. The snapshot must be a manual snapshot encrypted with a customer managed key, and the source account must grant you access to that key.&lt;/p&gt; \n&lt;p&gt;These capabilities are available for all Amazon RDS database engines in all commercial AWS Regions and the AWS GovCloud (US) Regions. To get started, use the Amazon RDS console, AWS Command Line Interface (CLI), or AWS SDKs. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html#Overview.Encryption.Changing\" target=\"_blank\"&gt;Encrypting Amazon RDS resources&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_RestoreFromSnapshot.html\" target=\"_blank\"&gt;Restoring from a DB snapshot&lt;/a&gt; in the Amazon RDS User Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+      "publishedAt": "2026-12-16T16:30:00.000Z",
+      "updatedAt": "2026-12-16T16:30:00.000Z",
+      "categories": [
+        "Amazon Rds",
+        "Databases"
+      ],
+      "services": [
+        "RDS"
+      ],
+      "tags": [
+        "amazon rds",
+        "databases",
+        "rds"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "KMS",
+        "encryption",
+        "encrypt"
+      ],
+      "source": "whats-new"
     },
     {
       "id": "e593a6968f1b3caf",
@@ -12835,6 +13012,25 @@
       "source": "security-blog"
     },
     {
+      "id": "3a549299f6dd1f3a",
+      "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
+      "description": "Bulletin ID: 2026-221-AWS Publication Date: 12/16/2026 11:00 AM PST Description: We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Kiro CLI keeps a list of command options that always require approval, even when the base command is trusted, but the entry for the tar command omitted options that run an external program. When a user has trusted tar, an actor who can place content that the agent processes might cause it to run arbitrary programs as the local user without an approval prompt. Impacted versions: Refer to the article for the m",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-221-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/16/2026 11:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Kiro CLI keeps a list of command options that always require approval, even when the base command is trusted, but the entry for the tar command omitted options that run an external program. When a user has trusted tar, an actor who can place content that the agent processes might cause it to run arbitrary programs as the local user without an approval prompt.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 2.18.1&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-221-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/",
+      "publishedAt": "2026-12-16T19:17:15.000Z",
+      "updatedAt": "2026-12-16T19:17:15.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "permission"
+      ],
+      "source": "security-bulletin"
+    },
+    {
       "id": "c165c957327503a7",
       "title": "AWS Direct Connect announces new location near Santiago, Chile",
       "description": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can ",
@@ -12877,7 +13073,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -15393,6 +15589,23 @@
       "source": "whats-new"
     },
     {
+      "id": "8541d485f64ef889",
+      "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
+      "description": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-224-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/16/2026 12:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; V1 &amp;lt; 1.46.3; V2 &amp;lt; 2.39.2&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-224-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
+      "publishedAt": "2026-12-16T23:39:14.000Z",
+      "updatedAt": "2026-12-16T23:39:14.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 30,
+      "securityLevel": "high",
+      "securityMatches": [],
+      "source": "security-bulletin"
+    },
+    {
       "id": "0a58fab623ed167a",
       "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
       "description": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration. This feature is available in the follow",
@@ -15764,192 +15977,6 @@
       "securityLevel": "high",
       "securityMatches": [],
       "source": "security-bulletin"
-    },
-    {
-      "id": "2022ac0ba21f6a1c",
-      "title": "CVE-2026-134068 - Stack-based buffer overflow in replication origin name parsing in AWS pgactive",
-      "description": "Bulletin ID: 2026-198-AWS Publication Date: 11/24/2026 10:00 AM PST Description: pgactive is an open source PostgreSQL extension from AWS that provides active-active replication between PostgreSQL databases. We identified CVE-2026-134068, an issue in the replication origin name parsing component of pgactive. Under certain circumstances, an authenticated database user with specific privileges might be able to execute arbitrary operating system commands as the database operating system user. Impacted versions: >= 2.1.0 AND Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-198-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/24/2026 10:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;pgactive is an open source PostgreSQL extension from AWS that provides active-active replication between PostgreSQL databases.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-134068, an issue in the replication origin name parsing component of pgactive. Under certain circumstances, an authenticated database user with specific privileges might be able to execute arbitrary operating system commands as the database operating system user.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 2.1.0 AND &amp;lt; 2.1.10&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-198-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-198-aws/",
-      "publishedAt": "2026-11-24T18:09:02.000Z",
-      "updatedAt": "2026-11-24T18:09:02.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "998fcd09900f24af",
-      "title": "CVE-2026-134056 - Out-of-bounds write in padded block cipher decryption in AWS-LC",
-      "description": "Bulletin ID: 2026-196-AWS Publication Date: 11/23/2026 12:00 PM PST Description: We identified CVE-2026-134056, an out-of-bounds write issue in AWS-LC's padded block cipher decryption. It affects applications that decrypt CBC or ECB ciphertext with PKCS7 padding over multiple update calls. If the output buffer is the minimum documented size, AWS-LC can write one byte past its end. This might crash the application or corrupt adjacent memory. This issue does not disclose data. The aws-lc-rs StreamingDecryptingKey API has a similar issue with cbc_pkcs7 and ecb_pkcs7. Its less_safe_update function",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-196-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/23/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt; We identified CVE-2026-134056, an out-of-bounds write issue in AWS-LC's padded block cipher decryption. It affects applications that decrypt CBC or ECB ciphertext with PKCS7 padding over multiple update calls. If the output buffer is the minimum documented size, AWS-LC can write one byte past its end. This might crash the application or corrupt adjacent memory. This issue does not disclose data. The aws-lc-rs StreamingDecryptingKey API has a similar issue with cbc_pkcs7 and ecb_pkcs7. Its less_safe_update function can write up to one block (16 bytes for AES) past the buffer. Single-call decryption is not affected. Neither is decryption without padding, nor modes such as CTR, CFB, and GCM.&lt;/p&gt; \n&lt;p&gt;Customers of AWS services do not need to take action.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-196-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-196-aws/",
-      "publishedAt": "2026-11-23T20:29:41.000Z",
-      "updatedAt": "2026-11-23T20:29:41.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "43a6c4bf9895cdd0",
-      "title": "Amazon CloudFront Announces HTTP/2 Support for Connections to Origins",
-      "description": "Amazon CloudFront now supports HTTP/2 connections to custom origins and VPC origins. HTTP/2 lets CloudFront send many requests over fewer connections to your origin. This means fewer connections and TLS handshakes for your origin to handle, which improves performance for API and agentic workloads, such as AI agents calling MCP servers or mobile and web apps calling backend APIs. Until now, CloudFront connected to origins only over HTTP/1.1, which handles one request at a time per connection. When traffic spiked, for example when an AI agent made many tool calls at once, CloudFront had to open ",
-      "descriptionHtml": "&lt;p&gt;Amazon CloudFront now supports HTTP/2 connections to custom origins and VPC origins. HTTP/2 lets CloudFront send many requests over fewer connections to your origin. This means fewer connections and TLS handshakes for your origin to handle, which improves performance for API and agentic workloads, such as AI agents calling MCP servers or mobile and web apps calling backend APIs.&lt;/p&gt; \n&lt;p&gt;Until now, CloudFront connected to origins only over HTTP/1.1, which handles one request at a time per connection. When traffic spiked, for example when an AI agent made many tool calls at once, CloudFront had to open more origin connections. Each new connection added latency and load. With HTTP/2, those requests share connections, so your origin does less work and responds faster. HTTP/2 is also supported for WebSocket connections that support extended CONNECT. If your origin doesn't support HTTP/2, CloudFront automatically falls back to HTTP/1.1, so you don't need to change anything on your origin.&lt;/p&gt; \n&lt;p&gt;HTTP/2 to origins is available from all CloudFront edge locations. There is no additional cost for using HTTP/2 to origins. To learn more, visit &lt;a href=\"https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesOrigin.html#DownloadDistValuesOriginHttpVersion\"&gt;Origin HTTP version&lt;/a&gt; in the CloudFront Developer Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-cloudfront-http2-origins/",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "updatedAt": "2026-11-23T17:00:00.000Z",
-      "categories": [
-        "Networking And Content Delivery",
-        "Amazon Cloudfront"
-      ],
-      "services": [
-        "CloudFront"
-      ],
-      "tags": [
-        "networking and content delivery",
-        "amazon cloudfront",
-        "cloudfront"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "TLS",
-        "VPC"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "00eef82c162f59ac",
-      "title": "AWS Quick introduces enterprise guardrails (preview)",
-      "description": "AWS Quick now includes enterprise guardrails, giving administrators configurable content safety and sensitive-information controls for user prompts. Administrators can apply guardrail policies to individual users or enterprise identity provider (IdP) groups or set a policy as the account default. User-level policies take precedence over group policies and account defaults. When multiple group policies apply, Quick combines their content restrictions, using the stricter setting when controls overlap. Administrators create guardrail policies in the Quick administration console using content filt",
-      "descriptionHtml": "&lt;p&gt;AWS Quick now includes enterprise guardrails, giving administrators configurable content safety and sensitive-information controls for user prompts. Administrators can apply guardrail policies to individual users or enterprise identity provider (IdP) groups or set a policy as the account default. User-level policies take precedence over group policies and account defaults. When multiple group policies apply, Quick combines their content restrictions, using the stricter setting when controls overlap.&lt;br&gt; &lt;br&gt; Administrators create guardrail policies in the Quick administration console using content filters, denied topics, blocked words and phrases, prompt-attack detection, and controls for selected types of personally identifiable information (PII). For example, an administrator can create a policy that blocks prompts containing confidential project names and assign it to an IdP group.&lt;br&gt; &lt;br&gt; Detect-only mode lets administrators test prompt-filtering rules against real production traffic before enforcing them. In this mode, Quick evaluates user prompts and logs policy matches without blocking requests, so administrators can assess the impact on business workflows and refine policies. When administrators enable enforcement, Quick blocks matching prompts and displays a message to the user. Administrators can review detected and blocked events in Amazon CloudWatch Logs.&lt;br&gt; &lt;br&gt; Enterprise guardrails are available in preview for select Quick customers with Professional and Enterprise plans. For feature availability by AWS Region, see &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html#regions-qs\" target=\"_blank\"&gt;AWS Quick Regions&lt;/a&gt;. To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/quick/latest/userguide/guardrails.html\" target=\"_blank\"&gt;enterprise guardrails documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-enterprise-guardrails-preview/",
-      "publishedAt": "2026-11-20T20:30:00.000Z",
-      "updatedAt": "2026-11-20T20:30:00.000Z",
-      "categories": [
-        "Aiml",
-        "Business Productivity",
-        "Artificial Intelligence"
-      ],
-      "services": [],
-      "tags": [
-        "aiml",
-        "business productivity",
-        "artificial intelligence"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Config",
-        "policy",
-        "identity"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "bc86dd009daf0a0a",
-      "title": "AWS Lambda now provides cost optimization recommendations for Event Functions",
-      "description": "AWS Lambda now provides cost optimization recommendations for Event Functions in AWS Trusted Advisor . These recommendations identify on-demand functions where moving to Lambda Managed Instances (LMI) is estimated to reduce costs, and provide configuration guidance for running on LMI. With these recommendations, you can lower your Lambda costs by focusing your efforts on the functions with the greatest estimated savings. LMI lets you run Lambda functions on Amazon EC2 instances while maintaining the operational simplicity of Lambda. With LMI, you can access specialized compute configurations a",
-      "descriptionHtml": "&lt;p&gt;AWS Lambda now provides cost optimization recommendations for &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/lambda-functions-chapter.html\"&gt;Event Functions&lt;/a&gt; in &lt;a href=\"https://aws.amazon.com/premiumsupport/technology/trusted-advisor/\"&gt;AWS Trusted Advisor&lt;/a&gt;.&amp;nbsp;These recommendations identify on-demand functions&amp;nbsp;where moving to &lt;a href=\"https://aws.amazon.com/lambda/lambda-managed-instances/\"&gt;Lambda Managed Instances&lt;/a&gt; (LMI) is estimated to reduce costs, and provide configuration guidance for running on LMI. With&amp;nbsp;these recommendations, you can lower your Lambda costs by focusing your efforts on the functions with the greatest estimated savings.&lt;/p&gt; \n&lt;p&gt;LMI&amp;nbsp;lets you run Lambda functions on Amazon EC2 instances while maintaining the operational simplicity of Lambda. With LMI, you can access specialized compute configurations and drive cost efficiency through EC2 pricing options such as Savings Plans and Reserved Instances, without managing infrastructure. Previously, to determine whether a function was a good fit for LMI, you had to analyze its invocation patterns, estimate LMI costs, and select the right instance type and memory-to-vCPU ratio yourself. This manual process added overhead and delayed savings. With this launch, Lambda automatically analyzes the invocation patterns, duration, and resource utilization of your high-volume Event Functions and recommends those where LMI is estimated to reduce costs. Estimates are based on a simulation of each function's invocation patterns, using public&amp;nbsp;Lambda pricing and Amazon EC2 On-Demand pricing.&amp;nbsp;Each recommendation includes the function ARN,&amp;nbsp;the recommended EC2 instance type and memory-to-vCPU ratio, the estimated current&amp;nbsp;cost, the estimated LMI cost, and the estimated savings. You can use the recommended configuration to run a function on LMI without sizing it yourself and realize cost savings sooner.&lt;/p&gt; \n&lt;p&gt;These recommendations are available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Europe (Ireland), and Europe (Milan). Customers with eligible AWS Support plans&amp;nbsp;can access them in the Trusted Advisor console alongside other cost optimization checks. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/lambda-managed-instances.html\"&gt;AWS Lambda Developer Guide,&lt;/a&gt;&amp;nbsp;the AWS Trusted Advisor &lt;a href=\"https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html\"&gt;User Guide,&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/lambda/pricing/\"&gt;AWS Lambda pricing.&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-cost-optimization-recommendations/",
-      "publishedAt": "2026-11-20T19:00:00.000Z",
-      "updatedAt": "2026-11-20T19:00:00.000Z",
-      "categories": [],
-      "services": [
-        "Lambda"
-      ],
-      "tags": [
-        "lambda"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Config",
-        "Trusted Advisor",
-        "access"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "3935c2ef8d7903f7",
-      "title": "AWS Continuum for Penetration Testing now estimates task hours before you run a test",
-      "description": "AWS Continuum for Penetration Testing (formerly AWS Security Agent) now lets you estimate task hours before running a penetration test, so developers and security teams can see how many billable task hours a test is likely to need and choose a maximum task-hours limit with confidence. Continuum for Penetration Testing runs on-demand, AI-driven penetration tests against your web applications and APIs. Previously, the only way to know how long a test would take was to run it, making it difficult to plan budgets and set appropriate usage limits. With task-hour estimates, you open a penetration te",
-      "descriptionHtml": "&lt;p&gt;AWS Continuum for Penetration Testing (formerly AWS Security Agent) now lets you estimate task hours before running a penetration test, so developers and security teams can see how many billable task hours a test is likely to need and choose a maximum task-hours limit with confidence. Continuum for Penetration Testing runs on-demand, AI-driven penetration tests against your web applications and APIs. Previously, the only way to know how long a test would take was to run it, making it difficult to plan budgets and set appropriate usage limits.&lt;/p&gt;\n&lt;p&gt;With task-hour estimates, you open a penetration test, choose the Pentest cost estimate tab, and request an estimate. AWS Continuum runs a short preliminary analysis of your application's scope. It then draws on expertise from past penetration tests to estimate the task hours needed and shows the task hours that most similar applications finish within, and the higher range a few applications require. Requesting an estimate is free, and the estimate is a guide, not a quote or a limit. Actual task hours can be higher or lower, and only the maximum task-hours limit caps usage.&lt;/p&gt;\n&lt;p&gt;Task-hour estimates are available in all AWS Regions where AWS Continuum for Penetration Testing is available.&lt;/p&gt;\n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/securityagent/latest/userguide/perform-penetration-test.html#task-hour-estimate\" target=\"_blank\"&gt;documentation&lt;/a&gt;. To get started, visit the &lt;a href=\"https://aws.amazon.com/continuum/\"&gt;AWS Continuum product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/continuum-pentest-cost-estimates/",
-      "publishedAt": "2026-11-20T08:00:00.000Z",
-      "updatedAt": "2026-11-20T08:00:00.000Z",
-      "categories": [
-        "Security Identity And Compliance"
-      ],
-      "services": [],
-      "tags": [
-        "security identity and compliance"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "6608d406df3f3887",
-      "title": "CVE-2026-114938 - OpenJDK Base64 Decoder Intrinsic Out-of-Bounds Write Issue",
-      "description": "Bulletin ID: 2026-189-AWS Publication Date: 11/18/2026 17:00 PM PST Description: AWS is aware of CVE-2026-114938, a memory issue in the Base64 decoder intrinsic of OpenJDK 17.0.6 and later on x86-64 processors that support AVX-512 VBMI. A fix is available in the November 2026 OpenJDK updates. AWS is working to deploy the fix to affected AWS services Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-189-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/18/2026 17:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;AWS is aware of CVE-2026-114938, a memory issue in the Base64 decoder intrinsic of OpenJDK 17.0.6 and later on x86-64 processors that support AVX-512 VBMI. A fix is available in the November 2026 OpenJDK updates. AWS is working to deploy the fix to affected AWS services&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-189-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-189-aws/",
-      "publishedAt": "2026-11-19T03:02:28.000Z",
-      "updatedAt": "2026-11-19T03:02:28.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "26c0a03bfcd0d7fa",
-      "title": "AWS Transform custom now supports cross-account sharing of transformation definitions",
-      "description": "AWS Transform custom now enables you to share transformation definitions (TDs) and their associated lessons across AWS accounts, organizational units (OUs), or your entire organization in AWS Organizations through AWS Resource Access Manager (AWS RAM). AWS Transform custom is a capability of AWS Transform that performs transformations across your technology stack, including API and framework upgrades, migrations, and language translations. With this launch, you can share TDs as live resources rather than static copies, so consumers run the owner's latest published version by default while the ",
-      "descriptionHtml": "&lt;p&gt;AWS Transform custom now enables you to share transformation definitions (TDs) and their associated lessons across AWS accounts, organizational units (OUs), or your entire organization in AWS Organizations through AWS Resource Access Manager (AWS RAM). AWS Transform custom is a capability of AWS Transform that performs transformations across your technology stack, including API and framework upgrades, migrations, and language translations.&lt;/p&gt; \n&lt;p&gt;With this launch, you can share TDs as live resources rather than static copies, so consumers run the owner's latest published version by default while the owner maintains full control. As the TD owner, you select from four managed permissions ranging from execute-only (the default) to permissions that allow consumers to use your lessons, contribute lessons back to you, or download the TD. Lessons flow back to the owner only when the permission allows it and the consumer opts in.&lt;/p&gt; \n&lt;p&gt;This capability is particularly valuable for platform engineering teams and AWS Partners who need to deploy standardized transformations across multiple accounts. A central team can create a TD once and share it organization-wide.&lt;/p&gt; \n&lt;p&gt;This feature is available via the AWS Transform CLI and AWS RAM in US East (N. Virginia), Europe (Frankfurt), Europe (London), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Canada (Central) Regions. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/transform/latest/userguide/custom-sharing.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Transform User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-custom-cross-account-td/",
-      "publishedAt": "2026-11-18T19:30:00.000Z",
-      "updatedAt": "2026-11-18T19:30:00.000Z",
-      "categories": [
-        "Developer Tools",
-        "Applications",
-        "Migration"
-      ],
-      "services": [],
-      "tags": [
-        "developer tools",
-        "applications",
-        "migration"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Organizations",
-        "Resource Access Manager",
-        "access"
-      ],
-      "source": "whats-new"
     }
   ]
 }
