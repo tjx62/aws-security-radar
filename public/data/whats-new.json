@@ -1,7 +1,45 @@
 {
-  "lastUpdated": "2026-12-17T14:55:10.154Z",
+  "lastUpdated": "2026-12-18T14:45:01.452Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "fe844eff1c1fd1dd",
+      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+      "description": "Today, we’re announcing AWS IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management (IAM). CODA lets service providers manage time-bound access to AWS accounts outside their organization, without provisioning and tracking IAM roles by hand. CODA is an opt-in service today and is available at no additional charge […]",
+      "descriptionHtml": "Today, we’re announcing AWS IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management (IAM). CODA lets service providers manage time-bound access to AWS accounts outside their organization, without provisioning and tracking IAM roles by hand. CODA is an opt-in service today and is available at no additional charge […]",
+      "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+      "publishedAt": "2026-12-17T19:29:22.000Z",
+      "updatedAt": "2026-12-17T19:29:22.000Z",
+      "categories": [
+        "AWS Identity And Access Management (IAM)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "AWS IAM",
+        "Security Blog"
+      ],
+      "services": [
+        "IAM"
+      ],
+      "tags": [
+        "aws identity and access management (iam)",
+        "security",
+        "identity",
+        "& compliance",
+        "aws iam",
+        "security blog",
+        "iam"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "access",
+        "identity"
+      ],
+      "source": "security-blog"
+    },
     {
       "id": "733d7594aaf08c1d",
       "title": "AWS Security Hub now includes core capabilities at no additional charge",
@@ -176,7 +214,7 @@
         "management tools",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -4094,6 +4132,49 @@
       "source": "whats-new"
     },
     {
+      "id": "d3dfc4f70518caa2",
+      "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+      "description": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions. Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a laye",
+      "descriptionHtml": "&lt;p&gt;AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions.&lt;/p&gt; \n&lt;p&gt;Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a layer and all of its layer versions in one operation. Layers support tags, so you can use tag-based policies to control access to a layer and its layer versions.&lt;/p&gt; \n&lt;p&gt;Layers, layer tagging, and ABAC are available in all AWS Regions where AWS Lambda is available, at no additional charge.&lt;/p&gt; \n&lt;p&gt;You can manage and tag layers using the AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation. Your existing layer versions and publishing workflows keep working with no changes. To use tag-based policies, create the layer first. To get started, visit &lt;a href=\"https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html\"&gt;Creating and managing a layer&lt;/a&gt; in the AWS Lambda Developer Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Lambda",
+        "AWS Iam",
+        "AWS Cloudformation",
+        "Serverless",
+        "Compute"
+      ],
+      "services": [
+        "Lambda",
+        "IAM",
+        "CloudFormation"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "aws lambda",
+        "aws iam",
+        "aws cloudformation",
+        "serverless",
+        "compute",
+        "lambda",
+        "iam",
+        "cloudformation"
+      ],
+      "isNew": true,
+      "securityScore": 85,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "security",
+        "permission",
+        "access"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "b065c51ad66beba2",
       "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
       "description": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made it. For data governed by AWS Lake Formation, permissions defined in Lake Formation, including table- and column-level access, are enforced for that user rather than relying only on a shared execution role. Customers can extend their existing data governance to analytics and AI exper",
@@ -4150,7 +4231,7 @@
         "rds",
         "aurora"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 85,
       "securityLevel": "critical",
       "securityMatches": [
@@ -4965,6 +5046,45 @@
         "access",
         "S3",
         "Bucket"
+      ],
+      "source": "security-blog"
+    },
+    {
+      "id": "b38b821938d3dd60",
+      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+      "description": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet through DNS during a training run. That makes […]",
+      "descriptionHtml": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet through DNS during a training run. That makes […]",
+      "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+      "publishedAt": "2026-12-17T17:00:02.000Z",
+      "updatedAt": "2026-12-17T17:00:02.000Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Generative AI",
+        "Intermediate (200)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Thought Leadership",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "artificial intelligence",
+        "generative ai",
+        "intermediate (200)",
+        "security",
+        "identity",
+        "& compliance",
+        "thought leadership",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 80,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "security",
+        "Config",
+        "access"
       ],
       "source": "security-blog"
     },
@@ -6424,7 +6544,7 @@
         "security blog",
         "bedrock"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 70,
       "securityLevel": "high",
       "securityMatches": [
@@ -7818,6 +7938,84 @@
       "source": "whats-new"
     },
     {
+      "id": "cd628775681542c7",
+      "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+      "description": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow. Version 1.10.6 or later resolves all five issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-230-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 12:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow. Version 1.10.6 or later resolves all five issues in this bulletin. We recommend you upgrade to the latest version.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-230-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+      "publishedAt": "2026-12-17T22:42:32.000Z",
+      "updatedAt": "2026-12-17T22:42:32.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "authorization",
+        "access",
+        "credential"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "a51c1df826390953",
+      "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+      "description": "Bulletin ID: 2026-228-AWS Publication Date: 12/17/2026 11:30 AM PST Description: We identified CVE-2026-149929, an issue in the training and AI Registry workflows of the SageMaker Python SDK. The SDK derived a predictable default Amazon S3 bucket name and used that bucket without verifying that the caller's account owns it. A remote actor who creates that bucket before the customer first uses it in a region could receive customer training data and replace model artifacts used by downstream workflows. Impacted versions: >= 3.1.0 AND Refer to the article for the most up-to-date and complete info",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-228-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-149929, an issue in the training and AI Registry workflows of the SageMaker Python SDK. The SDK derived a predictable default Amazon S3 bucket name and used that bucket without verifying that the caller's account owns it. A remote actor who creates that bucket before the customer first uses it in a region could receive customer training data and replace model artifacts used by downstream workflows.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 3.1.0 AND &amp;lt; 3.22.1&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-228-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+      "publishedAt": "2026-12-17T19:55:24.000Z",
+      "updatedAt": "2026-12-17T19:55:24.000Z",
+      "categories": [],
+      "services": [
+        "S3",
+        "SageMaker"
+      ],
+      "tags": [
+        "s3",
+        "sagemaker"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "Artifact",
+        "S3",
+        "Bucket"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "b5f415a458bcd11f",
+      "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+      "description": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. This rule group is built from Amazon threat intelligence, including MadPot . AWS updates these IP addresses as threat activity changes and helps protect customers from AI powered attacks. Threat actors use AOFs to automate reconnaissance, find vulnerabilities in web applications and APIs, and run attacks faster and at ",
+      "descriptionHtml": "&lt;p&gt;Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. This rule group is built from Amazon threat intelligence, including &lt;a href=\"https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;MadPot&lt;/a&gt;. AWS updates these IP addresses as threat activity changes and helps protect customers from AI powered attacks.&lt;/p&gt; \n&lt;p&gt;Threat actors use AOFs to automate reconnaissance, find vulnerabilities in web applications and APIs, and run attacks faster and at larger scale. With this update, AWSManagedIPReputationList rule now blocks requests from infrastructure tied to these frameworks, with no customer action needed. Because these frameworks switch source addresses when blocked, we recommend using the rule group together with the Anonymous IP list managed rule group, rate-based rules, and AWS WAF Bot Control.&lt;/p&gt; \n&lt;p&gt;This update complements AWS Network Firewall active threat defense, which &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/\"&gt;added&lt;/a&gt; indicators for the same frameworks in December 2026, so you can block AOF infrastructure at both the network and application layers.&lt;/p&gt; \n&lt;p&gt;The Amazon IP reputation list is available at no additional charge beyond standard AWS WAF pricing. To get started, add the rule group to your protection pack (web ACL) in the AWS WAF console, or refer to the documentation. This feature is available in all AWS Regions where AWS WAF is available.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-17T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Waf"
+      ],
+      "services": [
+        "WAF"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "aws waf",
+        "waf"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "WAF",
+        "threat",
+        "attack"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "b4f55b745f5fc509",
       "title": "What to do when you suspect a security event in your AWS account",
       "description": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover, and which preventive guardrails […]",
@@ -7977,7 +8175,7 @@
         "networking and content delivery",
         "amazon elastic load balancing"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8060,8 +8258,8 @@
     {
       "id": "18a7b607352b8d0c",
       "title": "Accelerating the adoption of post-quantum cryptography",
-      "description": "Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated by the National […]",
-      "descriptionHtml": "Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated by the National […]",
+      "description": "December 17, 2026: Just published Accelerating PQC migration on AWS includes specific updates regarding AWS progress moving to PQC so far and what customers can do today, and shares timelines about migrating some use-cases in 2027. Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) […]",
+      "descriptionHtml": "December 17, 2026: Just published Accelerating PQC migration on AWS includes specific updates regarding AWS progress moving to PQC so far and what customers can do today, and shares timelines about migrating some use-cases in 2027. Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) […]",
       "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
       "publishedAt": "2026-12-03T03:45:45.000Z",
       "updatedAt": "2026-12-03T03:45:45.000Z",
@@ -9249,6 +9447,50 @@
       "source": "security-blog"
     },
     {
+      "id": "62a5da13b6740661",
+      "title": "PHP Foundation Security Releases – December 17, 2026",
+      "description": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch. Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-232-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 14:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-232-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
+      "publishedAt": "2026-12-17T22:42:51.000Z",
+      "updatedAt": "2026-12-17T22:42:51.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "security",
+        "patch"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "3cd13cd53a5d5da8",
+      "title": "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+      "description": "Bulletin ID: 2026-225-AWS Publication Date: 12/17/2026 08:20 AM PST Description: Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon. We recommend upgrading to the latest available engine version. Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-225-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 08:20 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon. We recommend upgrading to the latest available engine version.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-225-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
+      "publishedAt": "2026-12-17T22:41:44.000Z",
+      "updatedAt": "2026-12-17T22:41:44.000Z",
+      "categories": [],
+      "services": [
+        "RDS"
+      ],
+      "tags": [
+        "rds"
+      ],
+      "isNew": true,
+      "securityScore": 55,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "security",
+        "patch"
+      ],
+      "source": "security-bulletin"
+    },
+    {
       "id": "d41e1b9c3d513cdd",
       "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
       "description": "Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. An authenticated user with read access to multiple indices might be able to bypass Field-Level Security restrictions and read protected fields of an index, when another index in the same search request has a Document-Level Security rule with a terms_lookup that references the protected index. Refer to the article for the most up-to-date and complete information.",
@@ -9337,7 +9579,7 @@
         "amazon s3",
         "s3"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "critical",
       "securityMatches": [
@@ -9370,7 +9612,7 @@
         "security identity and compliance",
         "vpc"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "critical",
       "securityMatches": [
@@ -10514,6 +10756,73 @@
       "source": "security-blog"
     },
     {
+      "id": "4e7a0194f643cd3e",
+      "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+      "description": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis. Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the Amazon S3 User Guide .",
+      "descriptionHtml": "&lt;p&gt;Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis.&lt;/p&gt; \n&lt;p&gt;Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/sal-cw-enabling.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon S3 User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "updatedAt": "2026-12-17T17:00:00.000Z",
+      "categories": [
+        "Amazon S3",
+        "Storage"
+      ],
+      "services": [
+        "S3",
+        "CloudWatch"
+      ],
+      "tags": [
+        "amazon s3",
+        "storage",
+        "s3",
+        "cloudwatch"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "security",
+        "audit",
+        "logging",
+        "access",
+        "S3"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "7f5f45921aa631e9",
+      "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+      "description": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the W",
+      "descriptionHtml": "&lt;p&gt;Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the WorkSpaces Applications APIs or Console.&lt;/p&gt; \n&lt;p&gt;This feature helps organizations maintain tighter control over access to external cloud storage resources and reduces the risk of unauthorized access. Development teams that regularly access design files stored in Google Drive or documentation in OneDrive can ensure that each connection is explicitly authorized, resulting in reduced security exposure. Enterprises with strict compliance requirements or those handling sensitive data across multiple cloud platforms can now self-service this security control per stack.&lt;/p&gt; \n&lt;p&gt;Re-authentication is turned off by default. Existing stacks keep their current behavior until you turn the setting on.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where WorkSpaces Applications is available.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/onedrive-reauthentication.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Enabling Re-authentication for Storage Connectors&lt;/a&gt; in the WorkSpaces Applications documentation.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "updatedAt": "2026-12-17T16:00:00.000Z",
+      "categories": [
+        "Desktop And App Streaming",
+        "Amazon Workspaces",
+        "AWS Govcloud Us"
+      ],
+      "services": [
+        "WorkSpaces"
+      ],
+      "tags": [
+        "desktop and app streaming",
+        "amazon workspaces",
+        "aws govcloud us",
+        "workspaces"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "authentication",
+        "security",
+        "compliance",
+        "credential"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "13d6031c04798851",
       "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
       "description": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB snapshot that another AWS account shared with you. Previously, you could turn on storage encryption only when you created a DB instance, so changing it meant taking a snapshot, copying the snapshot with a new key, and restoring the copy. Now you pass KmsKeyId to RestoreDBInstanceFromDBSnapshot, RestoreDBInstanceToPointI",
@@ -11495,6 +11804,101 @@
         "permission",
         "access",
         "identity"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "9cc119e6e90dd1a4",
+      "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+      "description": "Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. When an application configures a credential for a URL path prefix, an actor who can influence the URLs an agent requests could cause that credential to be attached to requests for other paths on the same origin. We are aware of CVE-2026-150370, an issue in the URL allowlist check in Strands Shell before 0.7.2. When an application allows a private destination with a path-scoped allowlist entry, an actor who can in",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-229-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. When an application configures a credential for a URL path prefix, an actor who can influence the URLs an agent requests could cause that credential to be attached to requests for other paths on the same origin.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-150370, an issue in the URL allowlist check in Strands Shell before 0.7.2. When an application allows a private destination with a path-scoped allowlist entry, an actor who can influence the URLs an agent requests could reach other paths on that destination.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-229-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+      "publishedAt": "2026-12-17T22:42:23.000Z",
+      "updatedAt": "2026-12-17T22:42:23.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 45,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "Config",
+        "credential"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "b72f74868d5dbf8e",
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "description": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and query results run in one AWS Region. Consider a national rooftop-solar subsidy program in India. Program analysts want to ask questions about enrollment, subsidy disbursement, and installation data on […]",
+      "descriptionHtml": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and query results run in one AWS Region. Consider a national rooftop-solar subsidy program in India. Program analysts want to ask questions about enrollment, subsidy disbursement, and installation data on […]",
+      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-17T20:05:31.000Z",
+      "updatedAt": "2026-12-17T20:05:31.000Z",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Artificial Intelligence",
+        "Generative AI",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Technical How To",
+        "Security Blog"
+      ],
+      "services": [
+        "Bedrock"
+      ],
+      "tags": [
+        "advanced (300)",
+        "amazon bedrock",
+        "artificial intelligence",
+        "generative ai",
+        "security",
+        "identity",
+        "& compliance",
+        "technical how to",
+        "security blog",
+        "bedrock"
+      ],
+      "isNew": true,
+      "securityScore": 45,
+      "securityLevel": "medium",
+      "securityMatches": [],
+      "source": "security-blog"
+    },
+    {
+      "id": "adab8c07dc430c11",
+      "title": "Amazon CloudWatch now supports AWS Config configuration items",
+      "description": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured. AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In Clo",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html\" target=\"_blank\"&gt;Amazon CloudWatch&lt;/a&gt; now supports ingestion of &lt;a href=\"https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html\" target=\"_blank\"&gt;AWS Config&lt;/a&gt; configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and &lt;a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-omni.html\" target=\"_blank\"&gt;Amazon CloudWatch Omni&lt;/a&gt;. AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured.&lt;/p&gt;\n&lt;p&gt;AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In CloudWatch Omni, CIs sit alongside your logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started. Central security teams can use CloudWatch telemetry enablement rules to consistently collect CIs and centralization rules to aggregate data across their AWS Organization into a single account and region.&lt;/p&gt;\n&lt;p&gt;Delivery of AWS Config CIs to CloudWatch Logs is available in all AWS commercial Regions except Middle East (Bahrain). Delivery works with customer managed configuration recorders, and CIs are charged at standard CloudWatch Logs vended log rates.&lt;/p&gt;\n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/config/latest/developerguide/monitoring-vended-logs.html\" target=\"_blank\"&gt;Delivering configuration items to Amazon CloudWatch Logs&lt;/a&gt; in the AWS Config Developer Guide and &lt;a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/telemetry-config-rules.html\" target=\"_blank\"&gt;Telemetry enablement rules&lt;/a&gt; in the Amazon CloudWatch User Guide. For pricing, see the &lt;a href=\"https://aws.amazon.com/cloudwatch/pricing/\"&gt;Amazon CloudWatch pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "updatedAt": "2026-12-17T18:00:00.000Z",
+      "categories": [
+        "Amazon Cloudwatch Logs",
+        "AWS Config",
+        "Amazon Cloudwatch"
+      ],
+      "services": [
+        "CloudWatch",
+        "Config"
+      ],
+      "tags": [
+        "amazon cloudwatch logs",
+        "aws config",
+        "amazon cloudwatch",
+        "cloudwatch",
+        "config"
+      ],
+      "isNew": true,
+      "securityScore": 45,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "compliance",
+        "Config",
+        "Security Group"
       ],
       "source": "whats-new"
     },
@@ -15589,13 +15993,13 @@
       "source": "whats-new"
     },
     {
-      "id": "8541d485f64ef889",
-      "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
-      "description": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user. Impacted versions: V1 Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-224-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/16/2026 12:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; V1 &amp;lt; 1.46.3; V2 &amp;lt; 2.39.2&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-224-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
-      "publishedAt": "2026-12-16T23:39:14.000Z",
-      "updatedAt": "2026-12-16T23:39:14.000Z",
+      "id": "4e90b5edb6ef367d",
+      "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+      "description": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation it completed. An actor who controls an MQTT broker the client connects to might send a crafted acknowledgement packet that crashes the client application. Impacted versions: >= 0.8.0 AND Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-231-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 13:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation it completed. An actor who controls an MQTT broker the client connects to might send a crafted acknowledgement packet that crashes the client application.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 0.8.0 AND &amp;lt; 1.1.2&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-231-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+      "publishedAt": "2026-12-17T22:42:42.000Z",
+      "updatedAt": "2026-12-17T22:42:42.000Z",
       "categories": [],
       "services": [],
       "tags": [],
@@ -15606,41 +16010,13 @@
       "source": "security-bulletin"
     },
     {
-      "id": "0a58fab623ed167a",
-      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-      "description": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration. This feature is available in the follow",
-      "descriptionHtml": "&lt;p&gt;Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration.&lt;/p&gt; \n&lt;p&gt;This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Asia Pacific (Tokyo), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Europe (Frankfurt), and Europe (London). To learn more, refer to &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd-data-requests.html\"&gt;Data requests&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd-data-requests-oauth.html\"&gt;OAuth implementation&lt;/a&gt; in the Connect Customer documentation. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer &lt;a href=\"https://aws.amazon.com/products/connect/customer/\"&gt;website&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-      "publishedAt": "2026-12-16T17:13:00.000Z",
-      "updatedAt": "2026-12-16T17:13:00.000Z",
-      "categories": [
-        "Contact Center"
-      ],
-      "services": [
-        "Connect"
-      ],
-      "tags": [
-        "contact center",
-        "connect"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "authentication",
-        "Config",
-        "token"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "ad09d5022d01b10d",
-      "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
-      "description": "Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program. As a result, a crafted file placed in the directory from which the update command is run might execute with the privileges of the user running it, which may include Administrator privileges on system-wide installations. Impacted versions: >= 2.36.0 AND Refer to the article for the most up-to-date ",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-220-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/15/2026 12:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program. As a result, a crafted file placed in the directory from which the update command is run might execute with the privileges of the user running it, which may include Administrator privileges on system-wide installations.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 2.36.0 AND &amp;lt; 2.39.1&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-220-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
-      "publishedAt": "2026-12-15T21:25:43.000Z",
-      "updatedAt": "2026-12-15T21:25:43.000Z",
+      "id": "a9c8d6ad0eb09654",
+      "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+      "description": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might exhaust server connections and tasks, so the server stops accepting new connections. The issue affects availability only and does not disclose or modify data. Refer to the article for the most up-to-date and complete information.",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-227-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 09:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might exhaust server connections and tasks, so the server stops accepting new connections. The issue affects availability only and does not disclose or modify data.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-227-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
+      "publishedAt": "2026-12-17T22:42:06.000Z",
+      "updatedAt": "2026-12-17T22:42:06.000Z",
       "categories": [],
       "services": [],
       "tags": [],
@@ -15651,328 +16027,23 @@
       "source": "security-bulletin"
     },
     {
-      "id": "edb872bbab223934",
-      "title": "AWS Service Availability Updates",
-      "description": "We're announcing availability changes to the following AWS services and features. Services and features entering Sunset The following services and features are entering sunset, and we are announcing the date upon which we will end operations and support of these services and features. Customers using these services and features should click on the links below to understand the sunset timeline and begin planning migration to alternatives as recommended in the updated service web pages and documentation. · Snowflake as a destination on Amazon Data Firehose (new customer access no longer availabl",
-      "descriptionHtml": "&lt;p&gt;We're announcing availability changes to the following AWS services and features.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Services and features entering Sunset&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The following services and features are entering sunset, and we are announcing the date upon which we will end operations and support of these services and features. Customers using these services and features should click on the links below to understand the sunset timeline and begin planning migration to alternatives as recommended in the updated service web pages and documentation.&lt;/p&gt;\n&lt;p&gt;· &lt;a href=\"https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html\" target=\"_blank\"&gt;Snowflake as a destination on Amazon Data Firehose&lt;/a&gt; (new customer access no longer available January 14, 2027; all customer access will be closed December 15, 2027). Amazon Data Firehose remains available.&lt;br&gt;· &lt;a href=\"https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html\" target=\"_blank\"&gt;AWS Data Exchange&lt;/a&gt; (all customer access will be closed February 28, 2028)&lt;br&gt;· &lt;a href=\"https://docs.aws.amazon.com/chime-sdk/latest/ag/optimize-outbound-calling.html\" target=\"_blank\"&gt;Calling Name (CNAM) on Amazon Chime SDK Voice Connector&lt;/a&gt; (new customer access no longer available January 14, 2027; all customer access will be closed January 15, 2028)&lt;br&gt;· &lt;a href=\"https://docs.aws.amazon.com/mgn/latest/ug/mgn-agentless-replication-end-of-support.html\" target=\"_blank\"&gt;Agentless Replication on AWS Transform MGN&lt;/a&gt; (all customer access will be closed December 15, 2027). AWS Transform MGN remains available.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Services and features reaching End of Support&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The following services and features have reached end of support and are no longer available as of December 15, 2026.&lt;/p&gt;\n&lt;p&gt;· Amazon Chime SDK Voice Analytics&lt;/p&gt;\n&lt;p&gt;For customers affected by these changes, we've prepared comprehensive migration guides, and our support teams are ready to assist with your transition. Visit the AWS Product Lifecycle Page to learn more, and subscribe to the RSS feed for future updates.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "updatedAt": "2026-12-15T08:00:00.000Z",
-      "categories": [
-        "AWS Data Exchange",
-        "Amazon Chime Sdk",
-        "AWS Application Migration Service",
-        "Amazon Kinesis Firehose"
-      ],
+      "id": "83f2322122055507",
+      "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+      "description": "Bulletin ID: 2026-226-AWS Publication Date: 12/17/2026 08:30 AM PST Description: We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module. Before version 2.269.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands on the host running the CDK toolchain. We are aware of CVE-2026-151628, an issue in the PythonFunction construct of the AWS CDK @aws-cdk/aws-lambda-python-alpha module. Before version 2.267.0-alpha.0, an actor who can influence construct property values might be able to ru",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-226-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 08:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module. Before version 2.269.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands on the host running the CDK toolchain.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-151628, an issue in the PythonFunction construct of the AWS CDK @aws-cdk/aws-lambda-python-alpha module. Before version 2.267.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands in the bundling container and tamper with the Lambda deployment package.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-226-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+      "publishedAt": "2026-12-17T22:41:55.000Z",
+      "updatedAt": "2026-12-17T22:41:55.000Z",
+      "categories": [],
       "services": [
-        "Kinesis",
-        "Chime"
+        "Lambda",
+        "CDK"
       ],
       "tags": [
-        "aws data exchange",
-        "amazon chime sdk",
-        "aws application migration service",
-        "amazon kinesis firehose",
-        "kinesis",
-        "chime"
+        "lambda",
+        "cdk"
       ],
       "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "access",
-        "sunset"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "6bf9c9c03acc852c",
-      "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
-      "description": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing , and context sharing with firewalls , VPC Flow Logs adds four new fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster. Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connect",
-      "descriptionHtml": "&lt;p&gt;Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/10/aws-transit-gateway-cloud-wan-1-1-nat/\"&gt;1:1 NAT&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/07/aws-transit-gateway-policy-based-routing/\"&gt;policy-based routing&lt;/a&gt;, and &lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/transit-gateway-firewall-context-sharing/\"&gt;context sharing with firewalls&lt;/a&gt;, VPC Flow Logs adds four new fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster.&lt;/p&gt; \n&lt;p&gt;Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connection through Transit Gateway and your firewall meant stitching together NAT rules, policy tables, and firewall logs, which could take hours and put business continuity at risk. With 1:1 NAT, you can now see the NAT addresses for each flow, next to the original addresses, so you can trace translated traffic back to its source. With policy-based routing, you can see how many packets were dropped because no policy rule matched, so you can find traffic your policies don't cover. With context sharing, you can see the encoded source context, such as subnet and security groups, so your firewall vendor or AWS Support can verify what the firewall received. This makes it faster to troubleshoot overlapping networks, routing policies, and firewall decisions.&lt;/p&gt; \n&lt;p&gt;To get started, &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/tgw/tgw-flow-logs.html\"&gt;create a flow log for your transit gateway&lt;/a&gt; or attachment and add the new fields to the log format. Logs go to the same destinations as before: Amazon CloudWatch Logs, Amazon S3, or Amazon Data Firehose. The new fields are available at no additional charge in all AWS Commercial, AWS GovCloud (US), and China Regions. Standard VPC Flow Logs charges for delivery and storage still apply. For more information, visit &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html\"&gt;Amazon VPC Flow Logs&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "updatedAt": "2026-12-15T08:00:00.000Z",
-      "categories": [
-        "Networking And Content Delivery",
-        "AWS Transit Gateway",
-        "Amazon Vpc"
-      ],
-      "services": [
-        "VPC",
-        "Transit Gateway"
-      ],
-      "tags": [
-        "networking and content delivery",
-        "aws transit gateway",
-        "amazon vpc",
-        "vpc",
-        "transit gateway"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "VPC",
-        "policy",
-        "firewall"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "fd6dacbf89e5b470",
-      "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
-      "description": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint. Impacted versions: Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-214-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/11/2026 13:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; v1.93.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-214-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
-      "publishedAt": "2026-12-11T21:56:36.000Z",
-      "updatedAt": "2026-12-11T21:56:36.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "e46cc7134adeda60",
-      "title": "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519",
-      "description": "Bulletin ID: 2026-212-AWS Publication Date: 12/11/2026 09:00 AM PST Description: Microsoft .NET Framework is a software development platform included in Windows Server that provides runtime services for web applications, including Internet Information Services (IIS) and ASP.NET. Microsoft identified (i) CVE-2026-142748, a remote code execution issue in Microsoft .NET Framework affecting IIS/ASP.NET hosts on Windows Server, (ii) CVE-2026-145705 an information disclosure issue in Windows HTTP.sys affecting IIS hosts on Windows Server and Windows client versions, and (iii) CVE-2026-105519 a remot",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-212-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/11/2026 09:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Microsoft .NET Framework is a software development platform included in Windows Server that provides runtime services for web applications, including Internet Information Services (IIS) and ASP.NET. Microsoft identified (i) CVE-2026-142748, a remote code execution issue in Microsoft .NET Framework affecting IIS/ASP.NET hosts on Windows Server, (ii) CVE-2026-145705 an information disclosure issue in Windows HTTP.sys affecting IIS hosts on Windows Server and Windows client versions, and (iii) CVE-2026-105519 a remote code execution issue in Microsoft IIS affecting IIS/ASP.NET hosts on Windows Server.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-212-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/",
-      "publishedAt": "2026-12-11T17:53:38.000Z",
-      "updatedAt": "2026-12-11T17:53:38.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "37779d73574dc181",
-      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-      "description": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds. To get started, register your Amazon Redshift Serverless namespaces or provisioned",
-      "descriptionHtml": "&lt;p&gt;Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds.&lt;/p&gt; \n&lt;p&gt;To get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client.&lt;/p&gt; \n&lt;p&gt;Amazon Redshift federated permissions is available at no additional cost in supported &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/redshift/latest/dg/federated-permissions.html\"&gt;Amazon Redshift&lt;/a&gt; documentation.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-      "publishedAt": "2026-12-09T18:06:00.000Z",
-      "updatedAt": "2026-12-09T18:06:00.000Z",
-      "categories": [
-        "Analytics",
-        "Amazon Redshift"
-      ],
-      "services": [
-        "Redshift"
-      ],
-      "tags": [
-        "analytics",
-        "amazon redshift",
-        "redshift"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Config",
-        "permission",
-        "identity"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "566286b05adaf35d",
-      "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-      "description": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0). Custome",
-      "descriptionHtml": "&lt;p&gt;AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).&lt;/p&gt; \n&lt;p&gt;Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.&lt;/p&gt; \n&lt;p&gt;This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.&lt;/p&gt; \n&lt;p&gt;To learn more, see the &lt;a href=\"https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html\"&gt;Direct Connect maintenance documentation.&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "updatedAt": "2026-12-09T08:00:00.000Z",
-      "categories": [
-        "AWS Direct Connect"
-      ],
-      "services": [
-        "Direct Connect",
-        "Connect"
-      ],
-      "tags": [
-        "aws direct connect",
-        "direct connect",
-        "connect"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "withdrawn",
-        "withdraw"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "442b4bda3dbcae5a",
-      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-      "description": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security and compliance posture of AWS. GLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It runs 28 layers of the GLM-5 base model across two iterations, so it reasons more deeply at a 750B-parameter scale without adding parameters. Z.ai reports intelligence comparable to models with 2T ",
-      "descriptionHtml": "&lt;p&gt;Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security and compliance posture of AWS.&lt;/p&gt; \n&lt;p&gt;GLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It runs 28 layers of the GLM-5 base model across two iterations, so it reasons more deeply at a 750B-parameter scale without adding parameters. Z.ai reports intelligence comparable to models with 2T to 3T parameters. GLM 5.4 combines a 1-million-token context window with up to 128K output tokens, and its Low, High, and Highest reasoning settings let you balance latency and token consumption against task difficulty.&lt;/p&gt; \n&lt;p&gt;GLM 5.4 is available to eligible enterprise customers and is accessible through the US and Global cross-Region inference profiles. To get started, you can access the model in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles, and pricing, see the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-zai.html\"&gt;Amazon Bedrock documentation&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://aws.amazon.com/bedrock/\"&gt;Amazon Bedrock product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-      "publishedAt": "2026-12-04T21:43:00.000Z",
-      "updatedAt": "2026-12-04T21:43:00.000Z",
-      "categories": [
-        "Artificial Intelligence",
-        "Amazon Bedrock"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "amazon bedrock",
-        "bedrock"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "compliance"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "75851314efc1f0e6",
-      "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
-      "description": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server. Impacted versions: >= 0.0.9 AND Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-208-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/02/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 0.0.9 AND &amp;lt; 0.1.10&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-208-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/",
-      "publishedAt": "2026-12-02T21:36:14.000Z",
-      "updatedAt": "2026-12-02T21:36:14.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "08f99de31b6274fb",
-      "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
-      "description": "Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-206-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/01/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links.&lt;/p&gt; \n&lt;p&gt;All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If an installation has no network access or uses a pinned or fallback runtime, it might not update on its own. No workarounds are available.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-206-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
-      "publishedAt": "2026-12-01T21:12:05.000Z",
-      "updatedAt": "2026-12-01T21:12:05.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "5b9d2076e10515ab",
-      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-      "description": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within their budgets. Access to the weights gives customers the flexibility to customize the model and choose ",
-      "descriptionHtml": "&lt;p&gt;Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections.&lt;/p&gt; \n&lt;p&gt;Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within their budgets. Access to the weights gives customers the flexibility to customize the model and choose where and how they deploy it.&amp;nbsp;You can fine-tune Amazon Ergo with your data on SageMaker AI, using ready-to-use recipes or your own.&lt;/p&gt; \n&lt;p&gt;When customers run inference with Amazon Ergo on Amazon Bedrock, they benefit from the service’s built-in security and data privacy protections, including zero data retention and zero operator access, subject to automated abuse detection. Prompts and outputs are not used to train models, and AWS personnel cannot access customer data.&amp;nbsp;AWS offers intellectual property (IP) indemnity coverage for outputs of generally available Amazon models, including Ergo, on Amazon Bedrock.&lt;/p&gt; \n&lt;p&gt;Amazon Ergo is available through US and Global cross-Region inference. US cross-Region inference routes requests only among US East (N. Virginia), US West (Oregon), US West (N. California), and US East (Ohio), keeping data in the US. Global cross-Region inference can route requests to any Region where the model is enabled, including Regions in the EU and Asia Pacific. Amazon Ergo is not available in China. Learn more at the &lt;u&gt;&lt;a href=\"https://aws.amazon.com/ergo\"&gt;Amazon Ergo product page&lt;/a&gt;&lt;/u&gt;&amp;nbsp;and the &lt;a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\"&gt;user guide&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-01T16:00:00.000Z",
-      "categories": [
-        "Artificial Intelligence"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "bedrock"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "access",
-        "privacy"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "8ad749092f044061",
-      "title": "Introducing AWS Continuum web app (Gated Preview)",
-      "description": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum web app, you can ask security questions in natural language, review findings in the context of your environment, and explore recommended fixes. It combines find",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools.&lt;/p&gt; \n&lt;p&gt;With the Continuum web app, you can ask security questions in natural language, review findings in the context of your environment, and explore recommended fixes. It combines findings from Continuum for code vulnerabilities, penetration testing, software supply chain, agents, and threats, along with findings from AWS Security Hub. Each finding comes with the evidence behind it, so your team understands why a risk matters and can act on it within the guardrails you define.&lt;/p&gt; \n&lt;p&gt;You can access the Continuum web app through a dedicated URL and sign in with your single sign-on credentials. It is available in gated preview in the US East (N. Virginia), US West (Oregon), Europe (Frankfurt), and Europe (Ireland) AWS Regions. To learn more, visit the &lt;a href=\"https://aws.amazon.com/continuum/\"&gt;AWS Continuum product page&lt;/a&gt;. To request access, visit the &lt;a href=\"https://pages.awscloud.com/continuum-Preview.html\"&gt;AWS Continuum preview page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "updatedAt": "2026-12-01T08:00:00.000Z",
-      "categories": [
-        "AWS Security Hub",
-        "Security Identity And Compliance"
-      ],
-      "services": [],
-      "tags": [
-        "aws security hub",
-        "security identity and compliance"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "c84468bd82512759",
-      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
-      "description": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs by using S3 Intelligent-Tiering as compared to S3 Standard. You can set or update the default storage",
-      "descriptionHtml": "&lt;p&gt;Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs by using S3 Intelligent-Tiering as compared to S3 Standard.&lt;/p&gt; \n&lt;p&gt;You can set or update the default storage class for any bucket using the S3 console, AWS CLI, or AWS SDKs.&amp;nbsp;Any PUT request without a storage class header stores the object in S3 Intelligent-Tiering, while requests that explicitly set a storage class continue to work as before. This gives you centralized control over how data lands in your buckets without requiring changes to upload code, client applications, or third-party integrations.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions at no additional charge beyond standard S3 Intelligent-Tiering pricing. To learn more, visit the &lt;a href=\"https://aws.amazon.com/s3/storage-classes/intelligent-tiering/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon S3 Intelligent-Tiering overview page&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/intelligent-tiering.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
-      "publishedAt": "2026-11-29T17:00:00.000Z",
-      "updatedAt": "2026-11-29T17:00:00.000Z",
-      "categories": [
-        "Amazon S3",
-        "Storage"
-      ],
-      "services": [
-        "S3",
-        "S3 Intelligent-Tiering"
-      ],
-      "tags": [
-        "amazon s3",
-        "storage",
-        "s3",
-        "s3 intelligent-tiering"
-      ],
-      "isNew": false,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Config",
-        "access",
-        "S3",
-        "Bucket"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "25382748573c1389",
-      "title": "CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web",
-      "description": "Bulletin ID: 2026-202-AWS Publication Date: 11/25/2026 09:00 AM PST Description: Kiro Web is a cloud-hosted, AI-powered integrated development environment where subscribers use AI agents to work on software development tasks in the browser. We are aware of CVE-2026-136267, an issue in Kiro Web where tool-call markup inside content an agent session read, such as a repository file or a web page, could be repeated by certain models and run as a command in the subscriber's hosted development environment without a consent prompt. The issue affected agent sessions using DeepSeek v3.2, GLM-5, MiniMax",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-202-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/25/2026 09:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Kiro Web is a cloud-hosted, AI-powered integrated development environment where subscribers use AI agents to work on software development tasks in the browser.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-136267, an issue in Kiro Web where tool-call markup inside content an agent session read, such as a repository file or a web page, could be repeated by certain models and run as a command in the subscriber's hosted development environment without a consent prompt. The issue affected agent sessions using DeepSeek v3.2, GLM-5, MiniMax M2.1, MiniMax M2.5, or Qwen3-coder-next from 2026-05-18 through 2026-10-30.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; Kiro Web before 2026-10-30&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-202-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-202-aws/",
-      "publishedAt": "2026-11-25T17:08:36.000Z",
-      "updatedAt": "2026-11-25T17:08:36.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
       "securityScore": 30,
       "securityLevel": "high",
       "securityMatches": [],
