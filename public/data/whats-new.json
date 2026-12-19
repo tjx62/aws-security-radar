@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T14:45:01.452Z",
+  "lastUpdated": "2026-12-19T13:53:56.517Z",
   "itemCount": 500,
   "items": [
     {
@@ -5850,6 +5850,32 @@
       "source": "security-blog"
     },
     {
+      "id": "e320585bc5c5daab",
+      "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+      "description": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an actor who can add files to the artifact directory to obtain the deployment role's temporary AWS credentials via a symbolic link that points outside that directory. We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an authenticated remote user with read access to the L",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-234-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/18/2026 12:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an actor who can add files to the artifact directory to obtain the deployment role's temporary AWS credentials via a symbolic link that points outside that directory.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an authenticated remote user with read access to the Lambda function to obtain the GitHub token stored by the checkout step. This affects workflows whose artifact directory contains a Git checkout.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-234-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+      "publishedAt": "2026-12-18T22:21:48.000Z",
+      "updatedAt": "2026-12-18T22:21:48.000Z",
+      "categories": [],
+      "services": [
+        "Lambda"
+      ],
+      "tags": [
+        "lambda"
+      ],
+      "isNew": true,
+      "securityScore": 75,
+      "securityLevel": "high",
+      "securityMatches": [
+        "Artifact",
+        "role",
+        "access",
+        "credential"
+      ],
+      "source": "security-bulletin"
+    },
+    {
       "id": "cccdb3e6db320f58",
       "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
       "description": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API operation and manage tokens yourself, or AWS Amplify, which requires the Amplify framework. Version 10 ",
@@ -7938,6 +7964,61 @@
       "source": "whats-new"
     },
     {
+      "id": "5d3aa1f8681229cf",
+      "title": "Managing vulnerabilities across the software lifecycle on AWS",
+      "description": "On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), which directs federal civilian agencies to inventory their internet-facing systems, remove exposure they do not need, and use advanced AI and super intelligence (SI) models and tools to find, validate, and rank vulnerabilities. CISA’s June 2026 Binding Operational Directive (BOD) 26-04 […]",
+      "descriptionHtml": "On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), which directs federal civilian agencies to inventory their internet-facing systems, remove exposure they do not need, and use advanced AI and super intelligence (SI) models and tools to find, validate, and rank vulnerabilities. CISA’s June 2026 Binding Operational Directive (BOD) 26-04 […]",
+      "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
+      "publishedAt": "2026-12-19T00:55:40.000Z",
+      "updatedAt": "2026-12-19T00:55:40.000Z",
+      "categories": [
+        "Best Practices",
+        "Security"
+      ],
+      "services": [],
+      "tags": [
+        "best practices",
+        "security"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security"
+      ],
+      "source": "security-blog"
+    },
+    {
+      "id": "3516ded12c12c1fc",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "description": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only O",
+      "descriptionHtml": "&lt;p&gt;AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform.&lt;/p&gt; \n&lt;p&gt;Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only OUs, meaning OUs that have controls enabled but no baseline. To improve supply-chain security, AFT adds two opt-in options that are off by default. AFT can verify the Terraform CLI against a SHA256 or SHA512 checksum, and it can enforce Terraform dependency lock files to keep provider versions consistent across AFT's account request and customization builds.&lt;/p&gt; \n&lt;p&gt;AFT 1.25.0 is available in all AWS Regions where AFT is supported, including the AWS European Sovereign Cloud. To learn more about what's included in this release, visit the &lt;a href=\"https://github.com/aws-ia/terraform-aws-control_tower_account_factory/releases/tag/1.25.0\"&gt;AFT 1.25.0 release notes on GitHub&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "publishedAt": "2026-12-18T22:43:00.000Z",
+      "updatedAt": "2026-12-18T22:43:00.000Z",
+      "categories": [
+        "AWS Control Tower"
+      ],
+      "services": [
+        "Control Tower"
+      ],
+      "tags": [
+        "aws control tower",
+        "control tower"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "VPC",
+        "security",
+        "Config",
+        "Control Tower",
+        "Organizations"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "cd628775681542c7",
       "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
       "description": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow. Version 1.10.6 or later resolves all five issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information.",
@@ -8149,7 +8230,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -10754,6 +10835,78 @@
         "identity"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "7f986c26d82c548c",
+      "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+      "description": "Threat actors, including state-linked and financially motivated groups, need far less hands-on skill at the keyboard. They pass the intrusion to an orchestrator; a control layer that plans, routes and governs tasks across a team of AI agents and their tools. A planner agent decides what to try next, and worker agents run offensive tools […]",
+      "descriptionHtml": "Threat actors, including state-linked and financially motivated groups, need far less hands-on skill at the keyboard. They pass the intrusion to an orchestrator; a control layer that plans, routes and governs tasks across a team of AI agents and their tools. A planner agent decides what to try next, and worker agents run offensive tools […]",
+      "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+      "publishedAt": "2026-12-19T00:58:28.000Z",
+      "updatedAt": "2026-12-19T00:58:28.000Z",
+      "categories": [
+        "Best Practices",
+        "Security"
+      ],
+      "services": [],
+      "tags": [
+        "best practices",
+        "security"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "threat"
+      ],
+      "source": "security-blog"
+    },
+    {
+      "id": "97763c7c74badaf9",
+      "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+      "description": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary code in the process that loads the model. Version 0.37.0 disables compilation of bundled Java sources by default. We are aware of CVE-2026-155222, an issue in remote URL loading in Deep Java Library (DJL) before 0.37.0. An actor who controls an artifact URL might be able to send requests to non-publ",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-233-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/18/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary code in the process that loads the model. Version 0.37.0 disables compilation of bundled Java sources by default.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-155222, an issue in remote URL loading in Deep Java Library (DJL) before 0.37.0. An actor who controls an artifact URL might be able to send requests to non-public network destinations, including the cloud instance metadata service, directly or through an HTTP redirect. The actor might also be able to learn each destination's reachability, error text, and a digest of the response.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-233-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
+      "publishedAt": "2026-12-18T22:21:35.000Z",
+      "updatedAt": "2026-12-18T22:21:35.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "Artifact"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "fcd9e6f1a98c145d",
+      "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+      "description": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them. You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit resid",
+      "descriptionHtml": "&lt;p&gt;AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them.&lt;/p&gt; \n&lt;p&gt;You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled.&lt;/p&gt; \n&lt;p&gt;IP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no additional charge for label generation. To get started, see &lt;a href=\"https://docs.aws.amazon.com/waf/latest/developerguide/waf-ip-category-labels.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;IP category labels in AWS WAF&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [
+        "AWS Waf",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "WAF"
+      ],
+      "tags": [
+        "aws waf",
+        "security identity and compliance",
+        "waf"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "WAF"
+      ],
+      "source": "whats-new"
     },
     {
       "id": "4e7a0194f643cd3e",
@@ -13416,6 +13569,38 @@
       "source": "security-blog"
     },
     {
+      "id": "b4eec82a584d2ecf",
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "description": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving operational posture and simplifying network and security management. Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 addresses, such as load balancers, databases, NAT gateways, and Elastic IP addresses. Before this fea",
+      "descriptionHtml": "&lt;p&gt;Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving operational posture and simplifying network and security management.&lt;/p&gt;\n&lt;p&gt;Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 addresses, such as load balancers, databases, NAT gateways, and Elastic IP addresses. Before this feature, keeping internet-facing NLBs on approved addresses meant each application team had to allocate and map an Elastic IP address for every subnet. Now, you can add IP-based filters for NLB traffic in your networking and security constructs like access control lists, route tables, security groups, and firewalls, with confidence that NLB public IPv4 addresses come from specific IPAM pools, such as Bring Your Own IP (BYOIP) addresses or Amazon-provided contiguous IPv4 blocks. If a pool runs out of addresses, NLBs fall back to Amazon-provided addresses.&lt;/p&gt;\n&lt;p&gt;The feature is available within Amazon VPC IPAM in all commercial AWS Regions and the AWS GovCloud (US) Regions, in both the Free Tier and the Advanced Tier. To get started, see the &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/ipam/define-public-ipv4-allocation-strategy-with-ipam-policies.html\" target=\"_blank\"&gt;IPAM policies documentation page&lt;/a&gt;. To learn more about IPAM, see the &lt;a href=\"https://docs.aws.amazon.com/vpc/latest/ipam/what-it-is-ipam.html\" target=\"_blank\"&gt;IPAM documentation&lt;/a&gt;. For pricing details, see the IPAM tab on the &lt;a href=\"https://aws.amazon.com/vpc/pricing/\" target=\"_blank\"&gt;Amazon VPC Pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [
+        "Amazon Vpc",
+        "Networking And Content Delivery",
+        "Amazon Elastic Load Balancing"
+      ],
+      "services": [
+        "VPC"
+      ],
+      "tags": [
+        "amazon vpc",
+        "networking and content delivery",
+        "amazon elastic load balancing",
+        "vpc"
+      ],
+      "isNew": true,
+      "securityScore": 40,
+      "securityLevel": "high",
+      "securityMatches": [
+        "VPC",
+        "security",
+        "Config"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "3a549299f6dd1f3a",
       "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
       "description": "Bulletin ID: 2026-221-AWS Publication Date: 12/16/2026 11:00 AM PST Description: We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Kiro CLI keeps a list of command options that always require approval, even when the base command is trusted, but the entry for the tar command omitted options that run an external program. When a user has trusted tar, an actor who can place content that the agent processes might cause it to run arbitrary programs as the local user without an approval prompt. Impacted versions: Refer to the article for the m",
@@ -15869,184 +16054,6 @@
       "securityMatches": [
         "S3"
       ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "80bab1a261e301f1",
-      "title": "Amazon Timestream for InfluxDB now supports customer managed keys",
-      "description": "Amazon Timestream for InfluxDB now supports AWS Key Management Service (AWS KMS) customer managed keys for encrypting data at rest in InfluxDB 2 database instances, InfluxDB 2 Read Replicas, and InfluxDB 3 clusters. Customers select a symmetric AWS KMS key when creating a database resource. Timestream for InfluxDB uses the selected key to encrypt the underlying database storage for InfluxDB 2 and InfluxDB 3 resources. The key must be in the same AWS account and AWS Region as the database resource. Customers specify the key during resource creation. The key cannot be changed after the resource ",
-      "descriptionHtml": "&lt;p&gt;Amazon Timestream for InfluxDB now supports AWS Key Management Service (AWS KMS) customer managed keys for encrypting data at rest in InfluxDB 2 database instances, InfluxDB 2 Read Replicas, and InfluxDB 3 clusters. Customers select a symmetric AWS KMS key when creating a database resource.&lt;/p&gt; \n&lt;p&gt;Timestream for InfluxDB uses the selected key to encrypt the underlying database storage for InfluxDB 2 and InfluxDB 3 resources. The key must be in the same AWS account and AWS Region as the database resource. Customers specify the key during resource creation. The key cannot be changed after the resource is created.&lt;/p&gt; \n&lt;p&gt;Customer managed key support is available through the AWS Management Console, AWS Command Line Interface (AWS CLI), and Timestream for InfluxDB application programming interface (API). The feature is available in all AWS Regions where Timestream for InfluxDB is available. There is no additional Timestream for InfluxDB charge for using customer managed keys. Standard AWS KMS charges apply.&lt;br&gt; &lt;br&gt; Support for Customer managed keys is available in all AWS &lt;a href=\"https://docs.aws.amazon.com/general/latest/gr/timestream.html\"&gt;Regions&lt;/a&gt; where Amazon Timestream for InfluxDB is available. To get started, open the Amazon Timestream console. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/timestream/\"&gt;Amazon Timestream for InfluxDB documentation&lt;/a&gt; and &lt;a href=\"https://aws.amazon.com/timestream/pricing/\"&gt;pricing page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-timestream-influxdb-cmk/",
-      "publishedAt": "2026-08-20T20:00:00.000Z",
-      "updatedAt": "2026-08-20T20:00:00.000Z",
-      "categories": [
-        "Databases",
-        "Amazon Timestream"
-      ],
-      "services": [
-        "Timestream"
-      ],
-      "tags": [
-        "databases",
-        "amazon timestream",
-        "timestream"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "KMS",
-        "encrypt"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "18924155c64a408e",
-      "title": "Amazon CloudFront now supports Origin Access Control (OAC) for Amazon S3 Multi-Region Access Points",
-      "description": "Starting today, customers can protect their origins using Amazon S3 Multi-Region Access Points (MRAP) by using CloudFront Origin Access Control (OAC) to only allow access from designated CloudFront distributions. Customers use Amazon S3 MRAP with CloudFront to serve content from a single global endpoint that automatically routes to the closest available replicated bucket across regions during a cache miss, improving performance and resilience for globally distributed users. Previously, customers had to compute and forward their own Asymmetric Signature Version 4 (SigV4a) Authorization header u",
-      "descriptionHtml": "&lt;p&gt;Starting today, customers can protect their origins using Amazon S3 Multi-Region Access Points (MRAP) by using CloudFront Origin Access Control (OAC) to only allow access from designated CloudFront distributions.&lt;/p&gt; \n&lt;p&gt;Customers use Amazon S3 MRAP with CloudFront to serve content from a single global endpoint that automatically routes to the closest available replicated bucket across regions during a cache miss, improving performance and resilience for globally distributed users. Previously, customers had to compute and forward their own Asymmetric Signature Version 4 (SigV4a) Authorization header using a custom Lambda@Edge Function. Now, CloudFront natively signs requests to S3 MRAP origins. Customers get faster cache-miss fills from the nearest region and restricted, OAC-secured MRAP access without&amp;nbsp; custom Authorization header computation.&lt;/p&gt; \n&lt;p&gt;CloudFront OAC support for Amazon S3 MRAP origins is available worldwide, except in the CloudFront China region. To get started, use the CloudFront Console, SDK, CLI, or CloudFormation to enable OAC when configuring your Amazon S3 MRAP endpoint with CloudFront. For more information, refer to the &lt;a href=\"https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3-mrap.html\"&gt;CloudFront Developer Guide&lt;/a&gt;. There are no additional fees associated with this feature&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-cloudfront-oac-s3-mrap",
-      "publishedAt": "2026-08-20T18:30:00.000Z",
-      "updatedAt": "2026-08-20T18:30:00.000Z",
-      "categories": [
-        "Amazon Cloudfront",
-        "Networking And Content Delivery"
-      ],
-      "services": [
-        "S3",
-        "CloudFront"
-      ],
-      "tags": [
-        "amazon cloudfront",
-        "networking and content delivery",
-        "s3",
-        "cloudfront"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "authorization",
-        "access",
-        "S3",
-        "Bucket"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "a0c971a08fc80b19",
-      "title": "Amazon Corretto August 2026 Critical Security Patch Updates",
-      "description": "On Aug 18, 2026, Amazon announced critical security patch update (CSPU) for Amazon Corretto Long-Term Support (LTS) and Feature Release (FR) versions of OpenJDK. Corretto 26.0.2.11.1, 25.0.4.8.1, 21.0.12.9.1, 17.0.20.10.1, 11.0.32.10.1, and 8u504 are now available for download . Amazon Corretto is a no-cost, multi-platform, production-ready distribution of OpenJDK. Visit Corretto home page to download Corretto 26, Corretto 25, Corretto 21, Corretto 17, Corretto 11, or Corretto 8. You can also get the updates on your Linux system by configuring a Corretto Apt, Yum, or Apk repo . Feedback is wel",
-      "descriptionHtml": "&lt;p&gt;On Aug 18, 2026, Amazon announced critical security patch update (CSPU) for Amazon Corretto Long-Term Support (LTS) and Feature Release (FR) versions of OpenJDK. Corretto 26.0.2.11.1, 25.0.4.8.1, 21.0.12.9.1, 17.0.20.10.1, 11.0.32.10.1, and 8u504 are now available for &lt;a href=\"https://aws.amazon.com/corretto/\"&gt;download&lt;/a&gt;. Amazon Corretto is a no-cost, multi-platform, production-ready distribution of OpenJDK.&lt;/p&gt; \n&lt;p&gt;Visit Corretto &lt;a href=\"https://aws.amazon.com/corretto\"&gt;home page&lt;/a&gt; to download Corretto 26, Corretto 25, Corretto 21, Corretto 17, Corretto 11, or Corretto 8. You can also get the updates on your Linux system by configuring a &lt;a href=\"https://docs.aws.amazon.com/corretto/latest/corretto-26-ug/generic-linux-install.html\"&gt;Corretto Apt, Yum, or Apk repo&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;Feedback is &lt;a href=\"https://github.com/corretto\"&gt;welcomed&lt;/a&gt;!&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-corretto-august-2026-security-updates",
-      "publishedAt": "2026-08-18T21:48:00.000Z",
-      "updatedAt": "2026-08-18T21:48:00.000Z",
-      "categories": [
-        "Developer Tools",
-        "Amazon Corretto"
-      ],
-      "services": [],
-      "tags": [
-        "developer tools",
-        "amazon corretto"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "Config",
-        "patch"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "e939ba6fe8dbd2b1",
-      "title": "AgentCore payments is now generally available in Amazon Bedrock AgentCore",
-      "description": "Today, AWS announces the general availability of AgentCore payments, a capability within Amazon Bedrock AgentCore that enables AI agents to autonomously discover, access, and pay for paid APIs, MCPs, and content with just a few lines of code. AgentCore payments provides the security, guardrails, and observability enterprises need to deploy transacting agents in production at scale. AgentCore payments integrates with Coinbase and Stripe Privy wallets for microtransactions, provides payment orchestration across protocols, enforces configurable payment limits at the infrastructure layer, and deli",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of AgentCore payments, a capability within Amazon Bedrock AgentCore that enables AI agents to autonomously discover, access, and pay for paid APIs, MCPs, and content with just a few lines of code. AgentCore payments provides the security, guardrails, and observability enterprises need to deploy transacting agents in production at scale.&lt;/p&gt; \n&lt;p&gt;AgentCore payments integrates with Coinbase and Stripe Privy wallets for microtransactions, provides payment orchestration across protocols, enforces configurable payment limits at the infrastructure layer, and delivers end-to-end observability through AgentCore Observability. At general availability, AgentCore payments includes Quick Create for Coinbase credential provisioning directly within the AgentCore console, a curated Coinbase Bazar MCP server of pay-per-use x402 endpoints via AgentCore gateway, support for the Machine Payment Protocol (MPP), and the \"upto\" scheme in the x402 protocol for pay-per-inference and dynamic pricing use cases.&lt;/p&gt; \n&lt;p&gt;Developers can get started using coding assistant skills such as Claude Code, Kiro, and Codex, AgentCore CLI, or AWS Management Console - follow this &lt;a href=\"https://github.com/awslabs/agentcore-samples/tree/main/01-features/08-agents-that-transact\"&gt;link&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;AgentCore payments is available in the regions listed &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html\"&gt;here&lt;/a&gt;. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments.html\"&gt;AgentCore payments documentation&lt;/a&gt; or the &lt;a href=\"https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-payments-is-now-generally-available-enabling-agents-to-transact-safely-and-autonomously-at-scale/\"&gt;AWS News Blog&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn about pricing, visit &lt;a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\"&gt;AgentCore pricing&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
-      "publishedAt": "2026-08-18T19:15:00.000Z",
-      "updatedAt": "2026-08-18T19:15:00.000Z",
-      "categories": [
-        "Aiml",
-        "Artificial Intelligence",
-        "Amazon Bedrock"
-      ],
-      "services": [
-        "Bedrock"
-      ],
-      "tags": [
-        "aiml",
-        "artificial intelligence",
-        "amazon bedrock",
-        "bedrock"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "Config",
-        "access"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "4e90b5edb6ef367d",
-      "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
-      "description": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation it completed. An actor who controls an MQTT broker the client connects to might send a crafted acknowledgement packet that crashes the client application. Impacted versions: >= 0.8.0 AND Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-231-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 13:00 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation it completed. An actor who controls an MQTT broker the client connects to might send a crafted acknowledgement packet that crashes the client application.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;gt;= 0.8.0 AND &amp;lt; 1.1.2&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-231-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
-      "publishedAt": "2026-12-17T22:42:42.000Z",
-      "updatedAt": "2026-12-17T22:42:42.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "a9c8d6ad0eb09654",
-      "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
-      "description": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might exhaust server connections and tasks, so the server stops accepting new connections. The issue affects availability only and does not disclose or modify data. Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-227-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 09:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might exhaust server connections and tasks, so the server stops accepting new connections. The issue affects availability only and does not disclose or modify data.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-227-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
-      "publishedAt": "2026-12-17T22:42:06.000Z",
-      "updatedAt": "2026-12-17T22:42:06.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "83f2322122055507",
-      "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
-      "description": "Bulletin ID: 2026-226-AWS Publication Date: 12/17/2026 08:30 AM PST Description: We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module. Before version 2.269.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands on the host running the CDK toolchain. We are aware of CVE-2026-151628, an issue in the PythonFunction construct of the AWS CDK @aws-cdk/aws-lambda-python-alpha module. Before version 2.267.0-alpha.0, an actor who can influence construct property values might be able to ru",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-226-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/17/2026 08:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module. Before version 2.269.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands on the host running the CDK toolchain.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-151628, an issue in the PythonFunction construct of the AWS CDK @aws-cdk/aws-lambda-python-alpha module. Before version 2.267.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands in the bundling container and tamper with the Lambda deployment package.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-226-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
-      "publishedAt": "2026-12-17T22:41:55.000Z",
-      "updatedAt": "2026-12-17T22:41:55.000Z",
-      "categories": [],
-      "services": [
-        "Lambda",
-        "CDK"
-      ],
-      "tags": [
-        "lambda",
-        "cdk"
-      ],
-      "isNew": true,
-      "securityScore": 30,
-      "securityLevel": "high",
-      "securityMatches": [],
       "source": "security-bulletin"
     }
   ]
