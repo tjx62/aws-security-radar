@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:07:59.087Z",
+  "lastUpdated": "2026-12-21T17:39:16.665Z",
   "itemCount": 500,
   "items": [
     {
@@ -5050,6 +5050,46 @@
       "source": "security-blog"
     },
     {
+      "id": "ff76ed78d8c08d98",
+      "title": "Introducing the new rule management experience in the AWS WAF console",
+      "description": "Protection packs are only as effective as the rules inside them and the order those rules run in. In this post, protection pack and web ACL mean the same thing. As your protections grow to include managed rule groups, rate-based rules, IP set and geographic match rules, and custom rules with layered conditions, it becomes […]",
+      "descriptionHtml": "Protection packs are only as effective as the rules inside them and the order those rules run in. In this post, protection pack and web ACL mean the same thing. As your protections grow to include managed rule groups, rate-based rules, IP set and geographic match rules, and custom rules with layered conditions, it becomes […]",
+      "url": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+      "publishedAt": "2026-12-21T17:03:46.000Z",
+      "updatedAt": "2026-12-21T17:03:46.000Z",
+      "categories": [
+        "AWS Firewall Manager",
+        "AWS Management Console",
+        "AWS WAF",
+        "Launch",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [
+        "WAF"
+      ],
+      "tags": [
+        "aws firewall manager",
+        "aws management console",
+        "aws waf",
+        "launch",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog",
+        "waf"
+      ],
+      "isNew": true,
+      "securityScore": 80,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "WAF"
+      ],
+      "source": "security-blog"
+    },
+    {
       "id": "b38b821938d3dd60",
       "title": "How AWS and OpenAI created a more secure training environment for frontier models",
       "description": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet through DNS during a training run. That makes […]",
@@ -5924,7 +5964,7 @@
         "aws management console",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 75,
       "securityLevel": "critical",
       "securityMatches": [
@@ -11054,7 +11094,7 @@
         "ecs",
         "eks"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -16030,31 +16070,6 @@
         "migrate"
       ],
       "source": "whats-new"
-    },
-    {
-      "id": "c68cb62337af273c",
-      "title": "CVE-2026-4269 - Improper S3 ownership verification in Bedrock AgentCore Starter Toolkit",
-      "description": "Bulletin ID: 2026-008-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 2026/03/16 11:15 AM PDT Description: A missing S3 ownership verification in the Bedrock AgentCore Starter Toolkit before version v0.1.13 may allow a remote actor to inject code during the build process, leading to code execution in the AgentCore Runtime. Impacted versions: All versions of Bedrock AgentCore Starter Toolkit versions before v0.1.13. This issue only affects users of the Bedrock AgentCore Starter Toolkit before version v0.1.13 who build the Toolkit after September 24, 2025. Any users",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-008-AWS&lt;br&gt; &lt;b&gt;Scope:&lt;/b&gt; AWS&lt;br&gt; &lt;b&gt;Content Type:&lt;/b&gt; Important (requires attention)&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 2026/03/16 11:15 AM PDT&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;A missing S3 ownership verification in the Bedrock AgentCore Starter Toolkit before version v0.1.13 may allow a remote actor to inject code during the build process, leading to code execution in the AgentCore Runtime.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; All versions of Bedrock AgentCore Starter Toolkit versions before v0.1.13. This issue only affects users of the Bedrock AgentCore Starter Toolkit before version v0.1.13 who build the Toolkit after September 24, 2025. Any users on a version &amp;gt;=v0.1.13, and any users on previous versions who built the toolkit before September 24, 2025 are not affected.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-008-aws/",
-      "publishedAt": "2026-08-20T21:35:57.000Z",
-      "updatedAt": "2026-08-20T21:35:57.000Z",
-      "categories": [],
-      "services": [
-        "S3",
-        "Bedrock"
-      ],
-      "tags": [
-        "s3",
-        "bedrock"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "S3"
-      ],
-      "source": "security-bulletin"
     }
   ]
 }
