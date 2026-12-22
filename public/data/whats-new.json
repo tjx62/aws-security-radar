@@ -1,7 +1,36 @@
 {
-  "lastUpdated": "2026-12-21T17:39:16.665Z",
+  "lastUpdated": "2026-12-22T15:37:01.616Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "df918af15ebd09d5",
+      "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+      "description": "AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable a user only in the IAM Identity Center console. With this launch, you can also manage user status programmatically through the AWS SDKs and AWS CLI. Disabling a user prevents them from accessing the AWS access portal, so you can temporarily remove their access and restore it when needed. For example, you can automate o",
+      "descriptionHtml": "&lt;p&gt;AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable a user only in the IAM Identity Center console. With this launch, you can also manage user status programmatically through the AWS SDKs and AWS CLI.&lt;/p&gt;\n&lt;p&gt;Disabling a user prevents them from accessing the AWS access portal, so you can temporarily remove their access and restore it when needed. For example, you can automate offboarding workflows or suspend access during extended leave. To disable or enable a user, set the userStatus attribute to DISABLED or ENABLED in an UpdateUser request.&lt;/p&gt;\n&lt;p&gt;This capability is available in all AWS Regions where IAM Identity Center is available, at no additional cost. For further details on IAM Identity Center, check out the &lt;a href=\"https://aws.amazon.com/iam/identity-center/\"&gt;product detail page&lt;/a&gt;. To get started, see &lt;a href=\"https://docs.aws.amazon.com/singlesignon/latest/IdentityStoreAPIReference/API_UpdateUser.html\" target=\"_blank\"&gt;UpdateUser&lt;/a&gt; in the &lt;a href=\"https://docs.aws.amazon.com/singlesignon/latest/APIReference/Welcome.html\" target=\"_blank\"&gt;Identity Store API Reference&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/disableuser.html\" target=\"_blank\"&gt;Disable user access&lt;/a&gt; in the &lt;a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html\" target=\"_blank\"&gt;AWS IAM Identity Center User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "categories": [],
+      "services": [
+        "IAM",
+        "IAM Identity Center"
+      ],
+      "tags": [
+        "iam",
+        "iam identity center"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "IAM Identity Center",
+        "Config",
+        "access",
+        "identity"
+      ],
+      "source": "whats-new"
+    },
     {
       "id": "fe844eff1c1fd1dd",
       "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
@@ -5935,7 +5964,7 @@
         "security identity and compliance",
         "cognito"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 75,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8004,6 +8033,75 @@
       "source": "whats-new"
     },
     {
+      "id": "9c323b246d1d5954",
+      "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
+      "description": "Amazon Web Services (AWS) is pleased to announce the successful completion of the 2026 Cloud Computing Compliance Criteria Catalogue (C5) attestation cycle, with 186 services and two additional AWS Regions in scope. This alignment with C5 requirements demonstrates our ongoing commitment to meeting the heightened expectations for cloud service providers. AWS customers can run their […]",
+      "descriptionHtml": "Amazon Web Services (AWS) is pleased to announce the successful completion of the 2026 Cloud Computing Compliance Criteria Catalogue (C5) attestation cycle, with 186 services and two additional AWS Regions in scope. This alignment with C5 requirements demonstrates our ongoing commitment to meeting the heightened expectations for cloud service providers. AWS customers can run their […]",
+      "url": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
+      "publishedAt": "2026-12-21T18:41:58.000Z",
+      "updatedAt": "2026-12-21T18:41:58.000Z",
+      "categories": [
+        "Announcements",
+        "Foundational (100)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "C5",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "announcements",
+        "foundational (100)",
+        "security",
+        "identity",
+        "& compliance",
+        "c5",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "high",
+      "securityMatches": [
+        "compliance"
+      ],
+      "source": "security-blog"
+    },
+    {
+      "id": "659ebdbf1a69a493",
+      "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+      "description": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers. Many organizations require LDAPS for all Active Directory connections as part of their security standards. S3 File Gateway trusts only domain controllers whose certificates are signed by a certificate authority (CA) you provide, and you can enforce LDAPS for all future domain joins. The gateway also sends a health notification 30 days before a CA certificate expires, so you can",
+      "descriptionHtml": "&lt;p&gt;AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers.&lt;/p&gt; \n&lt;p&gt;Many organizations require LDAPS for all Active Directory connections as part of their security standards. S3 File Gateway trusts only domain controllers whose certificates are signed by a certificate authority (CA) you provide, and you can enforce LDAPS for all future domain joins. The gateway also sends a health notification 30 days before a CA certificate expires, so you can rotate certificates before connections are affected.&lt;/p&gt; \n&lt;p&gt;To get started, provide your CA certificate bundle using the &lt;a href=\"https://docs.aws.amazon.com/storagegateway/latest/APIReference/API_UpdateSMBLdapsSettings.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;UpdateSMBLdapsSettings API&lt;/a&gt;. LDAPS requires domain controllers that serve LDAPS certificates and gateway software version 2.1.16 or later. LDAPS is available in all AWS Regions where S3 File Gateway is available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/filegateway/latest/files3/smb-ldaps.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Using LDAPS&lt;/a&gt; in the Amazon S3 File Gateway User Guide, or visit the &lt;a href=\"https://aws.amazon.com/storagegateway/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Storage Gateway product page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+      "publishedAt": "2026-12-21T13:00:00.000Z",
+      "updatedAt": "2026-12-21T13:00:00.000Z",
+      "categories": [
+        "AWS Storage Gateway",
+        "Migration"
+      ],
+      "services": [
+        "S3",
+        "Storage Gateway"
+      ],
+      "tags": [
+        "aws storage gateway",
+        "migration",
+        "s3",
+        "storage gateway"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "encrypt",
+        "TLS",
+        "security",
+        "Organizations",
+        "S3"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "5d3aa1f8681229cf",
       "title": "Managing vulnerabilities across the software lifecycle on AWS",
       "description": "On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), which directs federal civilian agencies to inventory their internet-facing systems, remove exposure they do not need, and use advanced AI and super intelligence (SI) models and tools to find, validate, and rank vulnerabilities. CISA’s June 2026 Binding Operational Directive (BOD) 26-04 […]",
@@ -8221,7 +8319,7 @@
         "security blog",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -8248,7 +8346,7 @@
         "aws network firewall",
         "security identity and compliance"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "critical",
       "securityMatches": [
@@ -9646,7 +9744,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "medium",
       "securityMatches": [
@@ -9671,7 +9769,7 @@
       "tags": [
         "systems manager"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "medium",
       "securityMatches": [
@@ -10875,6 +10973,86 @@
         "identity"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "f509c0d7f516f4a7",
+      "title": "Amazon VPC now supports custom rule limits for individual security groups",
+      "description": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this launch, customers had to set up security group rule limit at the account level. The account level li",
+      "descriptionHtml": "&lt;p&gt;Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups.&lt;/p&gt; \n&lt;p&gt;A security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this launch, customers had to set up security group rule limit at the account level. The account level limit applied to every security group and counted against the quota for security group rules per network interface. Customers who needed a larger rule count for any of the security groups would set higher rule limit at account level. This meant fewer number of security groups per network interface. With this launch, you can size each security group for the rules it needs and attach up to 16 security groups to each network interface. You can set the limit when you create a security group or change it later using the AWS CLI or AWS SDKs.&lt;/p&gt; \n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+      "publishedAt": "2026-12-21T23:31:00.000Z",
+      "updatedAt": "2026-12-21T23:31:00.000Z",
+      "categories": [],
+      "services": [
+        "VPC"
+      ],
+      "tags": [
+        "vpc"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "VPC",
+        "security",
+        "Config",
+        "firewall",
+        "Security Group"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "233a9ed5e8cebc3a",
+      "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
+      "description": "Bulletin ID: 2026-237-AWS Publication Date: 12/21/2026 11:30 AM PST Description: AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy serverless applications on AWS. We identified CVE-2026-155803, an issue in the web application deployment tool in AWS Serverless MCP Server before 0.2.5. This issue might allow an actor who controls content the agent processes to create resources, including IAM roles, in the user's AWS account. The actor might also be able to change the CloudFront Function that serves the deployed website. This is",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-237-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/21/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy serverless applications on AWS.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-155803, an issue in the web application deployment tool in AWS Serverless MCP Server before 0.2.5. This issue might allow an actor who controls content the agent processes to create resources, including IAM roles, in the user's AWS account. The actor might also be able to change the CloudFront Function that serves the deployed website. This issue affects servers started with the --allow-write option, which the README's recommended configuration enables. &lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 0.2.5&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-237-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
+      "publishedAt": "2026-12-21T19:35:43.000Z",
+      "updatedAt": "2026-12-21T19:35:43.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "IAM"
+      ],
+      "source": "security-bulletin"
+    },
+    {
+      "id": "ea4a830dab637baa",
+      "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+      "description": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS network. Previously, for Windows Desktop OS workloads, organizations had to use public internet connections or complex VPN setups to access their WorkSpaces Applications. Now, with AWS PrivateLink support capabilities for Windows Desktop operating system through Bring Your Own License (BYOL) , you can deliver secure applicat",
+      "descriptionHtml": "&lt;p&gt;Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS network. Previously, for Windows Desktop OS workloads, organizations had to use public internet connections or complex VPN setups to access their WorkSpaces Applications. Now, with AWS PrivateLink support capabilities for Windows Desktop operating system through Bring Your Own License (BYOL)&amp;nbsp;, you can deliver secure application streaming while leveraging your existing Windows Desktop licenses.&lt;/p&gt; \n&lt;p&gt;This combination allows organizations to run applications that specifically require Microsoft Windows Desktop operating systems through WorkSpaces Applications, with private connectivity that eliminates exposure to the public internet. You can use interface VPC endpoints to keep streaming traffic between your Amazon VPC and WorkSpaces Applications on the Amazon network. This approach removes the need for internet gateways, NAT devices, public IP addresses, or complex VPC peering configurations while reducing licensing costs through BYOL.&lt;/p&gt; \n&lt;p&gt;Amazon WorkSpaces Applications with Private Link and Windows Desktop operating system (BYOL) is available in all the AWS Regions where Amazon WorkSpaces Applications is available.&lt;/p&gt; \n&lt;p&gt;To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/interface-vpc-endpoints.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon WorkSpaces Documentation page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "updatedAt": "2026-12-21T08:00:00.000Z",
+      "categories": [
+        "Desktop And App Streaming",
+        "AWS Govcloud Us",
+        "Amazon Workspaces"
+      ],
+      "services": [
+        "PrivateLink",
+        "WorkSpaces"
+      ],
+      "tags": [
+        "desktop and app streaming",
+        "aws govcloud us",
+        "amazon workspaces",
+        "privatelink",
+        "workspaces"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "PrivateLink",
+        "Organizations",
+        "access"
+      ],
+      "source": "whats-new"
     },
     {
       "id": "7f986c26d82c548c",
@@ -15913,163 +16091,6 @@
         "credential"
       ],
       "source": "security-bulletin"
-    },
-    {
-      "id": "dd440c926a788bd9",
-      "title": "CVE-2026-7461 - OS Command Injection in Amazon ECS Agent via FSx Windows File Server Volume Credentials",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-024-aws/",
-      "publishedAt": "2026-10-19T18:12:56.000Z",
-      "updatedAt": "2026-10-19T18:12:56.000Z",
-      "categories": [],
-      "services": [
-        "ECS",
-        "FSx"
-      ],
-      "tags": [
-        "ecs",
-        "fsx"
-      ],
-      "isNew": true,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "credential"
-      ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "7e6e1fa096ac3b6c",
-      "title": "AWS HealthOmics expands container registry support for private workflows",
-      "description": "You can now use container images from registries such as Seqera (Wave), NVIDIA NGC, and Google Artifact Registry with AWS HealthOmics expanded support for third-party container registries. You can use the containerized tools your workflows already rely on, without manually migrating images into Amazon ECR or editing your workflow definitions. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows. With expanded container registry support, you can now instruct HealthOm",
-      "descriptionHtml": "&lt;p&gt;You can now use container images from registries such as Seqera (Wave), NVIDIA NGC, and Google Artifact Registry with AWS HealthOmics expanded support for third-party container registries. You can use the containerized tools your workflows already rely on, without manually migrating images into Amazon ECR or editing your workflow definitions.&amp;nbsp;&lt;a href=\"https://aws.amazon.com/healthomics/\"&gt;AWS HealthOmics&lt;/a&gt; is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.&lt;/p&gt; \n&lt;p&gt;With expanded container registry support, you can now instruct HealthOmics to copy container images, on your behalf, from newly supported registries into your Amazon ECR when running your private workflows.&amp;nbsp;Previously, AWS HealthOmics could pull images only from registries supported through&amp;nbsp;&lt;a href=\"https://aws.amazon.com/about-aws/whats-new/2025/08/aws-healthomics-third-party-container-registries-private-workflows/\"&gt;Amazon ECR pull-through cache&lt;/a&gt; (PTC). Your private workflows can now access Amazon ECR pull-through cache registries and the newly supported third party container registries, so you do not need to pull, re-push, or rewrite image URIs yourself.&lt;/p&gt; \n&lt;p&gt;Expanded container registry support is now available in all AWS Regions where HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/omics/latest/dev/workflows-ecr.html\"&gt;third-party container image support documentation&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-healthomics-expanded-container-registry-support/",
-      "publishedAt": "2026-10-14T21:55:00.000Z",
-      "updatedAt": "2026-10-14T21:55:00.000Z",
-      "categories": [
-        "Artificial Intelligence"
-      ],
-      "services": [],
-      "tags": [
-        "artificial intelligence"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Artifact",
-        "HIPAA"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "b1062b9b28e32ad5",
-      "title": "Amazon Redshift now supports cross-Region queries for your data lake",
-      "description": "Amazon Redshift now supports querying Amazon S3 data lake tables located in a different AWS Region. With enhanced VPC routing, data lake query traffic between Amazon S3 and Amazon Redshift stays within your own VPC. Both capabilities are powered by the integrated data lake query engine that runs directly on the compute of RG provisioned and Serverless clusters. These features are aimed at enterprises with globally distributed data and at security-sensitive customers who need tight control over how their data travels. With cross-Region support, you can use Amazon Redshift to query S3 data in an",
-      "descriptionHtml": "&lt;p&gt;Amazon Redshift now supports querying Amazon S3 data lake tables located in a different AWS Region. With enhanced VPC routing, data lake query traffic between Amazon S3 and Amazon Redshift stays within your own VPC.&amp;nbsp;Both capabilities are powered by the integrated data lake query engine that runs directly on the compute of RG provisioned and Serverless clusters. These features are aimed at enterprises with globally distributed data and at security-sensitive customers who need tight control over how their data travels.&lt;/p&gt;\n&lt;p&gt;With cross-Region support, you can use Amazon Redshift to query S3 data in another Region directly, without first copying or replicating it. This makes it easier to run global analytics, consolidate reporting across Regions, and query data that must remain in a specific Region for residency requirements. Cross-Region queries incur standard data transfer charges. Because the query engine runs on your cluster's compute, data moving between Amazon S3 and Amazon Redshift flows entirely over your VPC when you use enhanced VPC routing, never over public networks. Regulated industries such as financial services, healthcare, and government benefit from this feature as it keeps data lake queries within the network boundaries their compliance requirements demand.&amp;nbsp;&amp;nbsp;Both capabilities work with the integrated data lake query engine, which is available in all regions where RG provisioned and Serverless clusters are available. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/redshift/latest/mgmt/spectrum-enhanced-vpc.html#spectrum-enhanced-vpc-integrated-engine\"&gt;&lt;u&gt;Querying your data lake&lt;/u&gt;&amp;nbsp;tables with enhanced VPC routing&lt;/a&gt;&amp;nbsp;in the &lt;a href=\"https://docs.aws.amazon.com/redshift/\" style=\"background-color: rgb(255,255,255);\"&gt;Amazon Redshift documentation&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/redshift-cross-Region-queries-for-data-lake",
-      "publishedAt": "2026-10-01T18:41:00.000Z",
-      "updatedAt": "2026-10-01T18:41:00.000Z",
-      "categories": [
-        "Analytics",
-        "Amazon Redshift"
-      ],
-      "services": [
-        "Redshift"
-      ],
-      "tags": [
-        "analytics",
-        "amazon redshift",
-        "redshift"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "VPC",
-        "security",
-        "S3"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "ef375097ba3a35f7",
-      "title": "CVE-2026-18481 - Stored XSS in Participant URL Field leads to Account Takeover via Session Token Theft",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-068-aws/",
-      "publishedAt": "2026-09-22T19:48:45.000Z",
-      "updatedAt": "2026-09-22T19:48:45.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "token"
-      ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "dce58ba149635faf",
-      "title": "AWS Batch now supports Amazon ECS Managed Instances",
-      "description": "AWS Batch now supports Amazon ECS Managed Instances (ECS MI) as a new compute option, enabling you to run GPU-accelerated and compute-intensive batch workloads on AWS-managed infrastructure. With AWS Batch on ECS MI you can now access GPU-accelerated instances while AWS handles AMI updates, security patching, and instance lifecycle automatically, eliminating the operational overhead of customer-managed Amazon EC2 infrastructure. To get started, create an AWS Batch on ECS MI compute environment using the AWS Batch CreateComputeEnvironment API or the AWS Batch Management Console. You can specify",
-      "descriptionHtml": "&lt;p&gt;AWS Batch now supports Amazon ECS Managed Instances (ECS MI) as a new compute option, enabling you to run GPU-accelerated and compute-intensive batch workloads on AWS-managed infrastructure. With AWS Batch on ECS MI you can now access GPU-accelerated instances while AWS handles AMI updates, security patching,&amp;nbsp;and instance lifecycle automatically, eliminating the operational overhead of customer-managed Amazon EC2 infrastructure.&lt;br&gt; &lt;br&gt; To get started, create an AWS Batch on ECS MI compute environment using the AWS Batch &lt;i&gt;CreateComputeEnvironment&lt;/i&gt; API or the AWS Batch Management Console. You can specify your allowed instance types and networking configuration in the &lt;i&gt;managedInstancesProvider&lt;/i&gt; block, associate the compute environment with a job queue, and submit jobs using On-Demand, Spot, or reserved capacity.&lt;br&gt; &lt;br&gt; AWS Batch on ECS Managed Instances is supported in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where AWS Batch is available. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/batch/latest/userguide/ecs_managed_instances.html\"&gt;AWS Batch User Guide&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-batch-on-ecs-managed-instances/",
-      "publishedAt": "2026-08-25T19:36:00.000Z",
-      "updatedAt": "2026-08-25T19:36:00.000Z",
-      "categories": [],
-      "services": [
-        "Batch",
-        "ECS"
-      ],
-      "tags": [
-        "batch",
-        "ecs"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "patch",
-        "access"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "1106550a1c1a3e70",
-      "title": "MSK Replicator now supports OAuth 2.0 (SASL/OAUTHBEARER) authentication for replication from external Apache Kafka clusters to Amazon MSK",
-      "description": "Amazon MSK Replicator now supports OAuth 2.0 (SASL/OAUTHBEARER) authentication for data replication from external Apache Kafka clusters - including on-premises, self-managed on AWS, or other cloud providers - to Amazon MSK Provisioned clusters . With this capability, external Apache Kafka clusters configured with OAuth/OIDC authentication can now use MSK Replicator to migrate workloads to Amazon MSK, support disaster recovery by using MSK-based clusters as a failover or backup target and enable data distribution across hybrid and multi-cloud environments. MSK Replicator is a feature of Amazon ",
-      "descriptionHtml": "&lt;p&gt;Amazon MSK Replicator now supports OAuth 2.0 (SASL/OAUTHBEARER) authentication for data replication from external Apache Kafka clusters - including on-premises, self-managed on AWS, or other cloud providers - to &lt;a href=\"https://docs.aws.amazon.com/msk/latest/developerguide/msk-provisioned.html\"&gt;Amazon MSK Provisioned clusters&lt;/a&gt;. With this capability, external Apache Kafka clusters configured with OAuth/OIDC authentication can now use MSK Replicator to migrate workloads to Amazon MSK, support disaster recovery by using MSK-based clusters as a failover or backup target and enable data distribution across hybrid and multi-cloud environments.&lt;/p&gt; \n&lt;p&gt;MSK Replicator is a feature of Amazon MSK that automates data replication between Kafka clusters, eliminating the need to manage custom replication infrastructure or configure open-source tools. Previously, MSK Replicator supported SASL/SCRAM and mTLS authentication for connecting to external Apache Kafka clusters. With this launch, you can now also use OAuth 2.0 authentication with MSK Replicator to replicate data from external Kafka clusters to Amazon MSK. Unlike self-managed replication tools, MSK Replicator lets you retain your original Kafka topic names during replication while automatically avoiding infinite replication loops. It also synchronizes consumer group offsets bidirectionally, enabling you to move producers and consumers across clusters independently, in any order, without coordination constraints or the risk of data loss.&lt;/p&gt; \n&lt;p&gt;This new capability is supported in all AWS Regions where MSK Replicator is available. Visit the MSK Replicator &lt;a href=\"https://docs.aws.amazon.com/msk/latest/developerguide/msk-replicator.html\"&gt;documentation&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/msk/features/msk-replicator/\"&gt;product page&lt;/a&gt;, &lt;a href=\"https://aws.amazon.com/msk/pricing/\"&gt;pricing page&lt;/a&gt;, and this &lt;a href=\"https://aws.amazon.com/blogs/big-data/migrate-third-party-and-self-managed-apache-kafka-clusters-to-amazon-msk-express-brokers-with-amazon-msk-replicator/\"&gt;AWS blog post&lt;/a&gt; to learn more.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-msk-replicator-OAuth-support",
-      "publishedAt": "2026-08-24T15:00:00.000Z",
-      "updatedAt": "2026-08-24T15:00:00.000Z",
-      "categories": [
-        "Amazon Msk",
-        "Analytics"
-      ],
-      "services": [
-        "MSK",
-        "Kafka"
-      ],
-      "tags": [
-        "amazon msk",
-        "analytics",
-        "msk",
-        "kafka"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "authentication",
-        "Config",
-        "migrate"
-      ],
-      "source": "whats-new"
     }
   ]
 }
