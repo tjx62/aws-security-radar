@@ -1,7 +1,46 @@
 {
-  "lastUpdated": "2026-12-22T15:37:01.616Z",
+  "lastUpdated": "2026-12-23T15:34:46.203Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "f857c06e2f4898c3",
+      "title": "AWS Organizations now protects primary email with multi-party approval",
+      "description": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can initiate the change of the primary email address from the root user or IAM role with the appropriate permissions, configure an approval team of AWS IAM Identity Center users, and require multiple approvals before the primary email address is updated. By enabling multi-party approval for primary email p",
+      "descriptionHtml": "&lt;p&gt;AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can initiate the change of the primary email address from the root user or IAM role with the appropriate permissions, configure an approval team of AWS IAM Identity Center users, and require multiple approvals before the primary email address is updated.&lt;/p&gt; \n&lt;p&gt;By enabling multi-party approval for primary email protection, the requester initiating the change will verify the email and the Multi-party approval will automatically start an approval session, notifying the approval team. If the approval team approves the request, the change takes effect automatically; if the team doesn't approve within 24 hours, the primary email address stays the same. This native AWS solution provides audit trails of all approval requests and actions, reducing reliance on external security tools while following AWS best practices of least privilege.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS commercial regions at no additional cost.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/mpa/latest/userguide/what-is.html\"&gt;AWS Multi-party approval documentation&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "updatedAt": "2026-12-22T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Organizations",
+        "AWS Iam Identity Center"
+      ],
+      "services": [
+        "IAM",
+        "Organizations"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "aws organizations",
+        "aws iam identity center",
+        "iam",
+        "organizations"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "IAM Identity Center",
+        "Config",
+        "Organizations",
+        "permission",
+        "role",
+        "identity",
+        "credential"
+      ],
+      "source": "whats-new"
+    },
     {
       "id": "df918af15ebd09d5",
       "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
@@ -99,7 +138,7 @@
         "macie",
         "security hub"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -131,7 +170,7 @@
         "iam",
         "iam identity center"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -155,7 +194,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -210,7 +249,7 @@
         "risk",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -4223,7 +4262,7 @@
         "artificial intelligence",
         "iam"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 85,
       "securityLevel": "critical",
       "securityMatches": [
@@ -5079,6 +5118,34 @@
       "source": "security-blog"
     },
     {
+      "id": "3da18ca81be2171b",
+      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+      "description": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules and AWS Shield Advanced protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediati",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).&lt;br&gt; &lt;br&gt; Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules and AWS Shield Advanced protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead of manual security management while maintaining comprehensive protection.&lt;br&gt; &lt;br&gt; To see which regions AWS Network Security Manager is available in, visit the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region Table&lt;/a&gt;. For pricing information, visit the &lt;a href=\"https://aws.amazon.com/network-security-manager/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Network Security Manager Pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "updatedAt": "2026-12-21T23:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "AWS Govcloud Us"
+      ],
+      "services": [],
+      "tags": [
+        "security identity and compliance",
+        "aws govcloud us"
+      ],
+      "isNew": true,
+      "securityScore": 80,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Shield",
+        "WAF",
+        "security",
+        "Config"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "ff76ed78d8c08d98",
       "title": "Introducing the new rule management experience in the AWS WAF console",
       "description": "Protection packs are only as effective as the rules inside them and the order those rules run in. In this post, protection pack and web ACL mean the same thing. As your protections grow to include managed rule groups, rate-based rules, IP set and geographic match rules, and custom rules with layered conditions, it becomes […]",
@@ -5917,6 +5984,36 @@
         "audit"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "0d9cc95f814a0ea1",
+      "title": "Amazon Cognito now supports shared managed login branding",
+      "description": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set of terms documents belonged to a single app client, which meant copying the same settings for every",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/cognito/\"&gt;Amazon Cognito&lt;/a&gt; now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set of terms documents belonged to a single app client, which meant copying the same settings for every app client and deleting a style to change an app client's branding.&lt;/p&gt; \n&lt;p&gt;Now you can create a style once, assign it to up to 100 app clients, and update it once for all of them. For example, a company with separate web, mobile, and partner app clients can keep one brand across all three. Terms of use and privacy policy documents work the same way, and you can switch an app client to a different style or set of terms documents without deleting the existing branding style.&lt;/p&gt; \n&lt;p&gt;Shared branding styles and terms documents are available in all &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Regions&lt;/a&gt; where Amazon Cognito managed login is available. You can assign them with the &lt;a href=\"https://console.aws.amazon.com/cognito/home\"&gt;Amazon Cognito console&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_AssociateManagedLoginBranding.html\"&gt;API&lt;/a&gt;, AWS CLI, AWS SDKs, and AWS CloudFormation. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/cognito/latest/developerguide/managed-login-branding.html\"&gt;Apply branding to managed login pages&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "updatedAt": "2026-12-22T19:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "Amazon Cognito"
+      ],
+      "services": [
+        "Cognito"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "amazon cognito",
+        "cognito"
+      ],
+      "isNew": true,
+      "securityScore": 75,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "Cognito",
+        "authentication",
+        "access"
+      ],
+      "source": "whats-new"
     },
     {
       "id": "e320585bc5c5daab",
@@ -7270,6 +7367,40 @@
       "source": "security-blog"
     },
     {
+      "id": "395c31f400a7228b",
+      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+      "description": "AWS Continuum for Penetration Testing helps you find security issues in your application at machine speed by testing it as an attacker would. It signs in with the roles you provide, maps the application, and tests hypotheses about how those roles could cross security boundaries. It is designed to report a finding only after validation […]",
+      "descriptionHtml": "AWS Continuum for Penetration Testing helps you find security issues in your application at machine speed by testing it as an attacker would. It signs in with the roles you provide, maps the application, and tests hypotheses about how those roles could cross security boundaries. It is designed to report a finding only after validation […]",
+      "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+      "publishedAt": "2026-12-22T21:01:44.000Z",
+      "updatedAt": "2026-12-22T21:01:44.000Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Generative AI",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "artificial intelligence",
+        "generative ai",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 65,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "attack"
+      ],
+      "source": "security-blog"
+    },
+    {
       "id": "8260d09fd018cab5",
       "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
       "description": "Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and which can wait. Continuum delivers security where code is written, inside Codex. Developers with AWS Co",
@@ -8276,7 +8407,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -11238,7 +11369,7 @@
       "tags": [
         "amplify"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "medium",
       "securityMatches": [
@@ -12177,6 +12308,37 @@
         "identity"
       ],
       "source": "whats-new"
+    },
+    {
+      "id": "8a73346865cb9160",
+      "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+      "description": "Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available. The reports cover 188 services over the 12-month period from October 1, 2025 – September 30, 2026, giving customers a full year of assurance. These reports demonstrate our continuous commitment […]",
+      "descriptionHtml": "Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available. The reports cover 188 services over the 12-month period from October 1, 2025 – September 30, 2026, giving customers a full year of assurance. These reports demonstrate our continuous commitment […]",
+      "url": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+      "publishedAt": "2026-12-22T18:52:55.000Z",
+      "updatedAt": "2026-12-22T18:52:55.000Z",
+      "categories": [
+        "Announcements",
+        "Foundational (100)",
+        "Security",
+        "Identity",
+        "& Compliance",
+        "Security Blog"
+      ],
+      "services": [],
+      "tags": [
+        "announcements",
+        "foundational (100)",
+        "security",
+        "identity",
+        "& compliance",
+        "security blog"
+      ],
+      "isNew": true,
+      "securityScore": 45,
+      "securityLevel": "medium",
+      "securityMatches": [],
+      "source": "security-blog"
     },
     {
       "id": "9cc119e6e90dd1a4",
@@ -13859,7 +14021,7 @@
         "direct connect",
         "connect"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -15496,7 +15658,7 @@
         "artificial intelligence",
         "s3"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 35,
       "securityLevel": "high",
       "securityMatches": [
@@ -15976,119 +16138,6 @@
       "securityLevel": "high",
       "securityMatches": [
         "Secret"
-      ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "099889d3735735a0",
-      "title": "CVE-2026-112408 - Missing bucket ownership verification in Amazon SageMaker Python SDK default_bucket()",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-142-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-142-aws/",
-      "publishedAt": "2026-10-21T21:41:25.000Z",
-      "updatedAt": "2026-10-21T21:41:25.000Z",
-      "categories": [],
-      "services": [
-        "SageMaker"
-      ],
-      "tags": [
-        "sagemaker"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Bucket"
-      ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "a38bfa46c758bfed",
-      "title": "CVE-2026-77810 - Issue with Athena Federated Query Neptune Connector",
-      "description": "Bulletin ID: 2026-087-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 08/21/2026 12:30 PM PDT Description: Amazon Athena is a serverless, interactive query service that lets you analyze data directly in Amazon S3 using standard SQL. Athena Query Federation is a feature that allows you to connect to data sources outside of Amazon S3 like DynamoDB, Azure Synapse, and custom connectors using standard SQL syntax. These connectors are open source and deployed to the Athena service on a regular basis. We identified CVE-2026-77810, in the Neptune connector where a user w",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-087-AWS&lt;br&gt; &lt;b&gt;Scope:&lt;/b&gt; AWS&lt;br&gt; &lt;b&gt;Content Type:&lt;/b&gt; Important (requires attention)&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 08/21/2026 12:30 PM PDT&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Amazon Athena is a serverless, interactive query service that lets you analyze data directly in Amazon S3 using standard SQL. Athena Query Federation is a feature that allows you to connect to data sources outside of Amazon S3 like DynamoDB, Azure Synapse, and custom connectors using standard SQL syntax. These connectors are open source and deployed to the Athena service on a regular basis.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-77810, in the Neptune connector where a user with access to Neptune through Athena Federated Query could gain access to properties in the Lambda supplying the compute for the connector.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt;=v2026.28.1 AND &amp;gt;=v2024.15.1&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-087-aws/",
-      "publishedAt": "2026-10-21T19:54:11.000Z",
-      "updatedAt": "2026-10-21T19:54:11.000Z",
-      "categories": [],
-      "services": [
-        "Neptune",
-        "Athena"
-      ],
-      "tags": [
-        "neptune",
-        "athena"
-      ],
-      "isNew": true,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "S3"
-      ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "09938b949d8099a8",
-      "title": "CVE-2026-75897 - Uncontrolled resource consumption in OpenSearch Dashboards capabilities route",
-      "description": "Bulletin ID: 2026-082-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 08/18/2026 10:00 AM PDT Description: OpenSearch Dashboards is the open-source visualization and management UI for OpenSearch, and ships as part of Amazon OpenSearch Service. We identified CVE-2026-75897, an improper input validation in the capabilities route handler in OpenSearch Dashboards. The handler does not bound the size of the request payload, which might allow remote attackers to cause a denial of service via a crafted HTTP request. Affected Products and Versions: OpenSearch \"Plugin Type",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-082-AWS&lt;br&gt; &lt;b&gt;Scope:&lt;/b&gt; AWS&lt;br&gt; &lt;b&gt;Content Type:&lt;/b&gt; Important (requires attention)&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 08/18/2026 10:00 AM PDT&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;OpenSearch Dashboards is the open-source visualization and management UI for OpenSearch, and ships as part of Amazon OpenSearch Service. We identified CVE-2026-75897, an improper input validation in the capabilities route handler in OpenSearch Dashboards. The handler does not bound the size of the request payload, which might allow remote attackers to cause a denial of service via a crafted HTTP request.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Affected Products and Versions:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;OpenSearch \"Plugin Type\" Plugin (open-source, self-managed):&lt;/b&gt;&lt;br&gt; - &lt;b&gt;Affected:&lt;/b&gt; All versions from 1.3.0 through 3.7.0 inclusive, including all 2.x releases up to and including 2.19.6. The issue is inherited from upstream Kibana and is also present in Kibana 7.7.1 through 7.10.2.&lt;br&gt; - &lt;b&gt;Fixed:&lt;/b&gt; 3.8.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Amazon OpenSearch Service (AWS Managed):&lt;/b&gt;&lt;br&gt; - &lt;b&gt;Affected:&lt;/b&gt; Engine versions OpenSearch 1.3, 2.11, 2.13, 2.15, 2.17, 2.19, 3.1, 3.3, and 3.5, and Elasticsearch-compatibility versions using Kibana 7.9 and 7.10.&lt;br&gt; - &lt;b&gt;Fixed:&lt;/b&gt; A patched service software release is available for all affected versions. Apply the latest available service software update to your domain.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-082-aws/",
-      "publishedAt": "2026-10-21T19:53:57.000Z",
-      "updatedAt": "2026-10-21T19:53:57.000Z",
-      "categories": [],
-      "services": [
-        "OpenSearch"
-      ],
-      "tags": [
-        "opensearch"
-      ],
-      "isNew": true,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "attack"
-      ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "7d27f1d2712815ef",
-      "title": "CVE-2026-75910 - Issue with Athena Federated Query Clickhouse Connector",
-      "description": "Bulletin ID: 2026-084-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 08/20/2026 13:00 PM PDT Description: Amazon Athena is a serverless, interactive query service that lets you analyze data directly in Amazon S3 using standard SQL. Athena Query Federation is a feature that allows you to connect to data sources outside of Amazon S3 like DynamoDB, Azure Synapse, and custom connectors using standard SQL syntax. These connectors are open source and deployed to the Athena service on a regular basis. We identified CVE-2026-75910. Incorrect privilege assignment in the C",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-084-AWS&lt;br&gt; &lt;b&gt;Scope:&lt;/b&gt; AWS&lt;br&gt; &lt;b&gt;Content Type:&lt;/b&gt; Important (requires attention)&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 08/20/2026 13:00 PM PDT&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Amazon Athena is a serverless, interactive query service that lets you analyze data directly in Amazon S3 using standard SQL. Athena Query Federation is a feature that allows you to connect to data sources outside of Amazon S3 like DynamoDB, Azure Synapse, and custom connectors using standard SQL syntax. These connectors are open source and deployed to the Athena service on a regular basis. We identified CVE-2026-75910. Incorrect privilege assignment in the ClickHouse connector deployment template before the v2026.17.1 release could allow an authenticated remote user to read arbitrary AWS Secrets Manager secrets in the deploying account by pointing the connector's connection string at an unrelated secret and at a database endpoint under the user's control, causing the connector to transmit the secret to that endpoint.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; V2026.17.1&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Please refer to the article below for the most up-to-date and complete information related to this AWS Security Bulletin.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-084-aws/",
-      "publishedAt": "2026-10-21T19:53:57.000Z",
-      "updatedAt": "2026-10-21T19:53:57.000Z",
-      "categories": [],
-      "services": [
-        "Athena"
-      ],
-      "tags": [
-        "athena"
-      ],
-      "isNew": true,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "S3"
-      ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "84c2885b48c2c778",
-      "title": "CVE-2026-15746 - Credential disclosure in Strands Agents Tools elasticsearch_memory tool",
-      "description": "",
-      "descriptionHtml": "",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-056-aws/",
-      "publishedAt": "2026-10-19T18:13:43.000Z",
-      "updatedAt": "2026-10-19T18:13:43.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": true,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "credential"
       ],
       "source": "security-bulletin"
     }
