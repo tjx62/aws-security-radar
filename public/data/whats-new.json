@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T15:34:46.203Z",
+  "lastUpdated": "2026-12-24T15:28:56.107Z",
   "itemCount": 500,
   "items": [
     {
@@ -4231,7 +4231,7 @@
         "iam",
         "cloudformation"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 85,
       "securityLevel": "critical",
       "securityMatches": [
@@ -5118,34 +5118,6 @@
       "source": "security-blog"
     },
     {
-      "id": "3da18ca81be2171b",
-      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
-      "description": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules and AWS Shield Advanced protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediati",
-      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).&lt;br&gt; &lt;br&gt; Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules and AWS Shield Advanced protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead of manual security management while maintaining comprehensive protection.&lt;br&gt; &lt;br&gt; To see which regions AWS Network Security Manager is available in, visit the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region Table&lt;/a&gt;. For pricing information, visit the &lt;a href=\"https://aws.amazon.com/network-security-manager/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Network Security Manager Pricing page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
-      "publishedAt": "2026-12-21T23:00:00.000Z",
-      "updatedAt": "2026-12-21T23:00:00.000Z",
-      "categories": [
-        "Security Identity And Compliance",
-        "AWS Govcloud Us"
-      ],
-      "services": [],
-      "tags": [
-        "security identity and compliance",
-        "aws govcloud us"
-      ],
-      "isNew": true,
-      "securityScore": 80,
-      "securityLevel": "critical",
-      "securityMatches": [
-        "Shield",
-        "WAF",
-        "security",
-        "Config"
-      ],
-      "source": "whats-new"
-    },
-    {
       "id": "ff76ed78d8c08d98",
       "title": "Introducing the new rule management experience in the AWS WAF console",
       "description": "Protection packs are only as effective as the rules inside them and the order those rules run in. In this post, protection pack and web ACL mean the same thing. As your protections grow to include managed rule groups, rate-based rules, IP set and geographic match rules, and custom rules with layered conditions, it becomes […]",
@@ -5235,7 +5207,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 80,
       "securityLevel": "critical",
       "securityMatches": [
@@ -5986,6 +5958,48 @@
       "source": "security-blog"
     },
     {
+      "id": "b6cf8bef552a2027",
+      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "description": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites. FIPS is a U.S. and Canadian government standard that specifies the security requirements for cryptographic modules that protect sensitive information. W",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/ecs/\"&gt;Amazon Elastic Container Service (Amazon ECS)&lt;/a&gt; Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites.&lt;br&gt; &lt;br&gt; FIPS is a U.S. and Canadian government standard that specifies the security requirements for cryptographic modules that protect sensitive information. When your tasks use Service Connect TLS and run on FIPS-enabled compute, Amazon ECS automatically configures Service Connect to accept only FIPS-approved AES-GCM cipher suites. On Fargate, you turn on FIPS mode with the fargateFIPSMode account setting. On Managed Instances, you turn it on with the fipsEnabled setting when you create your capacity provider. On EC2, you turn on FIPS mode in the operating system of your container instances that use the latest Amazon ECS-optimized AMI. Tasks pick up FIPS mode when they start, so redeploy existing services after you turn it on. There are no new APIs, and you don't need to change your application code. If you don't use Service Connect TLS yet, turn it on for your services to encrypt the traffic between them.&lt;br&gt; &lt;br&gt; Service Connect FIPS mode is available on EC2 in all AWS Regions where Service Connect is available, and on Fargate and Managed Instances in the AWS GovCloud (US) Regions. There is no additional charge for Service Connect FIPS mode. Standard pricing applies for AWS Private Certificate Authority, which Service Connect TLS uses. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/AmazonECS/latest/developerguide/service-connect-tls.html\"&gt;Service Connect TLS&lt;/a&gt; in the Amazon ECS Developer Guide and &lt;a href=\"https://aws.amazon.com/compliance/fips/\"&gt;FIPS on AWS&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+      "publishedAt": "2026-12-23T22:23:00.000Z",
+      "updatedAt": "2026-12-23T22:23:00.000Z",
+      "categories": [
+        "Containers",
+        "General:Products",
+        "Amazon Ecs",
+        "AWS Fargate",
+        "AWS Govcloud Us"
+      ],
+      "services": [
+        "ECS",
+        "Fargate",
+        "Connect"
+      ],
+      "tags": [
+        "containers",
+        "general:products",
+        "amazon ecs",
+        "aws fargate",
+        "aws govcloud us",
+        "ecs",
+        "fargate",
+        "connect"
+      ],
+      "isNew": true,
+      "securityScore": 75,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "encrypt",
+        "authorization",
+        "security",
+        "FedRAMP",
+        "FIPS"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "0d9cc95f814a0ea1",
       "title": "Amazon Cognito now supports shared managed login branding",
       "description": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set of terms documents belonged to a single app client, which meant copying the same settings for every",
@@ -6695,7 +6709,7 @@
         "technical how to",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 70,
       "securityLevel": "high",
       "securityMatches": [
@@ -8164,6 +8178,33 @@
       "source": "whats-new"
     },
     {
+      "id": "3da18ca81be2171b",
+      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+      "description": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead ",
+      "descriptionHtml": "&lt;p&gt;Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).&lt;br&gt; &lt;br&gt; Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead of manual security management while maintaining comprehensive protection.&lt;br&gt; &lt;br&gt; To see which regions AWS Network Security Manager is available in, visit the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region Table&lt;/a&gt;. For pricing information, visit the &lt;a href=\"https://aws.amazon.com/network-security-manager/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Network Security Manager Pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "updatedAt": "2026-12-21T23:00:00.000Z",
+      "categories": [
+        "AWS Govcloud Us",
+        "Security Identity And Compliance"
+      ],
+      "services": [],
+      "tags": [
+        "aws govcloud us",
+        "security identity and compliance"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "WAF",
+        "security",
+        "Config"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "9c323b246d1d5954",
       "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
       "description": "Amazon Web Services (AWS) is pleased to announce the successful completion of the 2026 Cloud Computing Compliance Criteria Catalogue (C5) attestation cycle, with 186 services and two additional AWS Regions in scope. This alignment with C5 requirements demonstrates our ongoing commitment to meeting the heightened expectations for cloud service providers. AWS customers can run their […]",
@@ -8355,7 +8396,7 @@
         "aws waf",
         "waf"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8388,7 +8429,7 @@
         "& compliance",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -9855,7 +9896,7 @@
       "tags": [
         "opensearch"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 55,
       "securityLevel": "medium",
       "securityMatches": [
@@ -11106,6 +11147,38 @@
       "source": "security-blog"
     },
     {
+      "id": "1f40147773cc8ea9",
+      "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+      "description": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and decrypted later, once sufficiently capable quantum computers become available. SES now negotiates hybrid post-quantum key exchange on its SES API endpoints, its SMTP interface for sending email, its email receiving endpoints, its feedback endpoints and Mail Manager ingress endpoints. Clients that support ML-KEM and have it en",
+      "descriptionHtml": "&lt;p&gt;Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and decrypted later, once sufficiently capable quantum computers become available.&lt;/p&gt; \n&lt;p&gt;SES now negotiates hybrid post-quantum key exchange on its SES API endpoints, its SMTP interface for sending email, its email receiving endpoints, its feedback endpoints and Mail Manager ingress endpoints. Clients that support ML-KEM and have it enabled use it automatically, with no code or Amazon SES configuration changes required. Clients that don't offer ML-KEM keep connecting with classical key exchange.&lt;/p&gt; \n&lt;p&gt;To use post-quantum key exchange, use an AWS SDK or SMTP client whose TLS library offers ML-KEM over TLS 1.3. Recent AWS SDKs and OpenSSL 3.5 and later do this by default.&lt;/p&gt; \n&lt;p&gt;Post-quantum key exchange is available in all AWS commercial Regions and AWS GovCloud (US) Regions where SES is offered, including FIPS endpoints. To learn more, see the &lt;a href=\"https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/\"&gt;AWS Post-Quantum Cryptography readiness page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "updatedAt": "2026-12-22T08:00:00.000Z",
+      "categories": [
+        "Security Identity And Compliance",
+        "Amazon Ses",
+        "AWS Govcloud Us"
+      ],
+      "services": [
+        "SES"
+      ],
+      "tags": [
+        "security identity and compliance",
+        "amazon ses",
+        "aws govcloud us",
+        "ses"
+      ],
+      "isNew": true,
+      "securityScore": 50,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "encrypt",
+        "TLS",
+        "attack"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "f509c0d7f516f4a7",
       "title": "Amazon VPC now supports custom rule limits for individual security groups",
       "description": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this launch, customers had to set up security group rule limit at the account level. The account level li",
@@ -11344,7 +11417,7 @@
         "databases",
         "rds"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -12432,6 +12505,30 @@
         "compliance",
         "Config",
         "Security Group"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "df877a974bb7be60",
+      "title": "AWS Continuum for penetration testing now includes post-quantum TLS checks",
+      "description": "AWS Continuum for penetration testing now checks whether the HTTPS endpoints in your web application accept post-quantum key exchange over TLS 1.3. Post-quantum algorithms used for key exchange help protect data in transit from decryption attempts using quantum computers. The check runs as part of your on-demand penetration tests, so security teams can see which endpoints still need updates. If an endpoint Continuum scans doesn’t accept post-quantum key exchange, the Continuum for penetration test run adds one informational finding that lists those endpoints. The finding names the security pol",
+      "descriptionHtml": "&lt;p&gt;AWS Continuum for penetration testing now checks whether the HTTPS endpoints in your web application accept post-quantum key exchange over TLS 1.3. Post-quantum algorithms used for key exchange help protect data in transit from decryption attempts using quantum computers. The check runs as part of your on-demand penetration tests, so security teams can see which endpoints still need updates.&lt;/p&gt; \n&lt;p&gt;If an&amp;nbsp;endpoint Continuum scans doesn’t&amp;nbsp;accept post-quantum key exchange, the Continuum for penetration test run adds one informational finding that lists those endpoints. The finding names the security policy to switch to for an Application Load Balancer or Network Load Balancer listener, or a Regional custom domain in Amazon API Gateway. The check covers key exchange only, not certificates, and you can see the finding by turning on \"Show lower-confidence\" and \"Informational findings\".&lt;/p&gt; \n&lt;p&gt;In AWS Continuum for penetration testing, you can use this check in the following AWS Regions: US East (N. Virginia) and US West (Oregon). Penetration tests in AWS Security Agent include the same check in all 15 AWS Regions where AWS Security Agent is available.&lt;/p&gt; \n&lt;p&gt;To get started, see &lt;a href=\"https://aws.amazon.com/continuum/\"&gt;AWS Continuum&lt;/a&gt; and &lt;a href=\"https://docs.aws.amazon.com/continuum/latest/userguide/pt-viewing-findings.html#pt-viewing-findings-pqc\"&gt;Viewing penetration test findings in the AWS Continuum User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
+      "publishedAt": "2026-12-16T22:37:00.000Z",
+      "updatedAt": "2026-12-16T22:37:00.000Z",
+      "categories": [
+        "Security Identity And Compliance"
+      ],
+      "services": [],
+      "tags": [
+        "security identity and compliance"
+      ],
+      "isNew": false,
+      "securityScore": 45,
+      "securityLevel": "high",
+      "securityMatches": [
+        "TLS",
+        "security"
       ],
       "source": "whats-new"
     },
@@ -13991,7 +14088,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 40,
       "securityLevel": "high",
       "securityMatches": [
@@ -16071,75 +16168,6 @@
         "patch"
       ],
       "source": "whats-new"
-    },
-    {
-      "id": "2abf94d855fbef04",
-      "title": "Amazon MWAA now supports DuckDB operators",
-      "description": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) now supports DuckDB operators. DuckDB is an embedded analytical database that lets customers perform data quality checks, summaries, and transformations on data from sources DuckDB supports, including Amazon S3. Native support is available for DuckDB on Amazon MWAA Provisioned environments running Apache Airflow 3.3.1. DuckDB comes preinstalled and preconfigured for AWS connections in the latest MWAA Airflow 3.3.1 update. After updating their MWAA environment to Airflow 3.3.1 and adding execution role access to their data stores, custom",
-      "descriptionHtml": "&lt;p&gt;Amazon Managed Workflows for Apache Airflow (Amazon MWAA) now supports DuckDB operators. DuckDB is an embedded analytical database that lets customers perform data quality checks, summaries, and transformations on data from sources DuckDB supports, including Amazon S3.&lt;/p&gt; \n&lt;p&gt;Native support is available for DuckDB on Amazon MWAA Provisioned environments running Apache Airflow 3.3.1. DuckDB comes preinstalled and preconfigured for AWS connections in the latest MWAA Airflow 3.3.1 update. After updating their MWAA environment to Airflow 3.3.1 and adding execution role access to their data stores, customers can start writing tasks with DuckDBExecuteQueryOperator with no additional setup.&lt;/p&gt; \n&lt;p&gt;This feature is available in all AWS Regions where Amazon MWAA is available. For more information, see the &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/userguide/get-started.html#regions\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Region table&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/mwaa/latest/userguide/samples-duckdb.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Using DuckDB with Amazon MWAA&lt;/a&gt; in the Amazon MWAA User Guide.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-mwaa-supports-duckdb-operators/",
-      "publishedAt": "2026-11-09T18:00:00.000Z",
-      "updatedAt": "2026-11-09T18:00:00.000Z",
-      "categories": [
-        "Analytics",
-        "Amazon Mwaa"
-      ],
-      "services": [
-        "MWAA"
-      ],
-      "tags": [
-        "analytics",
-        "amazon mwaa",
-        "mwaa"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Config",
-        "role",
-        "access",
-        "S3"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "9b96ccb94085f8b4",
-      "title": "CVE-2026-115413 - AWS API MCP Server OAuth token audience validation bypass",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-152-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-152-aws/",
-      "publishedAt": "2026-11-03T18:58:52.000Z",
-      "updatedAt": "2026-11-03T18:58:52.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "token"
-      ],
-      "source": "security-bulletin"
-    },
-    {
-      "id": "567534bb7ce121bd",
-      "title": "CVE-2026-115415 - Secret masking bypass in the environment tool in Strands Agents Tools",
-      "description": "Read this article",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-154-aws/\"&gt;Read this article&lt;/a&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-154-aws/",
-      "publishedAt": "2026-10-28T19:39:08.000Z",
-      "updatedAt": "2026-10-28T19:39:08.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "Secret"
-      ],
-      "source": "security-bulletin"
     }
   ]
 }
