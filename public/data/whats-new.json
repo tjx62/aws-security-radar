@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T15:08:02.611Z",
+  "lastUpdated": "2026-12-28T18:41:01.075Z",
   "itemCount": 500,
   "items": [
     {
@@ -5149,7 +5149,7 @@
         "security blog",
         "waf"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 80,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8261,7 +8261,7 @@
         "s3",
         "storage gateway"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "critical",
       "securityMatches": [
@@ -11248,7 +11248,7 @@
         "privatelink",
         "workspaces"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
