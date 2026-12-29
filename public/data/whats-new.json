@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T18:41:01.075Z",
+  "lastUpdated": "2026-12-29T16:16:02.079Z",
   "itemCount": 500,
   "items": [
     {
@@ -26,7 +26,7 @@
         "iam",
         "organizations"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 100,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8178,6 +8178,36 @@
       "source": "whats-new"
     },
     {
+      "id": "d779f74739792e52",
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "description": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384. When your devices or other clients connect to an AWS IoT Core endpoint over TLS, AWS IoT Core presents a certificate chain that the devices use ",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/iot-core/\"&gt;AWS IoT Core&lt;/a&gt; now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable-custom.html\"&gt;custom domains&lt;/a&gt;. With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384.&lt;/p&gt; \n&lt;p&gt;When your devices or other clients connect to an AWS IoT Core endpoint over TLS, AWS IoT Core presents a certificate chain that the devices use to verify that they're communicating with AWS IoT Core and not a server impersonating it. Until now, custom domains have accepted server certificates with RSA 2048 and ECDSA P-256 keys, which provide 112-bit and 128-bit security strength respectively. The newly added P-384 certificates offer 192-bit security strength for stronger protection of your device connections.&lt;/p&gt; \n&lt;p&gt;You can get started by creating a domain configuration with an ECDSA P-384 certificate from &lt;a href=\"https://aws.amazon.com/certificate-manager/\"&gt;AWS Certificate Manager&lt;/a&gt; (ACM). Before you switch, confirm that the TLS libraries on your devices support P-384. Support for P-384 server certificates for custom domains is available in all AWS Regions where AWS IoT Core is available, at no additional cost. To learn more, see &lt;a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable-custom.html#iot-custom-endpoints-configurable-custom-register-certificate\"&gt;Creating and configuring customer managed domains&lt;/a&gt; in the AWS IoT Core Developer Guide.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "publishedAt": "2026-12-28T18:31:00.000Z",
+      "updatedAt": "2026-12-28T18:31:00.000Z",
+      "categories": [
+        "Internet Of Things",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "IoT Core"
+      ],
+      "tags": [
+        "internet of things",
+        "security identity and compliance",
+        "iot core"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "TLS",
+        "security",
+        "compliance"
+      ],
+      "source": "whats-new"
+    },
+    {
       "id": "3da18ca81be2171b",
       "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
       "description": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead ",
@@ -8194,7 +8224,7 @@
         "aws govcloud us",
         "security identity and compliance"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "critical",
       "securityMatches": [
@@ -8231,7 +8261,7 @@
         "c5",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 60,
       "securityLevel": "high",
       "securityMatches": [
@@ -11168,7 +11198,7 @@
         "aws govcloud us",
         "ses"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -11193,7 +11223,7 @@
       "tags": [
         "vpc"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "critical",
       "securityMatches": [
@@ -11216,7 +11246,7 @@
       "categories": [],
       "services": [],
       "tags": [],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 50,
       "securityLevel": "medium",
       "securityMatches": [
@@ -16139,35 +16169,6 @@
         "attack"
       ],
       "source": "security-bulletin"
-    },
-    {
-      "id": "04141d18d7908e34",
-      "title": "Amazon Corretto November 2026 Critical Security Patch Updates",
-      "description": "On Nov 17, 2026, Amazon announced critical security patch update (CSPU) for Amazon Corretto Long-Term Support (LTS) and Feature Release (FR) versions of OpenJDK. Corretto 27.0.1.1.4, 25.0.5.1.2, 21.0.13.1.2, 17.0.21.1.2, 11.0.33.1.1, and 8u514 are now available for download . Amazon Corretto is a no-cost, multi-platform, production-ready distribution of OpenJDK. Visit Corretto home page to download Corretto 27, Corretto 25, Corretto 21, Corretto 17, Corretto 11, or Corretto 8. You can also get the updates on your Linux system by configuring a Corretto Apt, Yum, or Apk repo . Feedback is welcom",
-      "descriptionHtml": "&lt;p&gt;On Nov 17, 2026, Amazon announced critical security patch update (CSPU) for Amazon Corretto Long-Term Support (LTS) and Feature Release (FR) versions of OpenJDK. Corretto 27.0.1.1.4, 25.0.5.1.2, 21.0.13.1.2, 17.0.21.1.2, 11.0.33.1.1, and 8u514 are now available for &lt;a href=\"https://aws.amazon.com/corretto/\"&gt;download&lt;/a&gt;. Amazon Corretto is a no-cost, multi-platform, production-ready distribution of OpenJDK.&lt;/p&gt; \n&lt;p&gt;Visit Corretto &lt;a href=\"https://aws.amazon.com/corretto\"&gt;home page&lt;/a&gt; to download Corretto 27, Corretto 25, Corretto 21, Corretto 17, Corretto 11, or Corretto 8. You can also get the updates on your Linux system by configuring a &lt;a href=\"https://docs.aws.amazon.com/corretto/latest/corretto-27-ug/generic-linux-install.html\"&gt;Corretto Apt, Yum, or Apk repo&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;Feedback is &lt;a href=\"https://github.com/corretto\"&gt;welcomed&lt;/a&gt;!&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-corretto-nov-2026-updates/",
-      "publishedAt": "2026-11-17T15:00:00.000Z",
-      "updatedAt": "2026-11-17T15:00:00.000Z",
-      "categories": [
-        "AWS Govcloud Us",
-        "Developer Tools",
-        "Amazon Corretto"
-      ],
-      "services": [],
-      "tags": [
-        "aws govcloud us",
-        "developer tools",
-        "amazon corretto"
-      ],
-      "isNew": true,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "Config",
-        "patch"
-      ],
-      "source": "whats-new"
     }
   ]
 }
