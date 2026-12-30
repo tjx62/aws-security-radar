@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T16:16:02.079Z",
+  "lastUpdated": "2026-12-30T15:59:40.312Z",
   "itemCount": 500,
   "items": [
     {
@@ -6019,7 +6019,7 @@
         "amazon cognito",
         "cognito"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 75,
       "securityLevel": "critical",
       "securityMatches": [
@@ -7405,7 +7405,7 @@
         "& compliance",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 65,
       "securityLevel": "high",
       "securityMatches": [
@@ -8174,6 +8174,41 @@
         "token",
         "credential",
         "Secret"
+      ],
+      "source": "whats-new"
+    },
+    {
+      "id": "3253d75357bb7014",
+      "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+      "description": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another. Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green depl",
+      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://aws.amazon.com/rds/\" target=\"_blank\"&gt;Amazon Relational Database Service (Amazon RDS)&lt;/a&gt; Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another.&lt;/p&gt; \n&lt;p&gt;Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment through replication, and switch over with minimal downtime.&lt;/p&gt; \n&lt;p&gt;This feature is available for Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazon RDS for PostgreSQL, and Amazon RDS for MariaDB in all AWS Regions. To get started, use the &lt;a href=\"https://console.aws.amazon.com/rds/home\" target=\"_blank\"&gt;AWS Management Console&lt;/a&gt;, &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/blue-green-deployments-creating.html#blue-green-deployments-creating-create\" target=\"_blank\"&gt;AWS CLI&lt;/a&gt;, or AWS SDKs. Learn more about Amazon RDS Blue/Green Deployments and the supported engine versions in the &lt;a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html\" target=\"_blank\"&gt;Amazon RDS User Guide&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+      "publishedAt": "2026-12-29T17:00:13.000Z",
+      "updatedAt": "2026-12-29T17:00:13.000Z",
+      "categories": [
+        "Databases",
+        "Amazon Rds",
+        "Amazon Aurora"
+      ],
+      "services": [
+        "RDS",
+        "Aurora"
+      ],
+      "tags": [
+        "databases",
+        "amazon rds",
+        "amazon aurora",
+        "rds",
+        "aurora"
+      ],
+      "isNew": true,
+      "securityScore": 60,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "KMS",
+        "encryption",
+        "encrypt",
+        "Config"
       ],
       "source": "whats-new"
     },
@@ -12437,7 +12472,7 @@
         "& compliance",
         "security blog"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 45,
       "securityLevel": "medium",
       "securityMatches": [],
@@ -16150,25 +16185,6 @@
         "access"
       ],
       "source": "whats-new"
-    },
-    {
-      "id": "8c315f9e194e7fb4",
-      "title": "CVE-2026-130638 - Path traversal in the object detection dataset preparation tool in AutoGluon MultiModal",
-      "description": "Bulletin ID: 2026-188-AWS Publication Date: 11/18/2026 10:00 AM PST Description: Relative path traversal in the object detection dataset preparation tool in AutoGluon Multimodal before 1.6.0 might allow adversary-in-the-middle attackers to write arbitrary files with the privileges of the user running the tool via a crafted dataset archive substituted for a dataset downloaded over plaintext HTTP. Impacted versions: Refer to the article for the most up-to-date and complete information.",
-      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-188-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 11/18/2026 10:00 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;Relative path traversal in the object detection dataset preparation tool in AutoGluon Multimodal before 1.6.0 might allow adversary-in-the-middle attackers to write arbitrary files with the privileges of the user running the tool via a crafted dataset archive substituted for a dataset downloaded over plaintext HTTP.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; &amp;lt; 1.6.0&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-188-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-188-aws/",
-      "publishedAt": "2026-11-18T18:18:11.000Z",
-      "updatedAt": "2026-11-18T18:18:11.000Z",
-      "categories": [],
-      "services": [],
-      "tags": [],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "attack"
-      ],
-      "source": "security-bulletin"
     }
   ]
 }
