@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-30T15:59:40.312Z",
+  "lastUpdated": "2026-12-31T16:01:55.372Z",
   "itemCount": 500,
   "items": [
+    {
+      "id": "7ca95bed5b76980a",
+      "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+      "description": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating IAM users and distributing access keys to each desktop. With IAM roles, applications, scripts, and the AWS Command Line Interface (CLI) and software development kits (SDKs) use temporary credentials from the role automatically, with no profile or additional configuration. Roles can be set at the dir",
+      "descriptionHtml": "&lt;p&gt;Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating IAM users and distributing access keys to each desktop. With IAM roles, applications, scripts, and the AWS Command Line Interface (CLI) and software development kits (SDKs) use temporary credentials from the role automatically, with no profile or additional configuration.&lt;/p&gt; \n&lt;p&gt;Roles can be set at the directory level, where every WorkSpace in the directory inherits the role by default, or on an individual WorkSpace, where the role overrides the directory role. Administrators can give a whole fleet the same permissions, or give specific desktops different ones. Roles can be created in the WorkSpaces console, where the trust policy is configured automatically, or an existing role can be attached. Credentials are valid for up to one hour and refresh automatically.Roles can be set at the directory level, where every WorkSpace in the directory inherits the role by default, or on an individual WorkSpace, where the role overrides the directory role. Administrators can give a whole fleet the same permissions, or give specific desktops different ones. Roles can be created in the WorkSpaces console, where the trust policy is configured automatically, or an existing role can be attached. Credentials are valid for up to one hour and refresh automatically.&lt;/p&gt; \n&lt;p&gt;IAM role support is available in all commercial&amp;nbsp;&lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS Regions&lt;/a&gt; where Amazon WorkSpaces is offered. There is no additional charge for using IAM roles with WorkSpaces. For setup steps, see the &lt;a href=\"https://docs.aws.amazon.com/workspaces/latest/adminguide/manage-iam-roles.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Manage IAM roles for WorkSpaces Personal&lt;/a&gt; guide in the Amazon WorkSpaces Administrator Guide, and for pricing, see the &lt;a href=\"https://aws.amazon.com/workspaces/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon WorkSpaces pricing page&lt;/a&gt;.&lt;/p&gt;",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+      "publishedAt": "2026-12-29T17:10:00.000Z",
+      "updatedAt": "2026-12-29T17:10:00.000Z",
+      "categories": [
+        "Amazon Workspaces",
+        "Security Identity And Compliance"
+      ],
+      "services": [
+        "IAM",
+        "WorkSpaces"
+      ],
+      "tags": [
+        "amazon workspaces",
+        "security identity and compliance",
+        "iam",
+        "workspaces"
+      ],
+      "isNew": true,
+      "securityScore": 100,
+      "securityLevel": "critical",
+      "securityMatches": [
+        "IAM",
+        "Config",
+        "role",
+        "access",
+        "identity",
+        "S3",
+        "credential"
+      ],
+      "source": "whats-new"
+    },
     {
       "id": "f857c06e2f4898c3",
       "title": "AWS Organizations now protects primary email with multi-party approval",
@@ -5987,7 +6023,7 @@
         "fargate",
         "connect"
       ],
-      "isNew": true,
+      "isNew": false,
       "securityScore": 75,
       "securityLevel": "critical",
       "securityMatches": [
@@ -7379,6 +7415,31 @@
         "IAM"
       ],
       "source": "security-blog"
+    },
+    {
+      "id": "52fd2ffa74e982b8",
+      "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+      "description": "Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified CVE-2026-156607, an issue in the DLS enforcement in the OpenSearch Security Plugin and Amazon OpenSearch Service. An authenticated remote user whose role is restricted by a DLS rule might be able to read field values and full document contents of restricted documents in the same index via crafted search aggregation r",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-241-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/30/2026 12:30 PM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service.&lt;/p&gt; \n&lt;p&gt;We identified CVE-2026-156607, an issue in the DLS enforcement in the OpenSearch Security Plugin and Amazon OpenSearch Service. An authenticated remote user whose role is restricted by a DLS rule might be able to read field values and full document contents of restricted documents in the same index via crafted search aggregation requests. The issue affects read access only and does not allow the user to modify documents. &lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt;&lt;br&gt; &lt;b&gt;- OpenSearch Security Plugin:&lt;/b&gt; &amp;gt;= 1.0.0.0 AND &amp;lt; 2.19.8.0; &amp;gt;= 3.0.0.0 AND &amp;lt; 3.10.0.0&lt;br&gt; &lt;b&gt;- Amazon OpenSearch Service:&lt;/b&gt; all supported engine versions before service software release R20260720-P1&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-241-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/",
+      "publishedAt": "2026-12-30T20:57:17.000Z",
+      "updatedAt": "2026-12-30T20:57:17.000Z",
+      "categories": [],
+      "services": [
+        "OpenSearch"
+      ],
+      "tags": [
+        "opensearch"
+      ],
+      "isNew": true,
+      "securityScore": 65,
+      "securityLevel": "high",
+      "securityMatches": [
+        "security",
+        "role",
+        "access"
+      ],
+      "source": "security-bulletin"
     },
     {
       "id": "395c31f400a7228b",
@@ -12448,6 +12509,25 @@
       "source": "whats-new"
     },
     {
+      "id": "f0c490df409f3fb7",
+      "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+      "description": "Bulletin ID: 2026-239-AWS Publication Date: 12/30/2026 11:30 AM PST Description: FreeRTOS-Kernel is an open-source real-time operating system kernel for microcontrollers and small microprocessors. We are aware of CVE-2026-151871, an issue in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel versions V11.3.0 through V11.3.3. The port did not check that the caller of a supervisor call reserved for kernel use was privileged. On MPU-enabled builds, an unprivileged task might use this supervisor call to overwrite privileged kernel memory outside its assigned regions. Impacted versions: FreeRTOS-Kernel",
+      "descriptionHtml": "&lt;p&gt;&lt;b&gt;Bulletin ID:&lt;/b&gt; 2026-239-AWS&lt;br&gt; &lt;b&gt;Publication Date:&lt;/b&gt; 12/30/2026 11:30 AM PST&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Description:&lt;/b&gt;&lt;/p&gt; \n&lt;p&gt;FreeRTOS-Kernel is an open-source real-time operating system kernel for microcontrollers and small microprocessors.&lt;/p&gt; \n&lt;p&gt;We are aware of CVE-2026-151871, an issue in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel versions V11.3.0 through V11.3.3. The port did not check that the caller of a supervisor call reserved for kernel use was privileged. On MPU-enabled builds, an unprivileged task might use this supervisor call to overwrite privileged kernel memory outside its assigned regions.&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;Impacted versions:&lt;/b&gt; FreeRTOS-Kernel &amp;gt;=V11.3.0, &amp;lt;=V11.3.3 (Arm Cortex-R82 port with MPU enabled)&lt;/p&gt; \n&lt;p&gt;&lt;b&gt;&lt;a href=\"https://aws.amazon.com/security/security-bulletins/2026-239-aws/\"&gt;Refer to the article&lt;/a&gt; for the most up-to-date and complete information.&lt;/b&gt;&lt;/p&gt;",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+      "publishedAt": "2026-12-30T19:43:52.000Z",
+      "updatedAt": "2026-12-30T19:43:52.000Z",
+      "categories": [],
+      "services": [],
+      "tags": [],
+      "isNew": true,
+      "securityScore": 45,
+      "securityLevel": "medium",
+      "securityMatches": [
+        "authorization"
+      ],
+      "source": "security-bulletin"
+    },
+    {
       "id": "8a73346865cb9160",
       "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
       "description": "Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available. The reports cover 188 services over the 12-month period from October 1, 2025 – September 30, 2026, giving customers a full year of assurance. These reports demonstrate our continuous commitment […]",
@@ -16090,99 +16170,6 @@
       "securityMatches": [
         "Inspector",
         "vulnerability"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "0d19e28e15c673d4",
-      "title": "AWS DevOps Agent achieves FedRAMP Class D Certification in AWS GovCloud (US-West)",
-      "description": "AWS DevOps Agent is now certified at the Federal Risk and Authorization Management (FedRAMP) Class D level in AWS GovCloud (US). AWS DevOps Agent is your always-available operations teammate that resolves and proactively prevents incidents, optimizes application reliability and performance, and handles on-demand SRE tasks across AWS, multicloud, and on-prem environments. Cloud Service Providers achieve and maintain FedRAMP Certification by meeting NIST 800-53 Rev 5 controls, undergoing annual independent assessment by a FedRAMP Recognized Independent Assessment Service, performing continuous m",
-      "descriptionHtml": "&lt;p&gt;AWS DevOps Agent is now certified at the Federal Risk and Authorization Management (FedRAMP) Class D level in AWS GovCloud (US). AWS DevOps Agent is your always-available operations teammate that resolves and proactively prevents incidents, optimizes application reliability and performance, and handles on-demand SRE tasks across AWS, multicloud, and on-prem environments.&amp;nbsp;&lt;/p&gt; \n&lt;p&gt;Cloud Service Providers achieve and maintain FedRAMP Certification by meeting NIST 800-53 Rev 5 controls, undergoing annual independent assessment by a FedRAMP Recognized Independent Assessment Service, performing continuous monitoring and vulnerability management, publishing quarterly Ongoing Certification Reports, and issuing Significant Change Notifications to agencies for material changes to any AWS cloud service offerings the agency uses.&lt;/p&gt; \n&lt;p&gt;To learn more about AWS DevOps Agent, read the &lt;a href=\"https://aws.amazon.com/blogs/mt/announcing-general-availability-of-aws-devops-agent/\"&gt;launch blog&lt;/a&gt; and see&lt;a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/\"&gt; getting started&lt;/a&gt;.&amp;nbsp;For information on FedRAMP Certification updates, including Significant Change Notifications, visit the &lt;a href=\"https://aws.amazon.com/compliance/fedramp/\"&gt;FedRAMP Compliance FAQ&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-devops-agent-fedramp-class-d/",
-      "publishedAt": "2026-11-20T21:11:00.000Z",
-      "updatedAt": "2026-11-20T21:11:00.000Z",
-      "categories": [
-        "AWS Developer Tools",
-        "AWS Govcloud Us"
-      ],
-      "services": [],
-      "tags": [
-        "aws developer tools",
-        "aws govcloud us"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "authorization",
-        "FedRAMP",
-        "incident"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "070ca44fbcb0d5fa",
-      "title": "AWS CloudFormation Service-Managed StackSets adds custom execution roles with nested stacks support",
-      "description": "AWS CloudFormation StackSets now supports custom execution roles for service-managed stack sets, which enables you to scope the permissions StackSets uses in each target AWS account. StackSets deploys the same infrastructure, such as networking and security settings, across thousands of accounts and Regions in one operation. With a custom execution role, you can also use nested stacks, macros, and transforms in service-managed stack sets, which allows you to deploy the reusable templates you use for individual stacks across your organization. With a custom execution role, you define what Stack",
-      "descriptionHtml": "&lt;p&gt;&lt;a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS CloudFormation StackSets&lt;/a&gt; now supports custom execution roles for service-managed stack sets, which enables you to scope the permissions StackSets uses in each target AWS account. StackSets deploys the same infrastructure, such as networking and security settings, across thousands of accounts and Regions in one operation. With a custom execution role, you can also use nested stacks, macros, and transforms in service-managed stack sets, which allows you to deploy the reusable templates you use for individual stacks across your organization.&lt;/p&gt; \n&lt;p&gt;With a custom execution role, you define what StackSets can do in each account. By default, service-managed stack sets use a role in each account that can provision any resource in a template without additional setup, and that default remains available. Now, you can provide a template that defines an IAM role, called the execution role, and StackSets creates it in each account before deploying. For example, a stack set that creates Amazon S3 buckets can use an execution role limited to CloudFormation and Amazon S3 permissions. When you update the execution role template, StackSets updates the role in every account it deployed to.&lt;/p&gt; \n&lt;p&gt;To get started, choose Set execution role when you create a stack set in the CloudFormation console, or use the AWS CLI or AWS SDKs. To learn more, visit the &lt;a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-custom-execution-role.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;documentation&lt;/a&gt; and the &lt;a href=\"https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;AWS DevOps Blog&lt;/a&gt;. This feature is available at no additional charge in all commercial AWS Regions, the AWS GovCloud (US) Regions, and the China Regions. Refer to the &lt;a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"&gt;AWS Region table&lt;/a&gt; for details.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/stacksets-custom-execution-roles/",
-      "publishedAt": "2026-11-20T17:45:00.000Z",
-      "updatedAt": "2026-11-20T17:45:00.000Z",
-      "categories": [
-        "AWS Cloudformation",
-        "AWS Cloudformation Stacksets"
-      ],
-      "services": [
-        "CloudFormation"
-      ],
-      "tags": [
-        "aws cloudformation",
-        "aws cloudformation stacksets",
-        "cloudformation"
-      ],
-      "isNew": false,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "security",
-        "permission",
-        "role"
-      ],
-      "source": "whats-new"
-    },
-    {
-      "id": "41fff10f033205f9",
-      "title": "Amazon VPC Lattice now supports CloudWatch metrics for VPC resources",
-      "description": "Amazon VPC Lattice now publishes Amazon CloudWatch metrics for VPC resources. Resource owners — those who share resources via VPC Lattice — and resource consumers — those who access those shared resources — can now see TCP traffic to resources such as databases, clusters, and on-premises endpoints. Resource owners get metrics for resource gateways and resource configurations. Consumers get metrics for resource endpoints, service network endpoints, and service network VPC associations. Previously, resource access logs were the primary way to see this traffic, but they required additional proces",
-      "descriptionHtml": "&lt;p&gt;Amazon VPC Lattice now publishes Amazon CloudWatch metrics for VPC resources. Resource owners — those who share resources via VPC Lattice — and resource consumers — those who access those shared resources — can now see TCP traffic to resources such as databases, clusters, and on-premises endpoints. Resource owners get metrics for resource gateways and resource configurations. Consumers get metrics for resource endpoints, service network endpoints, and service network VPC associations. Previously, resource access logs were the primary way to see this traffic, but they required additional processing and provided limited real-time visibility. Now you can monitor your layer-4 resources directly in CloudWatch.&lt;/p&gt; \n&lt;p&gt;With these metrics, you can proactively catch connectivity issues and optimize resource capacity. Capacity planning metrics — including bytes processed, new flows, and active flows — let resource owners monitor traffic per resource gateway and per resource configuration to track load on shared resources. Reliability metrics, such as dropped packets, help you detect problems early. Resource gateways also report port allocation errors, which show when a resource gateway needs more IPv4 addresses per network interface. Consumers can monitor traffic per resource endpoint, service network endpoint, or service network VPC association. They can set CloudWatch alarms for when new flows drop to zero or dropped packets increase, catching an unreachable resource before their applications do. Both owners and consumers can break metrics down by Availability Zone to isolate zonal issues or verify connections after configuration changes.&lt;/p&gt; \n&lt;p&gt;CloudWatch metrics for VPC resources are available in all AWS Regions where Amazon VPC Lattice is available. For the list of Regions, see the &lt;a href=\"https://docs.aws.amazon.com/vpc-lattice/latest/ug/what-is-vpc-lattice.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon VPC Lattice FAQs&lt;/a&gt;.&lt;/p&gt; \n&lt;p&gt;To learn more, see &lt;a href=\"https://docs.aws.amazon.com/vpc-lattice/latest/ug/monitoring-cloudwatch.html\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;CloudWatch metrics for Amazon VPC Lattice&lt;/a&gt; in the Amazon VPC Lattice User Guide, or visit the &lt;a href=\"https://docs.aws.amazon.com/vpc-lattice/\" target=\"_blank\" rel=\"noopener noreferrer\"&gt;Amazon VPC Lattice product page&lt;/a&gt;.&lt;/p&gt;",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/vpc-lattice-cloudwatch-metrics/",
-      "publishedAt": "2026-11-20T08:00:00.000Z",
-      "updatedAt": "2026-11-20T08:00:00.000Z",
-      "categories": [
-        "Amazon Cloudwatch",
-        "Amazon Vpc",
-        "Networking And Content Delivery",
-        "Management And Governance"
-      ],
-      "services": [
-        "VPC",
-        "CloudWatch"
-      ],
-      "tags": [
-        "amazon cloudwatch",
-        "amazon vpc",
-        "networking and content delivery",
-        "management and governance",
-        "vpc",
-        "cloudwatch"
-      ],
-      "isNew": true,
-      "securityScore": 35,
-      "securityLevel": "high",
-      "securityMatches": [
-        "VPC",
-        "Config",
-        "access"
       ],
       "source": "whats-new"
     }
